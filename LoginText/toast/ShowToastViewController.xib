@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="ShowToastViewController" customModule="LoginText" customModuleProvider="target">
+            <connections>
+                <outlet property="mToastItemView" destination="noF-ua-gP5" id="HwO-tZ-0bJ"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="OYa-Yy-Yit">
+                    <rect key="frame" x="137" y="419.66666666666669" width="119" height="38"/>
+                    <color key="backgroundColor" systemColor="systemYellowColor"/>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="plain" title="ShowToast">
+                        <fontDescription key="titleFontDescription" type="system" pointSize="20"/>
+                    </buttonConfiguration>
+                    <connections>
+                        <action selector="showToastHandler:" destination="-1" eventType="touchUpInside" id="42u-lK-KNI"/>
+                    </connections>
+                </button>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BFf-Vs-fqH">
+                    <rect key="frame" x="163" y="499.99999999999994" width="67" height="34.333333333333314"/>
+                    <color key="backgroundColor" systemColor="systemYellowColor"/>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="plain" title="Close">
+                        <fontDescription key="titleFontDescription" type="system" pointSize="17"/>
+                    </buttonConfiguration>
+                    <connections>
+                        <action selector="onClickCloseButton:" destination="-1" eventType="touchUpInside" id="M7Y-JR-ib9"/>
+                    </connections>
+                </button>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="noF-ua-gP5" customClass="ToastItemView" customModule="LoginText" customModuleProvider="target">
+                    <rect key="frame" x="0.0" y="363.66666666666669" width="393" height="56"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="56" id="VPz-rO-FCw"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="BFf-Vs-fqH" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="0R2-LL-KNd"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="noF-ua-gP5" secondAttribute="trailing" id="1nd-t7-ZIe"/>
+                <constraint firstItem="noF-ua-gP5" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="3Tp-t7-PPG"/>
+                <constraint firstItem="OYa-Yy-Yit" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="FzX-ML-lgg"/>
+                <constraint firstItem="BFf-Vs-fqH" firstAttribute="top" secondItem="OYa-Yy-Yit" secondAttribute="bottom" constant="42.333333333333314" id="KqT-r5-0wc"/>
+                <constraint firstItem="OYa-Yy-Yit" firstAttribute="top" secondItem="noF-ua-gP5" secondAttribute="bottom" id="hja-Rh-Jg9"/>
+                <constraint firstItem="OYa-Yy-Yit" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="qLI-gs-Get"/>
+            </constraints>
+            <point key="canvasLocation" x="-25" y="21"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemYellowColor">
+            <color red="1" green="0.80000000000000004" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

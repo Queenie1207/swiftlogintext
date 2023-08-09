@@ -1,0 +1,859 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		271A829C295D7E2600D03020 /* KeychainGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 271A829A295D7E2600D03020 /* KeychainGroup.swift */; };
+		271A829D295D7E2600D03020 /* KeychainGroup.xib in Resources */ = {isa = PBXBuildFile; fileRef = 271A829B295D7E2600D03020 /* KeychainGroup.xib */; };
+		272D43032A6670EB0034347F /* TourGuestThemeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D42EF2A6670EB0034347F /* TourGuestThemeView.swift */; };
+		272D43042A6670EB0034347F /* GroupGuestThemeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D42F02A6670EB0034347F /* GroupGuestThemeView.swift */; };
+		272D43052A6670EB0034347F /* GroupGuestThemeGolfView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 272D42F22A6670EB0034347F /* GroupGuestThemeGolfView.xib */; };
+		272D43062A6670EB0034347F /* TourGuestThemeGolfView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 272D42F32A6670EB0034347F /* TourGuestThemeGolfView.xib */; };
+		272D43072A6670EB0034347F /* TourThemeInfoRuleView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 272D42F42A6670EB0034347F /* TourThemeInfoRuleView.xib */; };
+		272D43082A6670EB0034347F /* TourGuestThemeGolfView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D42F52A6670EB0034347F /* TourGuestThemeGolfView.swift */; };
+		272D43092A6670EB0034347F /* TourGuestThemeBikeView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 272D42F62A6670EB0034347F /* TourGuestThemeBikeView.xib */; };
+		272D430A2A6670EB0034347F /* TourGuestThemeBikeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D42F72A6670EB0034347F /* TourGuestThemeBikeView.swift */; };
+		272D430B2A6670EB0034347F /* GroupGuestThemeBikeView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 272D42F82A6670EB0034347F /* GroupGuestThemeBikeView.xib */; };
+		272D430C2A6670EB0034347F /* TourGuestThemeSkiView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 272D42F92A6670EB0034347F /* TourGuestThemeSkiView.xib */; };
+		272D430D2A6670EB0034347F /* GroupGuestThemeSkiView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 272D42FA2A6670EB0034347F /* GroupGuestThemeSkiView.xib */; };
+		272D430E2A6670EB0034347F /* GroupGuestThemeCruiseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D42FB2A6670EB0034347F /* GroupGuestThemeCruiseView.swift */; };
+		272D430F2A6670EB0034347F /* GroupGuestThemeCruiseView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 272D42FC2A6670EB0034347F /* GroupGuestThemeCruiseView.xib */; };
+		272D43102A6670EB0034347F /* GroupGuestThemeGolfView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D42FD2A6670EB0034347F /* GroupGuestThemeGolfView.swift */; };
+		272D43112A6670EB0034347F /* TourGuestThemeSkiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D42FE2A6670EB0034347F /* TourGuestThemeSkiView.swift */; };
+		272D43122A6670EB0034347F /* GroupGuestThemeBikeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D42FF2A6670EB0034347F /* GroupGuestThemeBikeView.swift */; };
+		272D43132A6670EB0034347F /* TourThemeInfoRuleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D43002A6670EB0034347F /* TourThemeInfoRuleView.swift */; };
+		272D43142A6670EB0034347F /* GroupGuestThemeSkiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D43012A6670EB0034347F /* GroupGuestThemeSkiView.swift */; };
+		272D43152A6670EB0034347F /* TourGuestThemeView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 272D43022A6670EB0034347F /* TourGuestThemeView.xib */; };
+		272D432B2A667AE10034347F /* LTFloatTitleTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D43282A667AE10034347F /* LTFloatTitleTextField.swift */; };
+		272D432C2A667AE10034347F /* LTPhoneTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D43292A667AE10034347F /* LTPhoneTextField.swift */; };
+		272D432D2A667AE10034347F /* LTTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D432A2A667AE10034347F /* LTTextField.swift */; };
+		272D43332A667B3C0034347F /* LTPhoneCountryCodeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D432F2A667B3B0034347F /* LTPhoneCountryCodeViewController.swift */; };
+		272D43342A667B3C0034347F /* LTPhoneCountryCodeViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 272D43302A667B3C0034347F /* LTPhoneCountryCodeViewController.xib */; };
+		272D43352A667B3C0034347F /* LTPhoneCountryCodeCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 272D43312A667B3C0034347F /* LTPhoneCountryCodeCell.xib */; };
+		272D43362A667B3C0034347F /* LTPhoneCountryCodeCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D43322A667B3C0034347F /* LTPhoneCountryCodeCell.swift */; };
+		272D433A2A667C070034347F /* LTPhoneCountryCodeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D43382A667C070034347F /* LTPhoneCountryCodeViewModel.swift */; };
+		272D433B2A667C070034347F /* LTPhoneCountryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D43392A667C070034347F /* LTPhoneCountryViewModel.swift */; };
+		272D433E2A667EEC0034347F /* SwiftUIView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D433D2A667EEC0034347F /* SwiftUIView.swift */; };
+		2732BDA129D13E3700A89F00 /* ButtomTabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2732BD9F29D13E3700A89F00 /* ButtomTabBarViewController.swift */; };
+		2732BDA229D13E3700A89F00 /* ButtomTabBarViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2732BDA029D13E3700A89F00 /* ButtomTabBarViewController.xib */; };
+		276CC73629CAA2FA009C9FA1 /* SwiftLearningTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC73429CAA2FA009C9FA1 /* SwiftLearningTableViewController.swift */; };
+		276CC73729CAA2FA009C9FA1 /* SwiftLearningTableViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 276CC73529CAA2FA009C9FA1 /* SwiftLearningTableViewController.xib */; };
+		276CC73B29CAA409009C9FA1 /* SwiftLearningTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC73929CAA409009C9FA1 /* SwiftLearningTableViewCell.swift */; };
+		276CC73C29CAA409009C9FA1 /* SwiftLearningTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 276CC73A29CAA409009C9FA1 /* SwiftLearningTableViewCell.xib */; };
+		276CC74029CAAB19009C9FA1 /* FloatingPannelViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC73E29CAAB19009C9FA1 /* FloatingPannelViewController.swift */; };
+		276CC74129CAAB19009C9FA1 /* FloatingPannelViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 276CC73F29CAAB19009C9FA1 /* FloatingPannelViewController.xib */; };
+		276CC76129CAB999009C9FA1 /* UITableView+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC76029CAB999009C9FA1 /* UITableView+.swift */; };
+		276CC76329CAD024009C9FA1 /* UILabel+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC76229CAD024009C9FA1 /* UILabel+.swift */; };
+		276CC76529CAD195009C9FA1 /* UIColor+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC76429CAD195009C9FA1 /* UIColor+.swift */; };
+		276CC76829CAD2B6009C9FA1 /* FloatingPanel in Frameworks */ = {isa = PBXBuildFile; productRef = 276CC76729CAD2B6009C9FA1 /* FloatingPanel */; };
+		276CC76A29CADA7C009C9FA1 /* String+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC76929CADA7C009C9FA1 /* String+.swift */; };
+		276CC76D29CADBD4009C9FA1 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 276CC76C29CADBD4009C9FA1 /* Alamofire */; };
+		276CC76F29CADF51009C9FA1 /* UICollectionView+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC76E29CADF51009C9FA1 /* UICollectionView+.swift */; };
+		276CC77129CADF90009C9FA1 /* UIScrollView+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC77029CADF90009C9FA1 /* UIScrollView+.swift */; };
+		276CC77329CADFC8009C9FA1 /* UIView+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC77229CADFC8009C9FA1 /* UIView+.swift */; };
+		276CC77529CAE003009C9FA1 /* Date+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC77429CAE003009C9FA1 /* Date+.swift */; };
+		276CC77729CAE036009C9FA1 /* URL+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC77629CAE036009C9FA1 /* URL+.swift */; };
+		276CC77929CAE051009C9FA1 /* Double+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC77829CAE051009C9FA1 /* Double+.swift */; };
+		276CC77B29CAE07C009C9FA1 /* WKWebView+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC77A29CAE07C009C9FA1 /* WKWebView+.swift */; };
+		276CC77D29CAE0BC009C9FA1 /* Extension+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC77C29CAE0BC009C9FA1 /* Extension+.swift */; };
+		276CC77F29CAE130009C9FA1 /* DispatchQueue+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC77E29CAE130009C9FA1 /* DispatchQueue+.swift */; };
+		276CC78229CAEA5F009C9FA1 /* FloatingPannelItemViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC78029CAEA5F009C9FA1 /* FloatingPannelItemViewController.swift */; };
+		276CC78329CAEA5F009C9FA1 /* FloatingPannelItemViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 276CC78129CAEA5F009C9FA1 /* FloatingPannelItemViewController.xib */; };
+		276CC78729CBEA65009C9FA1 /* ShowToastViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC78529CBEA65009C9FA1 /* ShowToastViewController.swift */; };
+		276CC78829CBEA65009C9FA1 /* ShowToastViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 276CC78629CBEA65009C9FA1 /* ShowToastViewController.xib */; };
+		276CC78E29CBEC34009C9FA1 /* ToastItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC78D29CBEC34009C9FA1 /* ToastItemView.swift */; };
+		276CC79029CBEC3D009C9FA1 /* ToastItemView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 276CC78F29CBEC3D009C9FA1 /* ToastItemView.xib */; };
+		276CC79229CBF2EC009C9FA1 /* BaseXibView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC79129CBF2EC009C9FA1 /* BaseXibView.swift */; };
+		276CC79429CC2ACA009C9FA1 /* Alert+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC79329CC2ACA009C9FA1 /* Alert+.swift */; };
+		276CC79629CC2B24009C9FA1 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC79529CC2B24009C9FA1 /* LoadingView.swift */; };
+		276CC79829CC2BA8009C9FA1 /* TextField+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC79729CC2BA8009C9FA1 /* TextField+.swift */; };
+		276CC79A29CC2C8F009C9FA1 /* GradientView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC79929CC2C8F009C9FA1 /* GradientView.swift */; };
+		276CC79C29CC2CB1009C9FA1 /* GradientButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC79B29CC2CB1009C9FA1 /* GradientButton.swift */; };
+		276CC79F29CC2EBB009C9FA1 /* SheetPresentationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC79D29CC2EBB009C9FA1 /* SheetPresentationViewController.swift */; };
+		276CC7A029CC2EBC009C9FA1 /* SheetPresentationViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 276CC79E29CC2EBB009C9FA1 /* SheetPresentationViewController.xib */; };
+		277219D2295558AB0012579B /* KeychainSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 277219CB295550590012579B /* KeychainSwift.framework */; };
+		27A88A87295294DD0038A7BD /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27A88A86295294DD0038A7BD /* AppDelegate.swift */; };
+		27A88A90295294DE0038A7BD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 27A88A8F295294DE0038A7BD /* Assets.xcassets */; };
+		27A88A93295294DE0038A7BD /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 27A88A91295294DE0038A7BD /* LaunchScreen.storyboard */; };
+		27A88A9C295295170038A7BD /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27A88A9A295295170038A7BD /* ViewController.swift */; };
+		27A88A9D295295170038A7BD /* ViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 27A88A9B295295170038A7BD /* ViewController.xib */; };
+		27D05EAB2A807EBC002B13CD /* SwiftLearningModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27D05EAA2A807EBC002B13CD /* SwiftLearningModel.swift */; };
+		27F4330A29D3C48E00A50367 /* TTGSnackbarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27F4330829D3C48E00A50367 /* TTGSnackbarViewController.swift */; };
+		27F4330B29D3C48E00A50367 /* TTGSnackbarViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 27F4330929D3C48E00A50367 /* TTGSnackbarViewController.xib */; };
+		27F4330E29D3DCFC00A50367 /* MaterialSnackBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27F4330C29D3DCFC00A50367 /* MaterialSnackBarViewController.swift */; };
+		27F4330F29D3DCFC00A50367 /* MaterialSnackBarViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 27F4330D29D3DCFC00A50367 /* MaterialSnackBarViewController.xib */; };
+		934A11BC4A4C9973168001C2 /* Pods_LoginText.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC9BD7E2E98F8A3FC656C731 /* Pods_LoginText.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		271A829A295D7E2600D03020 /* KeychainGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainGroup.swift; sourceTree = "<group>"; };
+		271A829B295D7E2600D03020 /* KeychainGroup.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = KeychainGroup.xib; sourceTree = "<group>"; };
+		272D42EF2A6670EB0034347F /* TourGuestThemeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TourGuestThemeView.swift; sourceTree = "<group>"; };
+		272D42F02A6670EB0034347F /* GroupGuestThemeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GroupGuestThemeView.swift; sourceTree = "<group>"; };
+		272D42F22A6670EB0034347F /* GroupGuestThemeGolfView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = GroupGuestThemeGolfView.xib; sourceTree = "<group>"; };
+		272D42F32A6670EB0034347F /* TourGuestThemeGolfView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = TourGuestThemeGolfView.xib; sourceTree = "<group>"; };
+		272D42F42A6670EB0034347F /* TourThemeInfoRuleView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = TourThemeInfoRuleView.xib; sourceTree = "<group>"; };
+		272D42F52A6670EB0034347F /* TourGuestThemeGolfView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TourGuestThemeGolfView.swift; sourceTree = "<group>"; };
+		272D42F62A6670EB0034347F /* TourGuestThemeBikeView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = TourGuestThemeBikeView.xib; sourceTree = "<group>"; };
+		272D42F72A6670EB0034347F /* TourGuestThemeBikeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TourGuestThemeBikeView.swift; sourceTree = "<group>"; };
+		272D42F82A6670EB0034347F /* GroupGuestThemeBikeView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = GroupGuestThemeBikeView.xib; sourceTree = "<group>"; };
+		272D42F92A6670EB0034347F /* TourGuestThemeSkiView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = TourGuestThemeSkiView.xib; sourceTree = "<group>"; };
+		272D42FA2A6670EB0034347F /* GroupGuestThemeSkiView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = GroupGuestThemeSkiView.xib; sourceTree = "<group>"; };
+		272D42FB2A6670EB0034347F /* GroupGuestThemeCruiseView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GroupGuestThemeCruiseView.swift; sourceTree = "<group>"; };
+		272D42FC2A6670EB0034347F /* GroupGuestThemeCruiseView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = GroupGuestThemeCruiseView.xib; sourceTree = "<group>"; };
+		272D42FD2A6670EB0034347F /* GroupGuestThemeGolfView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GroupGuestThemeGolfView.swift; sourceTree = "<group>"; };
+		272D42FE2A6670EB0034347F /* TourGuestThemeSkiView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TourGuestThemeSkiView.swift; sourceTree = "<group>"; };
+		272D42FF2A6670EB0034347F /* GroupGuestThemeBikeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GroupGuestThemeBikeView.swift; sourceTree = "<group>"; };
+		272D43002A6670EB0034347F /* TourThemeInfoRuleView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TourThemeInfoRuleView.swift; sourceTree = "<group>"; };
+		272D43012A6670EB0034347F /* GroupGuestThemeSkiView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GroupGuestThemeSkiView.swift; sourceTree = "<group>"; };
+		272D43022A6670EB0034347F /* TourGuestThemeView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = TourGuestThemeView.xib; sourceTree = "<group>"; };
+		272D43282A667AE10034347F /* LTFloatTitleTextField.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LTFloatTitleTextField.swift; sourceTree = "<group>"; };
+		272D43292A667AE10034347F /* LTPhoneTextField.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LTPhoneTextField.swift; sourceTree = "<group>"; };
+		272D432A2A667AE10034347F /* LTTextField.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LTTextField.swift; sourceTree = "<group>"; };
+		272D432F2A667B3B0034347F /* LTPhoneCountryCodeViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LTPhoneCountryCodeViewController.swift; sourceTree = "<group>"; };
+		272D43302A667B3C0034347F /* LTPhoneCountryCodeViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LTPhoneCountryCodeViewController.xib; sourceTree = "<group>"; };
+		272D43312A667B3C0034347F /* LTPhoneCountryCodeCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LTPhoneCountryCodeCell.xib; sourceTree = "<group>"; };
+		272D43322A667B3C0034347F /* LTPhoneCountryCodeCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LTPhoneCountryCodeCell.swift; sourceTree = "<group>"; };
+		272D43382A667C070034347F /* LTPhoneCountryCodeViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LTPhoneCountryCodeViewModel.swift; sourceTree = "<group>"; };
+		272D43392A667C070034347F /* LTPhoneCountryViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LTPhoneCountryViewModel.swift; sourceTree = "<group>"; };
+		272D433D2A667EEC0034347F /* SwiftUIView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftUIView.swift; sourceTree = "<group>"; };
+		2732BD9F29D13E3700A89F00 /* ButtomTabBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtomTabBarViewController.swift; sourceTree = "<group>"; };
+		2732BDA029D13E3700A89F00 /* ButtomTabBarViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ButtomTabBarViewController.xib; sourceTree = "<group>"; };
+		276CC73429CAA2FA009C9FA1 /* SwiftLearningTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftLearningTableViewController.swift; sourceTree = "<group>"; };
+		276CC73529CAA2FA009C9FA1 /* SwiftLearningTableViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SwiftLearningTableViewController.xib; sourceTree = "<group>"; };
+		276CC73929CAA409009C9FA1 /* SwiftLearningTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftLearningTableViewCell.swift; sourceTree = "<group>"; };
+		276CC73A29CAA409009C9FA1 /* SwiftLearningTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SwiftLearningTableViewCell.xib; sourceTree = "<group>"; };
+		276CC73E29CAAB19009C9FA1 /* FloatingPannelViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPannelViewController.swift; sourceTree = "<group>"; };
+		276CC73F29CAAB19009C9FA1 /* FloatingPannelViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = FloatingPannelViewController.xib; sourceTree = "<group>"; };
+		276CC76029CAB999009C9FA1 /* UITableView+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITableView+.swift"; sourceTree = "<group>"; };
+		276CC76229CAD024009C9FA1 /* UILabel+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UILabel+.swift"; sourceTree = "<group>"; };
+		276CC76429CAD195009C9FA1 /* UIColor+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+.swift"; sourceTree = "<group>"; };
+		276CC76929CADA7C009C9FA1 /* String+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+.swift"; sourceTree = "<group>"; };
+		276CC76E29CADF51009C9FA1 /* UICollectionView+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UICollectionView+.swift"; sourceTree = "<group>"; };
+		276CC77029CADF90009C9FA1 /* UIScrollView+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIScrollView+.swift"; sourceTree = "<group>"; };
+		276CC77229CADFC8009C9FA1 /* UIView+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+.swift"; sourceTree = "<group>"; };
+		276CC77429CAE003009C9FA1 /* Date+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+.swift"; sourceTree = "<group>"; };
+		276CC77629CAE036009C9FA1 /* URL+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "URL+.swift"; sourceTree = "<group>"; };
+		276CC77829CAE051009C9FA1 /* Double+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Double+.swift"; sourceTree = "<group>"; };
+		276CC77A29CAE07C009C9FA1 /* WKWebView+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WKWebView+.swift"; sourceTree = "<group>"; };
+		276CC77C29CAE0BC009C9FA1 /* Extension+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Extension+.swift"; sourceTree = "<group>"; };
+		276CC77E29CAE130009C9FA1 /* DispatchQueue+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DispatchQueue+.swift"; sourceTree = "<group>"; };
+		276CC78029CAEA5F009C9FA1 /* FloatingPannelItemViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPannelItemViewController.swift; sourceTree = "<group>"; };
+		276CC78129CAEA5F009C9FA1 /* FloatingPannelItemViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = FloatingPannelItemViewController.xib; sourceTree = "<group>"; };
+		276CC78529CBEA65009C9FA1 /* ShowToastViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowToastViewController.swift; sourceTree = "<group>"; };
+		276CC78629CBEA65009C9FA1 /* ShowToastViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ShowToastViewController.xib; sourceTree = "<group>"; };
+		276CC78D29CBEC34009C9FA1 /* ToastItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastItemView.swift; sourceTree = "<group>"; };
+		276CC78F29CBEC3D009C9FA1 /* ToastItemView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ToastItemView.xib; sourceTree = "<group>"; };
+		276CC79129CBF2EC009C9FA1 /* BaseXibView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseXibView.swift; sourceTree = "<group>"; };
+		276CC79329CC2ACA009C9FA1 /* Alert+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Alert+.swift"; sourceTree = "<group>"; };
+		276CC79529CC2B24009C9FA1 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		276CC79729CC2BA8009C9FA1 /* TextField+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TextField+.swift"; sourceTree = "<group>"; };
+		276CC79929CC2C8F009C9FA1 /* GradientView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientView.swift; sourceTree = "<group>"; };
+		276CC79B29CC2CB1009C9FA1 /* GradientButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientButton.swift; sourceTree = "<group>"; };
+		276CC79D29CC2EBB009C9FA1 /* SheetPresentationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SheetPresentationViewController.swift; sourceTree = "<group>"; };
+		276CC79E29CC2EBB009C9FA1 /* SheetPresentationViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SheetPresentationViewController.xib; sourceTree = "<group>"; };
+		277219CB295550590012579B /* KeychainSwift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = KeychainSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		27A88A83295294DD0038A7BD /* LoginText.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LoginText.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		27A88A86295294DD0038A7BD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		27A88A8F295294DE0038A7BD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		27A88A92295294DE0038A7BD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		27A88A94295294DE0038A7BD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		27A88A9A295295170038A7BD /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		27A88A9B295295170038A7BD /* ViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ViewController.xib; sourceTree = "<group>"; };
+		27D05EAA2A807EBC002B13CD /* SwiftLearningModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftLearningModel.swift; sourceTree = "<group>"; };
+		27F4330829D3C48E00A50367 /* TTGSnackbarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TTGSnackbarViewController.swift; sourceTree = "<group>"; };
+		27F4330929D3C48E00A50367 /* TTGSnackbarViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TTGSnackbarViewController.xib; sourceTree = "<group>"; };
+		27F4330C29D3DCFC00A50367 /* MaterialSnackBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialSnackBarViewController.swift; sourceTree = "<group>"; };
+		27F4330D29D3DCFC00A50367 /* MaterialSnackBarViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MaterialSnackBarViewController.xib; sourceTree = "<group>"; };
+		5D3A4A0449AB5643A66A666F /* Pods-LoginText.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LoginText.debug.xcconfig"; path = "Target Support Files/Pods-LoginText/Pods-LoginText.debug.xcconfig"; sourceTree = "<group>"; };
+		8004F5DECF49A5C14F523940 /* Pods-LoginText.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LoginText.release.xcconfig"; path = "Target Support Files/Pods-LoginText/Pods-LoginText.release.xcconfig"; sourceTree = "<group>"; };
+		FC9BD7E2E98F8A3FC656C731 /* Pods_LoginText.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_LoginText.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		27A88A80295294DD0038A7BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				276CC76829CAD2B6009C9FA1 /* FloatingPanel in Frameworks */,
+				276CC76D29CADBD4009C9FA1 /* Alamofire in Frameworks */,
+				277219D2295558AB0012579B /* KeychainSwift.framework in Frameworks */,
+				934A11BC4A4C9973168001C2 /* Pods_LoginText.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		271737272A2496AB00519048 /* view新寫法 */ = {
+			isa = PBXGroup;
+			children = (
+				272D43162A66715F0034347F /* NewExtention */,
+				272D42EE2A6670EB0034347F /* Theme */,
+			);
+			path = "view新寫法";
+			sourceTree = "<group>";
+		};
+		272D42EE2A6670EB0034347F /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				272D42EF2A6670EB0034347F /* TourGuestThemeView.swift */,
+				272D42F02A6670EB0034347F /* GroupGuestThemeView.swift */,
+				272D42F12A6670EB0034347F /* View */,
+				272D43022A6670EB0034347F /* TourGuestThemeView.xib */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		272D42F12A6670EB0034347F /* View */ = {
+			isa = PBXGroup;
+			children = (
+				272D42F22A6670EB0034347F /* GroupGuestThemeGolfView.xib */,
+				272D42F32A6670EB0034347F /* TourGuestThemeGolfView.xib */,
+				272D42F42A6670EB0034347F /* TourThemeInfoRuleView.xib */,
+				272D42F52A6670EB0034347F /* TourGuestThemeGolfView.swift */,
+				272D42F62A6670EB0034347F /* TourGuestThemeBikeView.xib */,
+				272D42F72A6670EB0034347F /* TourGuestThemeBikeView.swift */,
+				272D42F82A6670EB0034347F /* GroupGuestThemeBikeView.xib */,
+				272D42F92A6670EB0034347F /* TourGuestThemeSkiView.xib */,
+				272D42FA2A6670EB0034347F /* GroupGuestThemeSkiView.xib */,
+				272D42FB2A6670EB0034347F /* GroupGuestThemeCruiseView.swift */,
+				272D42FC2A6670EB0034347F /* GroupGuestThemeCruiseView.xib */,
+				272D42FD2A6670EB0034347F /* GroupGuestThemeGolfView.swift */,
+				272D42FE2A6670EB0034347F /* TourGuestThemeSkiView.swift */,
+				272D42FF2A6670EB0034347F /* GroupGuestThemeBikeView.swift */,
+				272D43002A6670EB0034347F /* TourThemeInfoRuleView.swift */,
+				272D43012A6670EB0034347F /* GroupGuestThemeSkiView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		272D43162A66715F0034347F /* NewExtention */ = {
+			isa = PBXGroup;
+			children = (
+				272D432E2A667B3B0034347F /* PhoneCountryCode */,
+				272D43272A667AE10034347F /* LTTextField */,
+			);
+			path = NewExtention;
+			sourceTree = "<group>";
+		};
+		272D43272A667AE10034347F /* LTTextField */ = {
+			isa = PBXGroup;
+			children = (
+				272D43282A667AE10034347F /* LTFloatTitleTextField.swift */,
+				272D43292A667AE10034347F /* LTPhoneTextField.swift */,
+				272D432A2A667AE10034347F /* LTTextField.swift */,
+			);
+			path = LTTextField;
+			sourceTree = "<group>";
+		};
+		272D432E2A667B3B0034347F /* PhoneCountryCode */ = {
+			isa = PBXGroup;
+			children = (
+				272D43372A667C070034347F /* LTPhoneCountyCode */,
+				272D432F2A667B3B0034347F /* LTPhoneCountryCodeViewController.swift */,
+				272D43302A667B3C0034347F /* LTPhoneCountryCodeViewController.xib */,
+				272D43312A667B3C0034347F /* LTPhoneCountryCodeCell.xib */,
+				272D43322A667B3C0034347F /* LTPhoneCountryCodeCell.swift */,
+			);
+			path = PhoneCountryCode;
+			sourceTree = "<group>";
+		};
+		272D43372A667C070034347F /* LTPhoneCountyCode */ = {
+			isa = PBXGroup;
+			children = (
+				272D43382A667C070034347F /* LTPhoneCountryCodeViewModel.swift */,
+				272D43392A667C070034347F /* LTPhoneCountryViewModel.swift */,
+			);
+			path = LTPhoneCountyCode;
+			sourceTree = "<group>";
+		};
+		272D433C2A667C880034347F /* SwiftUI */ = {
+			isa = PBXGroup;
+			children = (
+				272D433D2A667EEC0034347F /* SwiftUIView.swift */,
+			);
+			path = SwiftUI;
+			sourceTree = "<group>";
+		};
+		2732BDA329D13E3F00A89F00 /* TabBar */ = {
+			isa = PBXGroup;
+			children = (
+				2732BD9F29D13E3700A89F00 /* ButtomTabBarViewController.swift */,
+				2732BDA029D13E3700A89F00 /* ButtomTabBarViewController.xib */,
+			);
+			path = TabBar;
+			sourceTree = "<group>";
+		};
+		276CC73829CAA3D0009C9FA1 /* swiftLearning */ = {
+			isa = PBXGroup;
+			children = (
+				276CC73429CAA2FA009C9FA1 /* SwiftLearningTableViewController.swift */,
+				276CC73529CAA2FA009C9FA1 /* SwiftLearningTableViewController.xib */,
+				276CC73929CAA409009C9FA1 /* SwiftLearningTableViewCell.swift */,
+				276CC73A29CAA409009C9FA1 /* SwiftLearningTableViewCell.xib */,
+				27D05EAA2A807EBC002B13CD /* SwiftLearningModel.swift */,
+			);
+			path = swiftLearning;
+			sourceTree = "<group>";
+		};
+		276CC73D29CAAAB9009C9FA1 /* floatPannel */ = {
+			isa = PBXGroup;
+			children = (
+				276CC73E29CAAB19009C9FA1 /* FloatingPannelViewController.swift */,
+				276CC73F29CAAB19009C9FA1 /* FloatingPannelViewController.xib */,
+				276CC78029CAEA5F009C9FA1 /* FloatingPannelItemViewController.swift */,
+				276CC78129CAEA5F009C9FA1 /* FloatingPannelItemViewController.xib */,
+				276CC79D29CC2EBB009C9FA1 /* SheetPresentationViewController.swift */,
+				276CC79E29CC2EBB009C9FA1 /* SheetPresentationViewController.xib */,
+			);
+			path = floatPannel;
+			sourceTree = "<group>";
+		};
+		276CC75F29CAB952009C9FA1 /* extention */ = {
+			isa = PBXGroup;
+			children = (
+				276CC76929CADA7C009C9FA1 /* String+.swift */,
+				276CC76229CAD024009C9FA1 /* UILabel+.swift */,
+				276CC76429CAD195009C9FA1 /* UIColor+.swift */,
+				276CC76029CAB999009C9FA1 /* UITableView+.swift */,
+				276CC76E29CADF51009C9FA1 /* UICollectionView+.swift */,
+				276CC77029CADF90009C9FA1 /* UIScrollView+.swift */,
+				276CC77229CADFC8009C9FA1 /* UIView+.swift */,
+				276CC77429CAE003009C9FA1 /* Date+.swift */,
+				276CC77629CAE036009C9FA1 /* URL+.swift */,
+				276CC77829CAE051009C9FA1 /* Double+.swift */,
+				276CC77A29CAE07C009C9FA1 /* WKWebView+.swift */,
+				276CC77C29CAE0BC009C9FA1 /* Extension+.swift */,
+				276CC77E29CAE130009C9FA1 /* DispatchQueue+.swift */,
+				276CC79129CBF2EC009C9FA1 /* BaseXibView.swift */,
+				276CC79329CC2ACA009C9FA1 /* Alert+.swift */,
+				276CC79529CC2B24009C9FA1 /* LoadingView.swift */,
+				276CC79729CC2BA8009C9FA1 /* TextField+.swift */,
+				276CC79929CC2C8F009C9FA1 /* GradientView.swift */,
+				276CC79B29CC2CB1009C9FA1 /* GradientButton.swift */,
+			);
+			path = extention;
+			sourceTree = "<group>";
+		};
+		276CC78429CBEA3B009C9FA1 /* toast */ = {
+			isa = PBXGroup;
+			children = (
+				276CC78529CBEA65009C9FA1 /* ShowToastViewController.swift */,
+				276CC78629CBEA65009C9FA1 /* ShowToastViewController.xib */,
+				27F4330829D3C48E00A50367 /* TTGSnackbarViewController.swift */,
+				27F4330929D3C48E00A50367 /* TTGSnackbarViewController.xib */,
+				27F4330C29D3DCFC00A50367 /* MaterialSnackBarViewController.swift */,
+				27F4330D29D3DCFC00A50367 /* MaterialSnackBarViewController.xib */,
+				276CC78D29CBEC34009C9FA1 /* ToastItemView.swift */,
+				276CC78F29CBEC3D009C9FA1 /* ToastItemView.xib */,
+			);
+			path = toast;
+			sourceTree = "<group>";
+		};
+		27A88A7A295294DD0038A7BD = {
+			isa = PBXGroup;
+			children = (
+				27A88A85295294DD0038A7BD /* LoginText */,
+				27A88A84295294DD0038A7BD /* Products */,
+				D1211049DDC27391E8761B80 /* Pods */,
+				BE3684832A5861E48A02B180 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		27A88A84295294DD0038A7BD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				27A88A83295294DD0038A7BD /* LoginText.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		27A88A85295294DD0038A7BD /* LoginText */ = {
+			isa = PBXGroup;
+			children = (
+				27A88A86295294DD0038A7BD /* AppDelegate.swift */,
+				271A829A295D7E2600D03020 /* KeychainGroup.swift */,
+				271A829B295D7E2600D03020 /* KeychainGroup.xib */,
+				27A88A9A295295170038A7BD /* ViewController.swift */,
+				27A88A9B295295170038A7BD /* ViewController.xib */,
+				272D433C2A667C880034347F /* SwiftUI */,
+				276CC78429CBEA3B009C9FA1 /* toast */,
+				276CC73D29CAAAB9009C9FA1 /* floatPannel */,
+				2732BDA329D13E3F00A89F00 /* TabBar */,
+				271737272A2496AB00519048 /* view新寫法 */,
+				276CC73829CAA3D0009C9FA1 /* swiftLearning */,
+				276CC75F29CAB952009C9FA1 /* extention */,
+				27A88A8F295294DE0038A7BD /* Assets.xcassets */,
+				27A88A91295294DE0038A7BD /* LaunchScreen.storyboard */,
+				27A88A94295294DE0038A7BD /* Info.plist */,
+			);
+			path = LoginText;
+			sourceTree = "<group>";
+		};
+		BE3684832A5861E48A02B180 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				277219CB295550590012579B /* KeychainSwift.framework */,
+				FC9BD7E2E98F8A3FC656C731 /* Pods_LoginText.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D1211049DDC27391E8761B80 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				5D3A4A0449AB5643A66A666F /* Pods-LoginText.debug.xcconfig */,
+				8004F5DECF49A5C14F523940 /* Pods-LoginText.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		27A88A82295294DD0038A7BD /* LoginText */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 27A88A97295294DE0038A7BD /* Build configuration list for PBXNativeTarget "LoginText" */;
+			buildPhases = (
+				EF6F4852BE61EA5B8ECF440C /* [CP] Check Pods Manifest.lock */,
+				27A88A7F295294DD0038A7BD /* Sources */,
+				27A88A80295294DD0038A7BD /* Frameworks */,
+				27A88A81295294DD0038A7BD /* Resources */,
+				DED3B8A62718D6FC6497CF52 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LoginText;
+			packageProductDependencies = (
+				276CC76729CAD2B6009C9FA1 /* FloatingPanel */,
+				276CC76C29CADBD4009C9FA1 /* Alamofire */,
+			);
+			productName = LoginText;
+			productReference = 27A88A83295294DD0038A7BD /* LoginText.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		27A88A7B295294DD0038A7BD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1330;
+				LastUpgradeCheck = 1330;
+				TargetAttributes = {
+					27A88A82295294DD0038A7BD = {
+						CreatedOnToolsVersion = 13.3.1;
+					};
+				};
+			};
+			buildConfigurationList = 27A88A7E295294DD0038A7BD /* Build configuration list for PBXProject "LoginText" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 27A88A7A295294DD0038A7BD;
+			packageReferences = (
+				276CC76629CAD2B6009C9FA1 /* XCRemoteSwiftPackageReference "FloatingPanel" */,
+				276CC76B29CADBD4009C9FA1 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
+			productRefGroup = 27A88A84295294DD0038A7BD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				27A88A82295294DD0038A7BD /* LoginText */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		27A88A81295294DD0038A7BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				276CC78829CBEA65009C9FA1 /* ShowToastViewController.xib in Resources */,
+				272D430C2A6670EB0034347F /* TourGuestThemeSkiView.xib in Resources */,
+				27A88A93295294DE0038A7BD /* LaunchScreen.storyboard in Resources */,
+				27F4330F29D3DCFC00A50367 /* MaterialSnackBarViewController.xib in Resources */,
+				272D430F2A6670EB0034347F /* GroupGuestThemeCruiseView.xib in Resources */,
+				272D43062A6670EB0034347F /* TourGuestThemeGolfView.xib in Resources */,
+				272D43072A6670EB0034347F /* TourThemeInfoRuleView.xib in Resources */,
+				276CC7A029CC2EBC009C9FA1 /* SheetPresentationViewController.xib in Resources */,
+				27A88A9D295295170038A7BD /* ViewController.xib in Resources */,
+				27A88A90295294DE0038A7BD /* Assets.xcassets in Resources */,
+				27F4330B29D3C48E00A50367 /* TTGSnackbarViewController.xib in Resources */,
+				276CC74129CAAB19009C9FA1 /* FloatingPannelViewController.xib in Resources */,
+				272D43052A6670EB0034347F /* GroupGuestThemeGolfView.xib in Resources */,
+				272D43342A667B3C0034347F /* LTPhoneCountryCodeViewController.xib in Resources */,
+				276CC73729CAA2FA009C9FA1 /* SwiftLearningTableViewController.xib in Resources */,
+				272D43092A6670EB0034347F /* TourGuestThemeBikeView.xib in Resources */,
+				272D430B2A6670EB0034347F /* GroupGuestThemeBikeView.xib in Resources */,
+				272D430D2A6670EB0034347F /* GroupGuestThemeSkiView.xib in Resources */,
+				276CC78329CAEA5F009C9FA1 /* FloatingPannelItemViewController.xib in Resources */,
+				272D43152A6670EB0034347F /* TourGuestThemeView.xib in Resources */,
+				271A829D295D7E2600D03020 /* KeychainGroup.xib in Resources */,
+				2732BDA229D13E3700A89F00 /* ButtomTabBarViewController.xib in Resources */,
+				276CC73C29CAA409009C9FA1 /* SwiftLearningTableViewCell.xib in Resources */,
+				272D43352A667B3C0034347F /* LTPhoneCountryCodeCell.xib in Resources */,
+				276CC79029CBEC3D009C9FA1 /* ToastItemView.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		DED3B8A62718D6FC6497CF52 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LoginText/Pods-LoginText-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LoginText/Pods-LoginText-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-LoginText/Pods-LoginText-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		EF6F4852BE61EA5B8ECF440C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-LoginText-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		27A88A7F295294DD0038A7BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2732BDA129D13E3700A89F00 /* ButtomTabBarViewController.swift in Sources */,
+				272D433B2A667C070034347F /* LTPhoneCountryViewModel.swift in Sources */,
+				272D43362A667B3C0034347F /* LTPhoneCountryCodeCell.swift in Sources */,
+				276CC74029CAAB19009C9FA1 /* FloatingPannelViewController.swift in Sources */,
+				27A88A9C295295170038A7BD /* ViewController.swift in Sources */,
+				272D43112A6670EB0034347F /* TourGuestThemeSkiView.swift in Sources */,
+				276CC76F29CADF51009C9FA1 /* UICollectionView+.swift in Sources */,
+				276CC76A29CADA7C009C9FA1 /* String+.swift in Sources */,
+				272D43122A6670EB0034347F /* GroupGuestThemeBikeView.swift in Sources */,
+				272D43102A6670EB0034347F /* GroupGuestThemeGolfView.swift in Sources */,
+				276CC76329CAD024009C9FA1 /* UILabel+.swift in Sources */,
+				272D430A2A6670EB0034347F /* TourGuestThemeBikeView.swift in Sources */,
+				276CC79229CBF2EC009C9FA1 /* BaseXibView.swift in Sources */,
+				276CC78229CAEA5F009C9FA1 /* FloatingPannelItemViewController.swift in Sources */,
+				276CC73629CAA2FA009C9FA1 /* SwiftLearningTableViewController.swift in Sources */,
+				276CC79A29CC2C8F009C9FA1 /* GradientView.swift in Sources */,
+				276CC76129CAB999009C9FA1 /* UITableView+.swift in Sources */,
+				276CC77529CAE003009C9FA1 /* Date+.swift in Sources */,
+				276CC79429CC2ACA009C9FA1 /* Alert+.swift in Sources */,
+				27A88A87295294DD0038A7BD /* AppDelegate.swift in Sources */,
+				276CC73B29CAA409009C9FA1 /* SwiftLearningTableViewCell.swift in Sources */,
+				276CC77729CAE036009C9FA1 /* URL+.swift in Sources */,
+				272D432C2A667AE10034347F /* LTPhoneTextField.swift in Sources */,
+				27F4330A29D3C48E00A50367 /* TTGSnackbarViewController.swift in Sources */,
+				276CC77B29CAE07C009C9FA1 /* WKWebView+.swift in Sources */,
+				272D43082A6670EB0034347F /* TourGuestThemeGolfView.swift in Sources */,
+				27F4330E29D3DCFC00A50367 /* MaterialSnackBarViewController.swift in Sources */,
+				276CC77129CADF90009C9FA1 /* UIScrollView+.swift in Sources */,
+				276CC78729CBEA65009C9FA1 /* ShowToastViewController.swift in Sources */,
+				276CC78E29CBEC34009C9FA1 /* ToastItemView.swift in Sources */,
+				276CC79F29CC2EBB009C9FA1 /* SheetPresentationViewController.swift in Sources */,
+				276CC79629CC2B24009C9FA1 /* LoadingView.swift in Sources */,
+				276CC79829CC2BA8009C9FA1 /* TextField+.swift in Sources */,
+				272D43042A6670EB0034347F /* GroupGuestThemeView.swift in Sources */,
+				272D432B2A667AE10034347F /* LTFloatTitleTextField.swift in Sources */,
+				272D43132A6670EB0034347F /* TourThemeInfoRuleView.swift in Sources */,
+				272D433A2A667C070034347F /* LTPhoneCountryCodeViewModel.swift in Sources */,
+				276CC79C29CC2CB1009C9FA1 /* GradientButton.swift in Sources */,
+				276CC77F29CAE130009C9FA1 /* DispatchQueue+.swift in Sources */,
+				27D05EAB2A807EBC002B13CD /* SwiftLearningModel.swift in Sources */,
+				272D43032A6670EB0034347F /* TourGuestThemeView.swift in Sources */,
+				272D432D2A667AE10034347F /* LTTextField.swift in Sources */,
+				276CC77329CADFC8009C9FA1 /* UIView+.swift in Sources */,
+				272D430E2A6670EB0034347F /* GroupGuestThemeCruiseView.swift in Sources */,
+				271A829C295D7E2600D03020 /* KeychainGroup.swift in Sources */,
+				272D433E2A667EEC0034347F /* SwiftUIView.swift in Sources */,
+				276CC77929CAE051009C9FA1 /* Double+.swift in Sources */,
+				276CC76529CAD195009C9FA1 /* UIColor+.swift in Sources */,
+				276CC77D29CAE0BC009C9FA1 /* Extension+.swift in Sources */,
+				272D43142A6670EB0034347F /* GroupGuestThemeSkiView.swift in Sources */,
+				272D43332A667B3C0034347F /* LTPhoneCountryCodeViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		27A88A91295294DE0038A7BD /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				27A88A92295294DE0038A7BD /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		27A88A95295294DE0038A7BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		27A88A96295294DE0038A7BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		27A88A98295294DE0038A7BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5D3A4A0449AB5643A66A666F /* Pods-LoginText.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LoginText/LoginText.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WUQNUF29GU;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LoginText/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LoginText;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liontechnology.LoginText;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		27A88A99295294DE0038A7BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8004F5DECF49A5C14F523940 /* Pods-LoginText.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LoginText/LoginText.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WUQNUF29GU;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LoginText/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LoginText;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liontechnology.LoginText;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		27A88A7E295294DD0038A7BD /* Build configuration list for PBXProject "LoginText" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				27A88A95295294DE0038A7BD /* Debug */,
+				27A88A96295294DE0038A7BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		27A88A97295294DE0038A7BD /* Build configuration list for PBXNativeTarget "LoginText" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				27A88A98295294DE0038A7BD /* Debug */,
+				27A88A99295294DE0038A7BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		276CC76629CAD2B6009C9FA1 /* XCRemoteSwiftPackageReference "FloatingPanel" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/scenee/FloatingPanel";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 2.6.0;
+			};
+		};
+		276CC76B29CADBD4009C9FA1 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 5.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		276CC76729CAD2B6009C9FA1 /* FloatingPanel */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 276CC76629CAD2B6009C9FA1 /* XCRemoteSwiftPackageReference "FloatingPanel" */;
+			productName = FloatingPanel;
+		};
+		276CC76C29CADBD4009C9FA1 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 276CC76B29CADBD4009C9FA1 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 27A88A7B295294DD0038A7BD /* Project object */;
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+    <g fill="none" fill-rule="evenodd">
+        <g fill-rule="nonzero" stroke="#E10500">
+            <g>
+                <g>
+                    <path stroke-width="1.17" d="M9 0C4.03 0 0 3.526 0 7.875c0 2.486 1.32 4.699 3.375 6.142V18l3.943-2.392c.545.09 1.107.142 1.682.142 4.97 0 9-3.526 9-7.875C18 3.525 13.97 0 9 0z" transform="translate(-24 -416) translate(24 416) translate(1 1)"/>
+                    <path fill="#E10500" stroke-width=".5" d="M11.813 9.563H6.186c-.31 0-.562.252-.562.562 0 .31.252.563.563.563h5.625c.31 0 .562-.253.562-.563 0-.31-.252-.563-.563-.563zM12.938 6.188H5.061c-.31 0-.562.252-.562.562 0 .31.252.563.563.563h7.875c.31 0 .562-.252.562-.563 0-.31-.252-.563-.563-.563z" transform="translate(-24 -416) translate(24 416) translate(1 1)"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

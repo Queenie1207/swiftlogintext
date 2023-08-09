@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina5_5" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="TourThemeInfoRuleView" customModule="LiontravelApp" customModuleProvider="target"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="396" height="275"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="2aZ-o3-i5U">
+                    <rect key="frame" x="24" y="18" width="348" height="247"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jUA-qG-lhO">
+                            <rect key="frame" x="0.0" y="0.0" width="348" height="247"/>
+                            <mutableString key="text">1. 確認能控制自己在雪場的行動力，隨時能停下來，避免撞到其它人或事物。
+2. 滑行在你前方的滑雪者擁有優先通行權，你有責任及義務避開他們。
+3. 不要任意停止在會阻礙到其它人滑行或是無法被上方滑雪者看到的位置。
+4. 在準備開始滑行，或是要進入有滑道交會之處，請先確認上方無人或等待其通過後再行出發。
+5. 如果你身處或是目擊雪場上之意外事故，儘可能保留事過現場，並確認位置立即向纜車站人員或救護員請求援助。
+6. 確實穿配符合標準的器材，以避免不適當的器材造成的麻煩。（如不確定是否合於標準可請教綀協助檢查)
+7. 注意及遵守雪場上的標示和警告。
+8. 禁止進入關閉的滑道和區域。
+9. 過量飲酒或吃違禁藥物會導致自我控制能力下降，嚴格禁止搭乘纜車或滑雪。
+10. 你必須確認自己對搭乘䌫車有足夠的控制能力和基本認識，如果有任何問題可直接詢問教練或纜車站工作人員。</mutableString>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <color key="textColor" red="0.13333333333333333" green="0.13333333333333333" blue="0.13333333333333333" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="jUA-qG-lhO" firstAttribute="leading" secondItem="2aZ-o3-i5U" secondAttribute="leading" id="DPu-yR-IxH"/>
+                        <constraint firstItem="jUA-qG-lhO" firstAttribute="top" secondItem="2aZ-o3-i5U" secondAttribute="top" id="J2E-jU-CD8"/>
+                        <constraint firstAttribute="trailing" secondItem="jUA-qG-lhO" secondAttribute="trailing" id="UuN-XK-Vga"/>
+                        <constraint firstAttribute="bottom" secondItem="jUA-qG-lhO" secondAttribute="bottom" id="VhX-my-7pB"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="2aZ-o3-i5U" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="24" id="F8m-3Q-llN"/>
+                <constraint firstItem="2aZ-o3-i5U" firstAttribute="top" secondItem="vUN-kp-3ea" secondAttribute="top" constant="18" id="WwR-0z-Cff"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="2aZ-o3-i5U" secondAttribute="trailing" constant="24" id="bhX-Go-Kjw"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="bottom" secondItem="2aZ-o3-i5U" secondAttribute="bottom" constant="10" id="cqE-TE-nvX"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="-75.362318840579718" y="337.90760869565219"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

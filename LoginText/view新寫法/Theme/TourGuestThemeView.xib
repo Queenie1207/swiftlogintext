@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina5_5" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="TourGuestThemeView" customModule="LiontravelApp" customModuleProvider="target"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="476" height="1383"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="22" translatesAutoresizingMaskIntoConstraints="NO" id="ThI-ja-zMH">
+                    <rect key="frame" x="0.0" y="0.0" width="476" height="1277.6666666666667"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="N5V-la-pzi">
+                            <rect key="frame" x="0.0" y="0.0" width="476" height="157.66666666666666"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vmt-co-geX">
+                                    <rect key="frame" x="0.0" y="0.0" width="476" height="133.66666666666666"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" priority="250" id="oEQ-Pi-XiZ"/>
+                                    </constraints>
+                                    <string key="text">請依個人狀況、需求，詳細填寫以上滑雪資料。
+自備個人雪衣褲及雪具者，免填個人身高、體重、腳掌長;身高、體重輸入整數，腳掌長至小數點以下第1位。
+勾選機票自理者，不代表本公司已成功受理機票自理需求，必須依照當團報名狀況，再由服務人員聯絡確認機票自理的需求及金額。
+房型選擇注意事項，不論您選擇3人或4人房房型，本公司皆無法保證一定能幫您湊齊人數找到室友，因此最後將由服務人員確認房型及金額，另以電話通知。</string>
+                                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                    <color key="textColor" red="0.27450980392156865" green="0.27450980392156865" blue="0.26666666666666666" alpha="1" colorSpace="calibratedRGB"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="fqN-U2-P0q">
+                                    <rect key="frame" x="0.0" y="141.66666666666666" width="476" height="16"/>
+                                    <subviews>
+                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="icon_attention_circle" translatesAutoresizingMaskIntoConstraints="NO" id="srz-Lo-RmG">
+                                            <rect key="frame" x="0.0" y="2" width="12" height="12"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="12" id="5aU-nb-huc"/>
+                                                <constraint firstAttribute="width" constant="12" id="dLA-jD-1wW"/>
+                                            </constraints>
+                                        </imageView>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="查看雪場安全守則" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5Fu-Hl-R98">
+                                            <rect key="frame" x="18" y="0.0" width="458" height="16"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                            <color key="textColor" name="strawberry"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LUs-Xx-wIL" userLabel="查看雪場安全守則">
+                                            <rect key="frame" x="0.0" y="0.0" width="476" height="16"/>
+                                            <state key="normal" title="Button"/>
+                                            <buttonConfiguration key="configuration" style="plain" title=" "/>
+                                        </button>
+                                    </subviews>
+                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    <constraints>
+                                        <constraint firstAttribute="trailing" secondItem="5Fu-Hl-R98" secondAttribute="trailing" id="6uR-uZ-ZuW"/>
+                                        <constraint firstItem="srz-Lo-RmG" firstAttribute="centerY" secondItem="fqN-U2-P0q" secondAttribute="centerY" id="9Ce-MZ-u8l"/>
+                                        <constraint firstItem="srz-Lo-RmG" firstAttribute="leading" secondItem="fqN-U2-P0q" secondAttribute="leading" id="BOP-fH-up9"/>
+                                        <constraint firstAttribute="height" constant="16" id="ELO-CU-0QL"/>
+                                        <constraint firstAttribute="bottom" secondItem="LUs-Xx-wIL" secondAttribute="bottom" id="HNR-Gk-JJ0"/>
+                                        <constraint firstAttribute="bottom" secondItem="5Fu-Hl-R98" secondAttribute="bottom" id="Tnd-n3-mK3"/>
+                                        <constraint firstItem="5Fu-Hl-R98" firstAttribute="leading" secondItem="srz-Lo-RmG" secondAttribute="trailing" constant="6" id="YV5-Yj-zAX"/>
+                                        <constraint firstItem="LUs-Xx-wIL" firstAttribute="leading" secondItem="fqN-U2-P0q" secondAttribute="leading" id="cKq-Y3-rEd"/>
+                                        <constraint firstItem="LUs-Xx-wIL" firstAttribute="top" secondItem="fqN-U2-P0q" secondAttribute="top" id="gzh-ln-44W"/>
+                                        <constraint firstItem="5Fu-Hl-R98" firstAttribute="top" secondItem="fqN-U2-P0q" secondAttribute="top" id="hjC-87-tc1"/>
+                                        <constraint firstAttribute="trailing" secondItem="LUs-Xx-wIL" secondAttribute="trailing" id="rV8-0D-0RA"/>
+                                    </constraints>
+                                </view>
+                            </subviews>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstItem="vmt-co-geX" firstAttribute="top" secondItem="N5V-la-pzi" secondAttribute="top" id="8zT-Lw-BsA"/>
+                                <constraint firstItem="vmt-co-geX" firstAttribute="leading" secondItem="N5V-la-pzi" secondAttribute="leading" id="Hmx-57-ZdJ"/>
+                                <constraint firstAttribute="trailing" secondItem="vmt-co-geX" secondAttribute="trailing" id="KHI-bh-XIR"/>
+                                <constraint firstAttribute="trailing" secondItem="fqN-U2-P0q" secondAttribute="trailing" id="OZ3-GH-0Ob"/>
+                                <constraint firstItem="fqN-U2-P0q" firstAttribute="leading" secondItem="N5V-la-pzi" secondAttribute="leading" id="ZB7-at-RqI"/>
+                                <constraint firstItem="fqN-U2-P0q" firstAttribute="top" secondItem="vmt-co-geX" secondAttribute="bottom" constant="8" id="Zc7-AJ-k2N"/>
+                                <constraint firstAttribute="bottom" secondItem="fqN-U2-P0q" secondAttribute="bottom" id="uz5-gK-dC2"/>
+                            </constraints>
+                        </view>
+                        <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="選擇" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="yCc-nb-bSk" userLabel="活動選擇" customClass="LTFloatTitleTextField" customModule="LiontravelApp" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="179.66666666666666" width="476" height="60"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60" id="PX4-ob-4nr"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isRequired" value="YES"/>
+                                <userDefinedRuntimeAttribute type="string" keyPath="title" value="活動選擇"/>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isInputBoxType" value="YES"/>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="選擇" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="277-aM-ans" userLabel="級數選擇" customClass="LTFloatTitleTextField" customModule="LiontravelApp" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="261.66666666666669" width="476" height="60"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60" id="k8A-5w-4lF"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="string" keyPath="title" value="級數選擇"/>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isRequired" value="YES"/>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isInputBoxType" value="YES"/>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="身高(cm)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="CrT-sT-c6Z" customClass="LTFloatTitleTextField" customModule="LiontravelApp" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="343.66666666666669" width="476" height="60"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60" id="Eca-d7-UWv"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isRequired" value="YES"/>
+                                <userDefinedRuntimeAttribute type="string" keyPath="title" value="身高"/>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="體重(kg)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="soG-Zp-9BR" customClass="LTFloatTitleTextField" customModule="LiontravelApp" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="425.66666666666669" width="476" height="60"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60" id="H5E-WK-FKA"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isRequired" value="YES"/>
+                                <userDefinedRuntimeAttribute type="string" keyPath="title" value="體重"/>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="腳掌長(cm)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="m9M-yu-PWF" customClass="LTFloatTitleTextField" customModule="LiontravelApp" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="507.66666666666674" width="476" height="60"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60" id="2gT-eS-Bmf"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isRequired" value="YES"/>
+                                <userDefinedRuntimeAttribute type="string" keyPath="title" value="腳掌長"/>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="選擇單車" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="pz2-EY-Hdm" customClass="LTFloatTitleTextField" customModule="LiontravelApp" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="589.66666666666663" width="476" height="60"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60" id="7Tw-7m-SoA"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isRequired" value="YES"/>
+                                <userDefinedRuntimeAttribute type="string" keyPath="title" value="單車"/>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="選擇尺寸" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Ulw-nG-Hz0" customClass="LTFloatTitleTextField" customModule="LiontravelApp" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="671.66666666666663" width="476" height="60"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60" id="Mcy-dH-4oZ"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isRequired" value="YES"/>
+                                <userDefinedRuntimeAttribute type="string" keyPath="title" value="車衣尺寸"/>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="選擇" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Ljb-1Y-wVD" userLabel="職能分級" customClass="LTFloatTitleTextField" customModule="LiontravelApp" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="753.66666666666663" width="476" height="60"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60" id="E9Z-7I-vpE"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isRequired" value="YES"/>
+                                <userDefinedRuntimeAttribute type="string" keyPath="title" value="職能分級"/>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Txb-Hv-kBv">
+                            <rect key="frame" x="0.0" y="835.66666666666663" width="476" height="194.99999999999989"/>
+                            <subviews>
+                                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="MG0-Uw-dTi">
+                                    <rect key="frame" x="0.0" y="0.0" width="476" height="18"/>
+                                    <subviews>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="騎車經驗" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aWB-f3-2qf">
+                                            <rect key="frame" x="0.0" y="0.0" width="476" height="18"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="18" id="i06-za-mki"/>
+                                            </constraints>
+                                            <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                            <color key="textColor" red="0.1333333333" green="0.1333333333" blue="0.1333333333" alpha="1" colorSpace="calibratedRGB"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="自由行旅遊商品可在此備註說明飯店優先順序" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0zY-zd-0FT">
+                                            <rect key="frame" x="0.0" y="0.0" width="476" height="0.0"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                            <color key="textColor" red="0.2666666667" green="0.2666666667" blue="0.2666666667" alpha="1" colorSpace="calibratedRGB"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                </stackView>
+                                <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" contentInsetAdjustmentBehavior="never" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="gcU-yY-nBt">
+                                    <rect key="frame" x="0.0" y="28" width="476" height="150"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="150" id="h3O-CW-7cq"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                    <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                            <integer key="value" value="1"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                            <color key="value" red="0.2666666667" green="0.2666666667" blue="0.2666666667" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                            <real key="value" value="6"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="string" keyPath="placeholder" value="騎車經驗，限中英數字770字"/>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="placeholderColor">
+                                            <color key="value" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="calibratedRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                </textView>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="BHt-Mf-itM">
+                                    <rect key="frame" x="0.0" y="181" width="476" height="14"/>
+                                    <subviews>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="只能輸入150字喔！" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z9K-td-hIa">
+                                            <rect key="frame" x="0.0" y="0.0" width="89.333333333333329" height="14"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="14" id="omX-Oe-h3Y"/>
+                                            </constraints>
+                                            <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                            <color key="textColor" name="strawberry"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0/150" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Mju-YC-Due">
+                                            <rect key="frame" x="448.66666666666669" y="0.0" width="27.333333333333314" height="14"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="14" id="Amx-Td-t0b"/>
+                                            </constraints>
+                                            <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                            <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    <constraints>
+                                        <constraint firstItem="Mju-YC-Due" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="Z9K-td-hIa" secondAttribute="trailing" constant="8" id="Ihd-Ja-x7Y"/>
+                                        <constraint firstItem="Z9K-td-hIa" firstAttribute="leading" secondItem="BHt-Mf-itM" secondAttribute="leading" id="Lnn-x0-0yo"/>
+                                        <constraint firstAttribute="bottom" secondItem="Mju-YC-Due" secondAttribute="bottom" id="YKX-Re-Dsi"/>
+                                        <constraint firstAttribute="trailing" secondItem="Mju-YC-Due" secondAttribute="trailing" id="fIf-VY-3Uy"/>
+                                        <constraint firstAttribute="bottom" secondItem="Z9K-td-hIa" secondAttribute="bottom" id="iFM-QX-c3I"/>
+                                        <constraint firstItem="Mju-YC-Due" firstAttribute="top" secondItem="BHt-Mf-itM" secondAttribute="top" id="qka-YN-zjr"/>
+                                        <constraint firstItem="Z9K-td-hIa" firstAttribute="top" secondItem="BHt-Mf-itM" secondAttribute="top" id="xwu-rc-FxR"/>
+                                    </constraints>
+                                </view>
+                            </subviews>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstItem="gcU-yY-nBt" firstAttribute="top" secondItem="MG0-Uw-dTi" secondAttribute="bottom" constant="10.000000000000018" id="9ar-cS-b8x"/>
+                                <constraint firstItem="MG0-Uw-dTi" firstAttribute="top" secondItem="Txb-Hv-kBv" secondAttribute="top" id="Bjp-4B-4Na"/>
+                                <constraint firstAttribute="trailing" secondItem="MG0-Uw-dTi" secondAttribute="trailing" id="C48-SG-DOn"/>
+                                <constraint firstAttribute="trailing" secondItem="BHt-Mf-itM" secondAttribute="trailing" id="Cq9-8d-x9j"/>
+                                <constraint firstAttribute="trailing" secondItem="gcU-yY-nBt" secondAttribute="trailing" id="DUI-O9-clQ"/>
+                                <constraint firstItem="MG0-Uw-dTi" firstAttribute="leading" secondItem="Txb-Hv-kBv" secondAttribute="leading" id="KeH-d5-Uug"/>
+                                <constraint firstAttribute="bottom" secondItem="BHt-Mf-itM" secondAttribute="bottom" id="fN8-CO-VpW"/>
+                                <constraint firstItem="gcU-yY-nBt" firstAttribute="leading" secondItem="Txb-Hv-kBv" secondAttribute="leading" id="hs6-c4-wYe"/>
+                                <constraint firstItem="BHt-Mf-itM" firstAttribute="leading" secondItem="Txb-Hv-kBv" secondAttribute="leading" id="jCi-uc-6db"/>
+                                <constraint firstItem="BHt-Mf-itM" firstAttribute="top" secondItem="gcU-yY-nBt" secondAttribute="bottom" constant="3" id="qAL-O6-uPP"/>
+                            </constraints>
+                        </view>
+                        <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="選擇" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="eSp-Ak-b20" userLabel="希望開球時段" customClass="LTFloatTitleTextField" customModule="LiontravelApp" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="1052.6666666666667" width="476" height="60"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60" id="HEX-8X-6bC"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isRequired" value="YES"/>
+                                <userDefinedRuntimeAttribute type="string" keyPath="title" value="希望開球時段"/>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="21" translatesAutoresizingMaskIntoConstraints="NO" id="jx2-yh-J1R">
+                            <rect key="frame" x="0.0" y="1134.6666666666667" width="476" height="143"/>
+                            <subviews>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="hYf-dk-RdF">
+                                    <rect key="frame" x="0.0" y="0.0" width="476" height="20"/>
+                                    <subviews>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FO5-LH-sY3">
+                                            <rect key="frame" x="0.0" y="1" width="18" height="18"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" constant="18" id="6uc-SV-3G6"/>
+                                                <constraint firstAttribute="height" constant="18" id="jmw-hv-EA9"/>
+                                            </constraints>
+                                            <state key="normal" image="btn_checkbox_n"/>
+                                            <state key="selected" image="btn_checkbox_h"/>
+                                        </button>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="自備球具" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bTe-Tv-vkA">
+                                            <rect key="frame" x="24" y="0.0" width="452" height="20"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                            <color key="textColor" white="0.0" alpha="0.87" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2Pc-8I-MXh" userLabel="自備球具">
+                                            <rect key="frame" x="0.0" y="0.0" width="476" height="20"/>
+                                            <state key="normal" title="Button"/>
+                                            <buttonConfiguration key="configuration" style="plain" title=" "/>
+                                        </button>
+                                    </subviews>
+                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    <constraints>
+                                        <constraint firstItem="bTe-Tv-vkA" firstAttribute="leading" secondItem="FO5-LH-sY3" secondAttribute="trailing" constant="6" id="9Jx-dq-MJp"/>
+                                        <constraint firstItem="FO5-LH-sY3" firstAttribute="leading" secondItem="hYf-dk-RdF" secondAttribute="leading" id="ROY-zK-FDd"/>
+                                        <constraint firstAttribute="bottom" secondItem="2Pc-8I-MXh" secondAttribute="bottom" id="Rlg-3z-w2i"/>
+                                        <constraint firstItem="2Pc-8I-MXh" firstAttribute="leading" secondItem="hYf-dk-RdF" secondAttribute="leading" id="Var-ui-Jxa"/>
+                                        <constraint firstItem="FO5-LH-sY3" firstAttribute="centerY" secondItem="hYf-dk-RdF" secondAttribute="centerY" id="bUg-Xy-8h2"/>
+                                        <constraint firstAttribute="bottom" secondItem="bTe-Tv-vkA" secondAttribute="bottom" id="eb5-xX-qCP"/>
+                                        <constraint firstAttribute="height" constant="20" id="jIo-xh-AWN"/>
+                                        <constraint firstAttribute="trailing" secondItem="bTe-Tv-vkA" secondAttribute="trailing" id="sbz-XR-Eyc"/>
+                                        <constraint firstAttribute="trailing" secondItem="2Pc-8I-MXh" secondAttribute="trailing" id="sy4-2B-h3T"/>
+                                        <constraint firstItem="bTe-Tv-vkA" firstAttribute="top" secondItem="hYf-dk-RdF" secondAttribute="top" id="wCt-aU-Nk4"/>
+                                        <constraint firstItem="2Pc-8I-MXh" firstAttribute="top" secondItem="hYf-dk-RdF" secondAttribute="top" id="z9O-7e-ghq"/>
+                                    </constraints>
+                                </view>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="saY-6g-5mp">
+                                    <rect key="frame" x="0.0" y="41" width="476" height="20"/>
+                                    <subviews>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="sTV-0L-bbl">
+                                            <rect key="frame" x="0.0" y="1" width="18" height="18"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" constant="18" id="SyO-tS-Hb5"/>
+                                                <constraint firstAttribute="height" constant="18" id="q8J-St-xnC"/>
+                                            </constraints>
+                                            <state key="normal" image="btn_checkbox_n"/>
+                                            <state key="selected" image="btn_checkbox_h"/>
+                                        </button>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="需要球車" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HnY-bX-r1r">
+                                            <rect key="frame" x="24" y="0.0" width="452" height="20"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                            <color key="textColor" white="0.0" alpha="0.87" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5vu-q7-sy4" userLabel="需要球車">
+                                            <rect key="frame" x="0.0" y="0.0" width="476" height="20"/>
+                                            <state key="normal" title="Button"/>
+                                            <buttonConfiguration key="configuration" style="plain" title=" "/>
+                                        </button>
+                                    </subviews>
+                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    <constraints>
+                                        <constraint firstItem="HnY-bX-r1r" firstAttribute="leading" secondItem="sTV-0L-bbl" secondAttribute="trailing" constant="6" id="3SH-Qb-cI9"/>
+                                        <constraint firstAttribute="trailing" secondItem="5vu-q7-sy4" secondAttribute="trailing" id="42c-VY-eFq"/>
+                                        <constraint firstAttribute="bottom" secondItem="HnY-bX-r1r" secondAttribute="bottom" id="D1d-Pr-m5i"/>
+                                        <constraint firstAttribute="bottom" secondItem="5vu-q7-sy4" secondAttribute="bottom" id="RPL-at-7at"/>
+                                        <constraint firstAttribute="trailing" secondItem="HnY-bX-r1r" secondAttribute="trailing" id="UZa-iX-PCS"/>
+                                        <constraint firstItem="HnY-bX-r1r" firstAttribute="top" secondItem="saY-6g-5mp" secondAttribute="top" id="eMZ-X5-IJ6"/>
+                                        <constraint firstItem="5vu-q7-sy4" firstAttribute="top" secondItem="saY-6g-5mp" secondAttribute="top" id="hkO-75-quZ"/>
+                                        <constraint firstItem="sTV-0L-bbl" firstAttribute="leading" secondItem="saY-6g-5mp" secondAttribute="leading" id="kpy-Ds-kJ6"/>
+                                        <constraint firstItem="sTV-0L-bbl" firstAttribute="centerY" secondItem="saY-6g-5mp" secondAttribute="centerY" id="oZB-hj-UcX"/>
+                                        <constraint firstItem="5vu-q7-sy4" firstAttribute="leading" secondItem="saY-6g-5mp" secondAttribute="leading" id="u7D-bC-PyI"/>
+                                        <constraint firstAttribute="height" constant="20" id="weP-CQ-ndN"/>
+                                    </constraints>
+                                </view>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="etu-cn-w1i">
+                                    <rect key="frame" x="0.0" y="82" width="476" height="20"/>
+                                    <subviews>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uKN-hf-t77">
+                                            <rect key="frame" x="0.0" y="1" width="18" height="18"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" constant="18" id="Yw0-mv-oGa"/>
+                                                <constraint firstAttribute="height" constant="18" id="nco-2q-mb4"/>
+                                            </constraints>
+                                            <state key="normal" image="btn_checkbox_n"/>
+                                            <state key="selected" image="btn_checkbox_h"/>
+                                        </button>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="需要桿弟" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="srQ-ZR-dAH">
+                                            <rect key="frame" x="24" y="0.0" width="452" height="20"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                            <color key="textColor" white="0.0" alpha="0.87" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ihe-9h-0i9" userLabel="需要桿弟">
+                                            <rect key="frame" x="0.0" y="0.0" width="476" height="20"/>
+                                            <state key="normal" title="Button"/>
+                                            <buttonConfiguration key="configuration" style="plain" title=" "/>
+                                        </button>
+                                    </subviews>
+                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    <constraints>
+                                        <constraint firstItem="uKN-hf-t77" firstAttribute="centerY" secondItem="etu-cn-w1i" secondAttribute="centerY" id="8Hb-F7-3aw"/>
+                                        <constraint firstItem="uKN-hf-t77" firstAttribute="leading" secondItem="etu-cn-w1i" secondAttribute="leading" id="Bbh-Ao-Gkw"/>
+                                        <constraint firstAttribute="height" constant="20" id="MyY-Zb-318"/>
+                                        <constraint firstItem="srQ-ZR-dAH" firstAttribute="leading" secondItem="uKN-hf-t77" secondAttribute="trailing" constant="6" id="Q7h-3Z-wJZ"/>
+                                        <constraint firstItem="srQ-ZR-dAH" firstAttribute="top" secondItem="etu-cn-w1i" secondAttribute="top" id="RVE-Dh-6lu"/>
+                                        <constraint firstAttribute="bottom" secondItem="srQ-ZR-dAH" secondAttribute="bottom" id="hXa-8h-ixb"/>
+                                        <constraint firstItem="Ihe-9h-0i9" firstAttribute="top" secondItem="etu-cn-w1i" secondAttribute="top" id="oyI-hh-2Ug"/>
+                                        <constraint firstAttribute="trailing" secondItem="srQ-ZR-dAH" secondAttribute="trailing" id="pex-fG-0LR"/>
+                                        <constraint firstAttribute="trailing" secondItem="Ihe-9h-0i9" secondAttribute="trailing" id="rE4-NZ-fRw"/>
+                                        <constraint firstAttribute="bottom" secondItem="Ihe-9h-0i9" secondAttribute="bottom" id="sbO-BL-UcJ"/>
+                                        <constraint firstItem="Ihe-9h-0i9" firstAttribute="leading" secondItem="etu-cn-w1i" secondAttribute="leading" id="wET-by-EGt"/>
+                                    </constraints>
+                                </view>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="lMd-1P-aNs">
+                                    <rect key="frame" x="0.0" y="123" width="476" height="20"/>
+                                    <subviews>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xQt-UG-uwZ">
+                                            <rect key="frame" x="0.0" y="1" width="18" height="18"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="18" id="C64-8h-CMs"/>
+                                                <constraint firstAttribute="width" constant="18" id="dct-k0-oll"/>
+                                            </constraints>
+                                            <state key="normal" image="btn_checkbox_n"/>
+                                            <state key="selected" image="btn_checkbox_h"/>
+                                        </button>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="需要導遊" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Di3-Ih-epj">
+                                            <rect key="frame" x="24" y="0.0" width="452" height="20"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                            <color key="textColor" white="0.0" alpha="0.87" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Oqw-2Z-DaG" userLabel="需要導遊">
+                                            <rect key="frame" x="0.0" y="0.0" width="476" height="20"/>
+                                            <state key="normal" title="Button"/>
+                                            <buttonConfiguration key="configuration" style="plain" title=" "/>
+                                        </button>
+                                    </subviews>
+                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    <constraints>
+                                        <constraint firstItem="Di3-Ih-epj" firstAttribute="leading" secondItem="xQt-UG-uwZ" secondAttribute="trailing" constant="6" id="1gv-ay-qnV"/>
+                                        <constraint firstAttribute="trailing" secondItem="Oqw-2Z-DaG" secondAttribute="trailing" id="1tI-Hu-W28"/>
+                                        <constraint firstItem="xQt-UG-uwZ" firstAttribute="leading" secondItem="lMd-1P-aNs" secondAttribute="leading" id="3gl-29-e9L"/>
+                                        <constraint firstAttribute="bottom" secondItem="Di3-Ih-epj" secondAttribute="bottom" id="5qz-2v-19m"/>
+                                        <constraint firstItem="xQt-UG-uwZ" firstAttribute="centerY" secondItem="lMd-1P-aNs" secondAttribute="centerY" id="D2m-g1-XnK"/>
+                                        <constraint firstAttribute="bottom" secondItem="Oqw-2Z-DaG" secondAttribute="bottom" id="FUa-At-LNX"/>
+                                        <constraint firstAttribute="trailing" secondItem="Di3-Ih-epj" secondAttribute="trailing" id="Geq-M5-IjL"/>
+                                        <constraint firstItem="Oqw-2Z-DaG" firstAttribute="top" secondItem="lMd-1P-aNs" secondAttribute="top" id="MgD-ZX-7HO"/>
+                                        <constraint firstAttribute="height" constant="20" id="Pv7-hf-uC4"/>
+                                        <constraint firstItem="Di3-Ih-epj" firstAttribute="top" secondItem="lMd-1P-aNs" secondAttribute="top" id="fVh-sK-HlG"/>
+                                        <constraint firstItem="Oqw-2Z-DaG" firstAttribute="leading" secondItem="lMd-1P-aNs" secondAttribute="leading" id="grq-nt-KGW"/>
+                                    </constraints>
+                                </view>
+                            </subviews>
+                        </stackView>
+                    </subviews>
+                </stackView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="ThI-ja-zMH" secondAttribute="trailing" id="2Ma-Ab-1Do"/>
+                <constraint firstItem="ThI-ja-zMH" firstAttribute="top" secondItem="vUN-kp-3ea" secondAttribute="top" id="ng3-zt-FDw"/>
+                <constraint firstItem="ThI-ja-zMH" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="zYO-Aa-GN8"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="-39.130434782608695" y="405.57065217391306"/>
+        </view>
+    </objects>
+    <designables>
+        <designable name="277-aM-ans">
+            <size key="intrinsicContentSize" width="56.666666666666664" height="34"/>
+        </designable>
+        <designable name="CrT-sT-c6Z">
+            <size key="intrinsicContentSize" width="86.666666666666671" height="34"/>
+        </designable>
+        <designable name="Ljb-1Y-wVD">
+            <size key="intrinsicContentSize" width="56.666666666666664" height="34"/>
+        </designable>
+        <designable name="Ulw-nG-Hz0">
+            <size key="intrinsicContentSize" width="85.333333333333329" height="34"/>
+        </designable>
+        <designable name="eSp-Ak-b20">
+            <size key="intrinsicContentSize" width="56.666666666666664" height="34"/>
+        </designable>
+        <designable name="m9M-yu-PWF">
+            <size key="intrinsicContentSize" width="101" height="34"/>
+        </designable>
+        <designable name="pz2-EY-Hdm">
+            <size key="intrinsicContentSize" width="85.333333333333329" height="34"/>
+        </designable>
+        <designable name="soG-Zp-9BR">
+            <size key="intrinsicContentSize" width="82.666666666666671" height="34"/>
+        </designable>
+        <designable name="yCc-nb-bSk">
+            <size key="intrinsicContentSize" width="56.666666666666664" height="34"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="btn_checkbox_h" width="20" height="20"/>
+        <image name="btn_checkbox_n" width="20" height="20"/>
+        <image name="icon_attention_circle" width="12" height="12"/>
+        <namedColor name="strawberry">
+            <color red="0.94117647058823528" green="0.21568627450980393" blue="0.25882352941176473" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

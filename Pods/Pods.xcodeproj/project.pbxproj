@@ -1,0 +1,2308 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		009DF3CB238409DC4734E5CEA3F53403 /* MDCInkLayer.h in Headers */ = {isa = PBXBuildFile; fileRef = 71FA63D5F471829111B417995E2BD25E /* MDCInkLayer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		023569941EF2F377A6F87A87062B479A /* MDFColorCalculations.h in Headers */ = {isa = PBXBuildFile; fileRef = 1401DCF3AB186353221ED4B8D7180F40 /* MDFColorCalculations.h */; settings = {ATTRIBUTES = (Private, ); }; };
+		0241A23F3056ED2BB0E7A90A5812E254 /* MaterialAnimationTiming.h in Headers */ = {isa = PBXBuildFile; fileRef = CBE641C5F311065299A21F2FF6E3727C /* MaterialAnimationTiming.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		03219B99BEEC9AB447188784DFDF4E19 /* UIImage+MaterialRTL.m in Sources */ = {isa = PBXBuildFile; fileRef = 0E3617C5B8E7391EF664C9820B587DF2 /* UIImage+MaterialRTL.m */; };
+		04C5C793924C46D97E7DB8E77ABBBD8B /* MDCSnackbarError.h in Headers */ = {isa = PBXBuildFile; fileRef = 70112A749575F3909DD114F681FE5C97 /* MDCSnackbarError.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		09077909A19A4CDF0CF4506BC87CE85D /* MDCOverlayAnimationObserver.h in Headers */ = {isa = PBXBuildFile; fileRef = 823DAD308FCCF2F009BEEFF7D7DF4350 /* MDCOverlayAnimationObserver.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		09BD4299D752C52EC9DA5934265B22B6 /* MDCRippleTouchController.m in Sources */ = {isa = PBXBuildFile; fileRef = 47D3AC0BFF0485017CFF6E2196A3489E /* MDCRippleTouchController.m */; };
+		0A2E2959BE8CB4255BD5007D9C8AC9E8 /* MDCMath.h in Headers */ = {isa = PBXBuildFile; fileRef = 9373EA66456A6E10F6573CA1CD08B533 /* MDCMath.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0C7FEE5AB0CD94782BD549DCF9974205 /* MDFImageCalculations.m in Sources */ = {isa = PBXBuildFile; fileRef = 0CB3C4EEBC7B5978204A9D8255A0B248 /* MDFImageCalculations.m */; };
+		0CBFBBC52B77AEDD220B219AFA55B4F6 /* KeychainSwift.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F0B6A190E7B377AB11BF789977379F9 /* KeychainSwift.swift */; };
+		10309F3152052FDA27A869F9E7FA545E /* MDCSnackbarMessageView.m in Sources */ = {isa = PBXBuildFile; fileRef = 73414C09E272DE2941207B83031F20B1 /* MDCSnackbarMessageView.m */; };
+		1062EDD2C5C3B8D7A91592F639600D74 /* MDFInternationalization.h in Headers */ = {isa = PBXBuildFile; fileRef = B77045DD4D9E84E21B26C8102BA459C2 /* MDFInternationalization.h */; };
+		124EEAE22B8077371D55FDB1AC4F4D30 /* NSString+MaterialBidi.m in Sources */ = {isa = PBXBuildFile; fileRef = 43AE513D2F421D457258DD2D88EA303C /* NSString+MaterialBidi.m */; };
+		1322DA11B67505FF02F2F30224D8D727 /* MDCFloatingButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 0219D1EB3FDECEE70F2AB53D60EC771C /* MDCFloatingButton.m */; };
+		144FC57035631FA7B3AA115662FE3DC0 /* MDCButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C6CAECB36C47AD9641AB4D2BF920933 /* MDCButton.m */; };
+		153078B67F54C005487114D2D7A206B3 /* MDCRippleView.h in Headers */ = {isa = PBXBuildFile; fileRef = BE0F2A113349D99278A5435E701C1481 /* MDCRippleView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		15593B31339878F555A2FA3DA2773576 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		1800BBC884C844641FAA7E0C7C1A5609 /* MDCRaisedButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 7697648CCBDDC9D564D46CAF8E0C1A7B /* MDCRaisedButton.m */; };
+		192B25A167B62AA5C7B878CE91F3582E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		19F671CB42CF1DB88AA64D682CB835F6 /* UIColor+MaterialBlending.m in Sources */ = {isa = PBXBuildFile; fileRef = 5F0CBCDDDB92249279CF29E66FB5B2C0 /* UIColor+MaterialBlending.m */; };
+		1DB1B78BAA975B4DC48C83EDD99B49B7 /* MDCSnackbarOverlayView.h in Headers */ = {isa = PBXBuildFile; fileRef = 6331971D86152B319F300EFBBD4EC78F /* MDCSnackbarOverlayView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1DCF9A800AE274F89C29078A6E212B7D /* MDFInternationalization-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F363AD2812BCEBADB6A05F4C378D77AE /* MDFInternationalization-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		21CCFDC53978ABC48EA662B68B5B3A1B /* MDCKeyboardWatcher.h in Headers */ = {isa = PBXBuildFile; fileRef = 79A057B4A64008911DEFCB41D8CFEB17 /* MDCKeyboardWatcher.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		225EC78A5F73CA395F601C43F7D2E9C7 /* MaterialButtons.h in Headers */ = {isa = PBXBuildFile; fileRef = E5FC14D1C29A726CEF2E821C2840AC85 /* MaterialButtons.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		229B57D818F8C80BD7B3AF2A7E57A582 /* MDCTypographyUtilities.h in Headers */ = {isa = PBXBuildFile; fileRef = 1D772D12149D65F6392E99A29965572D /* MDCTypographyUtilities.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		25ABCCB506CD51393434BE44F446AD5F /* MDFInternationalization-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 5BD4B9A9D5692060A208ADB06F2AEE77 /* MDFInternationalization-dummy.m */; };
+		25BE5803A36B9096E0EA808CE91C1802 /* UIView+MDCTimingFunction.m in Sources */ = {isa = PBXBuildFile; fileRef = CF3F49D965A57E2B5981D3A4D5F3D9B2 /* UIView+MDCTimingFunction.m */; };
+		25DD82113A4514BDF3B1A79A9304A19A /* MaterialComponents-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 167347B7DC2F8BFD10E87A837A0E6072 /* MaterialComponents-dummy.m */; };
+		25EF9D1C395429FA5C95D62558673588 /* UIApplication+MDCAppExtensions.m in Sources */ = {isa = PBXBuildFile; fileRef = 6880B9547B9238AABF5EE61B98898CBA /* UIApplication+MDCAppExtensions.m */; };
+		28305695FDDAF719BBCD68282D73C448 /* MDCFontScaler.h in Headers */ = {isa = PBXBuildFile; fileRef = 72253FED4D2D7F34A4BFD0FA4DF82962 /* MDCFontScaler.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		285A18AE21757FF88ADBCF317FDC747F /* MDCCutCornerTreatment.h in Headers */ = {isa = PBXBuildFile; fileRef = 7532EF5DB7AF368C23A9B1E558A7D46D /* MDCCutCornerTreatment.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		29ECE11887C454EFE2D849D3CEA08983 /* MDCElevatable.h in Headers */ = {isa = PBXBuildFile; fileRef = BE15ACF3FDE2E47E1A251024F00B559C /* MDCElevatable.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2D1CA4D52A66F5407FBB27F6DE4C65AE /* MDCEdgeTreatment.h in Headers */ = {isa = PBXBuildFile; fileRef = EC4C657905C8FA370D027238B845DCA5 /* MDCEdgeTreatment.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2D502B673D56F1D8666292F11239AC71 /* MaterialShadowElevationsDummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 91225D848F5C83E6E38889B3622DBC6F /* MaterialShadowElevationsDummy.m */; };
+		31C82146189F5927B8D96C39ADFAD467 /* MDCSnackbarAlignment.h in Headers */ = {isa = PBXBuildFile; fileRef = C3939262FAAD591CC4D8C5DBB4B7981E /* MDCSnackbarAlignment.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		32E691399B269968E2DD2CAD9F66C4F9 /* NSArray+MDFUtils.h in Headers */ = {isa = PBXBuildFile; fileRef = 10E4CAFA9FF072C3CCDFFB95C4DB1E8F /* NSArray+MDFUtils.h */; settings = {ATTRIBUTES = (Private, ); }; };
+		3502FFBC318F6CDF51A78D3EE380FDF5 /* MDCRoundedCornerTreatment.h in Headers */ = {isa = PBXBuildFile; fileRef = 381C356FC4B33AA5482EC9BE0A54FFDC /* MDCRoundedCornerTreatment.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		35F0DC3E1C9E9F30677ADF2532568EF7 /* MDCCornerTreatment+CornerTypeInitalizer.m in Sources */ = {isa = PBXBuildFile; fileRef = 551A013F637E80A46EE26B99A4A3FBA5 /* MDCCornerTreatment+CornerTypeInitalizer.m */; };
+		35FC57FA725303C7C7E4A4ED9877F613 /* MaterialTypography.h in Headers */ = {isa = PBXBuildFile; fileRef = 4F728A1048E4C9171DA046A71A96CDC7 /* MaterialTypography.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3729792E72D12960A972747A275CBA49 /* MDCKeyboardWatcher.m in Sources */ = {isa = PBXBuildFile; fileRef = AC29732B9A89A120DA6DDA5ADD49039C /* MDCKeyboardWatcher.m */; };
+		37EC024F54023B0D698A37C47122C953 /* KeychainSwift-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 84A3519F3CC83BB2C722E935A2B41DE3 /* KeychainSwift-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3A9DBDA19B5B77830BE25DD18AED623D /* MDCShapedView.m in Sources */ = {isa = PBXBuildFile; fileRef = CA8C304131B32EBB131499C796E3DE27 /* MDCShapedView.m */; };
+		3BC019EDF46103CBAD40969F15E901A4 /* MDCInkView.h in Headers */ = {isa = PBXBuildFile; fileRef = 69E13BF27E71B367FFD0D6D062F11473 /* MDCInkView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BD0EDBEA4E8B22348E5D930361989C2 /* MDCCornerTreatment.h in Headers */ = {isa = PBXBuildFile; fileRef = B3197B36DF1420255B89D86697FEAF13 /* MDCCornerTreatment.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3C51EC6664C4867B564D0B6604C7738E /* MDFColorCalculations.m in Sources */ = {isa = PBXBuildFile; fileRef = F48D4293FECCDEDF7EB250F695AFCF0F /* MDFColorCalculations.m */; };
+		3CE30BDD410305F4D3C8C13D12507A4A /* NSLocale+MaterialRTL.h in Headers */ = {isa = PBXBuildFile; fileRef = BEEF3BB949A8D9D9FC0F57A8E14F92E9 /* NSLocale+MaterialRTL.h */; };
+		3CE72185A2D4F3762DA8293B06DFC7A9 /* MDCStatefulRippleView.h in Headers */ = {isa = PBXBuildFile; fileRef = 5DFFA3B03C47551184FCAA782406B5BC /* MDCStatefulRippleView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3DCCF761B72AB77C921C6347AD39D34E /* NSLocale+MaterialRTL.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = BEEF3BB949A8D9D9FC0F57A8E14F92E9 /* NSLocale+MaterialRTL.h */; };
+		3DCD19AD5E201803AA89CBE8E586FEB1 /* MDCOverlayTransitioning.h in Headers */ = {isa = PBXBuildFile; fileRef = 0F27B577A99DE11B8C948FE6859854D9 /* MDCOverlayTransitioning.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3E23AC30FB7B71139684AE0007857387 /* MaterialElevation.h in Headers */ = {isa = PBXBuildFile; fileRef = 674937EA56989D828F87AB581DD4C4A6 /* MaterialElevation.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3E39580CDA070336FC6E5213F59C03EB /* MDCInkTouchController.m in Sources */ = {isa = PBXBuildFile; fileRef = D51A5D8D4BD46C44B0C33E71B3447533 /* MDCInkTouchController.m */; };
+		3FECA07162676E4D86B0ABCEBD728B7F /* MDCRippleLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = CC2E8D4B0381AB6658532F90415C1F6D /* MDCRippleLayer.m */; };
+		403405811218AA48ADBEE4FB4340978C /* MDCFontTextStyle.h in Headers */ = {isa = PBXBuildFile; fileRef = E479B1EA6D1C4DEBDA1A2BA8D67931A5 /* MDCFontTextStyle.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		416C575F6C7E5FED3B45A1901E35BEA0 /* MDCButton.h in Headers */ = {isa = PBXBuildFile; fileRef = 63DB06409ED1E5DDFF5444DC11DD450F /* MDCButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4267C371F30FC338808092AA73781FE4 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		454A98322AC5AC0DF8FB37F5BEA8F001 /* UIColor+MaterialElevation.h in Headers */ = {isa = PBXBuildFile; fileRef = 14F5E0F8E6916643C1800470F2BDF4DB /* UIColor+MaterialElevation.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		475C1EE75E7BC6E72A5826E1FA9FB931 /* MDCOverlayObserverTransition.m in Sources */ = {isa = PBXBuildFile; fileRef = 46919CF9DCBCAD122CFB4E416952DAB7 /* MDCOverlayObserverTransition.m */; };
+		4793981F32884EE49F9A96BB6A68E697 /* UIFont+MaterialSimpleEquality.h in Headers */ = {isa = PBXBuildFile; fileRef = B607DDAAFB7205FF1E8EA97D9CEC5CED /* UIFont+MaterialSimpleEquality.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		47A9B68E4429C21FB25951BF68989FA8 /* NSArray+MDFUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = 548448FFC6812517B02B0950FDF396BA /* NSArray+MDFUtils.m */; };
+		48F7045AC6D26D21B3D72CD9AC79DDBA /* UIColor+MaterialBlending.h in Headers */ = {isa = PBXBuildFile; fileRef = 11DE755EFAB99235B082D1A321485CB5 /* UIColor+MaterialBlending.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4A5A833BFBFA1A288F0754E3B54B4DB1 /* MDCLegacyInkLayer.h in Headers */ = {isa = PBXBuildFile; fileRef = D711C9443A22BE700F096D1A23EBFC8D /* MDCLegacyInkLayer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4B0D6682BCFCC9D0C57B952C5587ADA3 /* UIFontDescriptor+MaterialTypography.m in Sources */ = {isa = PBXBuildFile; fileRef = 9B7C860F86203C10C590AC9AECD3BE88 /* UIFontDescriptor+MaterialTypography.m */; };
+		4D211E7264A2BCD956A5935BB0E83B65 /* MDCFloatingButton+Animation.m in Sources */ = {isa = PBXBuildFile; fileRef = 7F3853636312E46ACD151A4601DBEE7C /* MDCFloatingButton+Animation.m */; };
+		50B338B42E99F3C8CAF5E39427904A7C /* UIFontDescriptor+MaterialTypography.h in Headers */ = {isa = PBXBuildFile; fileRef = 72191F814699558B64E29A24B5631719 /* UIFontDescriptor+MaterialTypography.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		50F066D8B63089FA16B71043732C1D39 /* MDCCurvedCornerTreatment.m in Sources */ = {isa = PBXBuildFile; fileRef = B5C571FC2B32E3D415C2B4B9FC989ED7 /* MDCCurvedCornerTreatment.m */; };
+		51B027935F180F1CDBFE5F1866603207 /* MDCShadowLayer.h in Headers */ = {isa = PBXBuildFile; fileRef = 9EE0BC99772538A3F3333CA2F4AD1703 /* MDCShadowLayer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		526BDAB9522C84C941B319B2A593778E /* MDCSnackbarManagerInternal.h in Headers */ = {isa = PBXBuildFile; fileRef = 989B0C0E8C319602C301B3F6F8785C03 /* MDCSnackbarManagerInternal.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		53F91CAB215933623358EF6F2527D8A1 /* MDCLegacyInkLayerRippleDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 266D8408942A71A449169757938CD2E5 /* MDCLegacyInkLayerRippleDelegate.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5440D5A35A5E22687EBBA943E89FEF92 /* UIFont+MaterialScalable.m in Sources */ = {isa = PBXBuildFile; fileRef = 34A9655BD97CCCAE80B4E12C87F55ADC /* UIFont+MaterialScalable.m */; };
+		546594038A39C1C5480919C5C51FFF46 /* NSString+MaterialBidi.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = 1E1F71CEEF15F3EE8E5B4DB867DAD4BA /* NSString+MaterialBidi.h */; };
+		555ADCBCC594937919D79A42CCE662F0 /* MDCInkTouchController.h in Headers */ = {isa = PBXBuildFile; fileRef = C2305562C8AD8256B4A70D17DAD5041A /* MDCInkTouchController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		55ED39CCDD44515A6FF3D936B460290C /* MaterialRipple.h in Headers */ = {isa = PBXBuildFile; fileRef = 594B147A52A292D207FFD2EDB8906D80 /* MaterialRipple.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		56B94AD8C4B868B14324B83EDC75EB52 /* MDCSnackbarMessageView.h in Headers */ = {isa = PBXBuildFile; fileRef = 61A410C8BD4010EE57621EB90670072E /* MDCSnackbarMessageView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		57FA14FE4426403A3EC4E9A971789604 /* UIFont+MaterialScalable.h in Headers */ = {isa = PBXBuildFile; fileRef = 361849AB7F572D7D23CC7B7E5FB94C0C /* UIFont+MaterialScalable.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		58ABC681C9979B5ECDF526B6AB25C3DA /* MDCTypography.m in Sources */ = {isa = PBXBuildFile; fileRef = B5E59F3D701990012D3149B0CFB1BB9B /* MDCTypography.m */; };
+		59DB1972DC0FB82B837041D7ADA10E9B /* MDFImageCalculations.h in Headers */ = {isa = PBXBuildFile; fileRef = BE52056F3992A4C43984802A00C33EB0 /* MDFImageCalculations.h */; settings = {ATTRIBUTES = (Private, ); }; };
+		5D6FA4827E25EE705837D8C8A3124480 /* MDCOverlayUtilities.h in Headers */ = {isa = PBXBuildFile; fileRef = 6CA5DF0424908FDAE04EAF77543ED93C /* MDCOverlayUtilities.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5DBBEA5393F6868B5FB523F3C222B84B /* Pods-LoginText-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A908543DEDFC2203B6A8D6C83401ABB8 /* Pods-LoginText-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5E7488476419E6919CE3F2DD474C352B /* MaterialShapeLibrary.h in Headers */ = {isa = PBXBuildFile; fileRef = 3654B01E04F4588E9FE3BB1C06F7FE34 /* MaterialShapeLibrary.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6015712CC400D4B1D43512CCBD4311C5 /* MDCOverlayObserver.h in Headers */ = {isa = PBXBuildFile; fileRef = F7D3B6969AC562C350507092119C1BED /* MDCOverlayObserver.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		60D9FFF01520FE2250B1E641D2F7D272 /* MDCRaisedButton.h in Headers */ = {isa = PBXBuildFile; fileRef = 50FD1BBCCEF87647B2957E69137FB7DB /* MDCRaisedButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6128F9EA9F43873033B1E5D7D7B40093 /* MDCPillShapeGenerator.m in Sources */ = {isa = PBXBuildFile; fileRef = 879DB6844C46D523C74A3B17E7904674 /* MDCPillShapeGenerator.m */; };
+		61C41EFF4A9A5046F6FEBC04F00F0AF6 /* MaterialShadowElevations.h in Headers */ = {isa = PBXBuildFile; fileRef = 2F22A4E93058993C2E83D46F34B4EC0B /* MaterialShadowElevations.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		621824C0A0A136A956540EACE3BC1C90 /* MDCElevationOverriding.h in Headers */ = {isa = PBXBuildFile; fileRef = 7F2658F2CAC8891E9C785D80772FD70B /* MDCElevationOverriding.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		625F14471FA257BD7FA2E73C6B4CA4DA /* TTGSnackbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11018058DA2FFBEDDC01C10AFE5C1FD4 /* TTGSnackbar.swift */; };
+		630A8C4FBA5D259F0118C8FCD52BEE89 /* Pods-LoginText-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B6B3AB291660911F2964CF4EE08D34D7 /* Pods-LoginText-dummy.m */; };
+		64317603918517CB58BC50355BBD14F8 /* MDFInternationalization.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = B77045DD4D9E84E21B26C8102BA459C2 /* MDFInternationalization.h */; };
+		649D746A894E86FCAAF329D3AA1442ED /* UIApplication+MDCAppExtensions.h in Headers */ = {isa = PBXBuildFile; fileRef = 98DA878E09B10A9BD6FE8E5A74B96AE4 /* UIApplication+MDCAppExtensions.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		657C7C0C6A847F9B4891B3867E012096 /* MaterialApplication.h in Headers */ = {isa = PBXBuildFile; fileRef = 9369A0649291122B6967C1280E682EAF /* MaterialApplication.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		680BAC79DFFDA1D4787189CB1BA28CD5 /* MDCCurvedRectShapeGenerator.m in Sources */ = {isa = PBXBuildFile; fileRef = 291048E145B4ACB05444E0D009C89D09 /* MDCCurvedRectShapeGenerator.m */; };
+		68C81A493C4CD3F1D8425C3C12B6F1E3 /* MDFRTL.h in Headers */ = {isa = PBXBuildFile; fileRef = 23F08656E9CE8F14EA3CD53ECC1F8166 /* MDFRTL.h */; };
+		6A336CB05D2E4147DF74C89D8C6B0375 /* MDCPathGenerator.m in Sources */ = {isa = PBXBuildFile; fileRef = F65AB435CAF85E21230EA5421D444BA1 /* MDCPathGenerator.m */; };
+		6C133193471A0A93B4CE45491148072A /* TegKeychainConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = B919EB1C8A8C9E267B209A87EECE9D8F /* TegKeychainConstants.swift */; };
+		6CFAAB392FAC27A799BD55BCA95B84F6 /* MaterialInk.h in Headers */ = {isa = PBXBuildFile; fileRef = 5C7B7B75D6D1058C787E8E1CB06CB7F7 /* MaterialInk.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6E1DBB64725BFDED2C22F18DF07E6C5D /* MDCFontTraits.h in Headers */ = {isa = PBXBuildFile; fileRef = C77FF15AC620C83BED473A5036E514D1 /* MDCFontTraits.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		6EF6E91827A99FA65C8C8F9C8F9C7A93 /* MDCFlatButton.h in Headers */ = {isa = PBXBuildFile; fileRef = 556A873D78494BA75C525FF5747BE60A /* MDCFlatButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6F026B5A10CD6A7B7B7276BF992FB1E1 /* MDCTypographyUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = AE679DF744E63024B7B0585B92F1E543 /* MDCTypographyUtilities.m */; };
+		708F58EB6ED73D3B9D3043EC5B69F6D6 /* MDCLegacyInkLayer+Private.h in Headers */ = {isa = PBXBuildFile; fileRef = D5B8D80CB272C5CAE551C5D4516233F1 /* MDCLegacyInkLayer+Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		70A80C39FA1D803A2E350A07862B0B06 /* MDCSlantedRectShapeGenerator.h in Headers */ = {isa = PBXBuildFile; fileRef = 11B7197F9592A487B83A821BC59B6842 /* MDCSlantedRectShapeGenerator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		72F09DBDC168224D8ACC8F71FFD27294 /* CAMediaTimingFunction+MDCAnimationTiming.m in Sources */ = {isa = PBXBuildFile; fileRef = D1847EA0317BA01EF2A16A4F4F989979 /* CAMediaTimingFunction+MDCAnimationTiming.m */; };
+		7432D0D5C72A6A016953DECAC61D7131 /* MDCShadowElevations.h in Headers */ = {isa = PBXBuildFile; fileRef = 4FAEFBBBD086BAB4C2E19BCF30D31054 /* MDCShadowElevations.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		76F715B9BF9DA1A242E525A68CF94AC9 /* MaterialMath.h in Headers */ = {isa = PBXBuildFile; fileRef = 32AC5B3B81B553E3EF434C810D5F0A3B /* MaterialMath.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		785AF24DC81D8A57122AE528E9138361 /* TTGSnackbar.h in Headers */ = {isa = PBXBuildFile; fileRef = F62B836500D21D8595355FE239C51762 /* TTGSnackbar.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		79B269BD9700A5DCC350FDF78772FC54 /* TTGSnackbar-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 07670E9E6AC5E6F49CF723591F979124 /* TTGSnackbar-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		79CAA7C59F2452B72CC73F91CD5D46E2 /* MDCRippleTouchController.h in Headers */ = {isa = PBXBuildFile; fileRef = BCC8C8298AF3C40AB017E363F787D044 /* MDCRippleTouchController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7B379A35B949EDB1C3FB094D0C8CE4C9 /* MaterialSnackbarStrings_table.h in Headers */ = {isa = PBXBuildFile; fileRef = 098B6A0D6934E210671341CDF0D81DC4 /* MaterialSnackbarStrings_table.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		7C31793B664A12FC95A1D60902872FC8 /* MDCFontTraits.m in Sources */ = {isa = PBXBuildFile; fileRef = 2A2A785814A0372EF7F97080E3EE9CAA /* MDCFontTraits.m */; };
+		7D34468715840FF154A2666DF17DA9AA /* MDCPillShapeGenerator.h in Headers */ = {isa = PBXBuildFile; fileRef = 72015A889F8D0B3BF8D452C804477D73 /* MDCPillShapeGenerator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7DB6497C9CC06CA922AC1152CE38CDAC /* MDFRTL.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = 23F08656E9CE8F14EA3CD53ECC1F8166 /* MDFRTL.h */; };
+		7EE73EE6D33AD9B8AED3F2374393A2DE /* MDCEdgeTreatment.m in Sources */ = {isa = PBXBuildFile; fileRef = 0E5439B3EF344321E366797917E01029 /* MDCEdgeTreatment.m */; };
+		7FB7E0EC3AC5E64177C87106C64D6845 /* TTGSnackbar-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C1A929E7DE213A4F3B2C8A21B6BDD13 /* TTGSnackbar-dummy.m */; };
+		8027C6872672F395F358083A95C7C698 /* MDCSnackbarManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 31DA1A46920F421C111ED8D4436ACE05 /* MDCSnackbarManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8207B1C624E40D7CEF2DB39145365343 /* MDCSnackbarManagerDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 43A91C382A01D7E8AF5CF7A1AA0144D2 /* MDCSnackbarManagerDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		83C0415E5FF9FB997876CDBBEBC40FF2 /* MaterialOverlayWindow.h in Headers */ = {isa = PBXBuildFile; fileRef = 187926822E33822F0DD874FA68672913 /* MaterialOverlayWindow.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		846D4BA8B7090CAB514EC4AD242B53D3 /* MaterialShapes.h in Headers */ = {isa = PBXBuildFile; fileRef = 2493F0A92A8A16405CD2984933C772A2 /* MaterialShapes.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		848F7596D13048ACA06A1C88AAD8A5C4 /* MDCRectangleShapeGenerator.h in Headers */ = {isa = PBXBuildFile; fileRef = 10CDC1F2AC4E4B23E7EEB7D81E616E40 /* MDCRectangleShapeGenerator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		84F43C1B8B0B179BBFF86DE99BBF4422 /* MDFTextAccessibility-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 3856DA127669A7B6874CF8850E4AF7E3 /* MDFTextAccessibility-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8967C1549176133C097BBF84B1EB55AA /* MDCLegacyInkLayerDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 686FBB715AA8D2906AFCE41C145AD942 /* MDCLegacyInkLayerDelegate.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8B3CE612E42D7B4C8003305A94635A2D /* MDCRoundedCornerTreatment.m in Sources */ = {isa = PBXBuildFile; fileRef = 053257914EB458DB6BF2E073A6605D6B /* MDCRoundedCornerTreatment.m */; };
+		8C0415B3593F85FEA35BE36B716E628B /* MDCShapeGenerating.h in Headers */ = {isa = PBXBuildFile; fileRef = D7D87E3ED642A6EB6B6171B8A875DCCC /* MDCShapeGenerating.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8C050C985EF60CCC3B9E25050BE20F3E /* NSLocale+MaterialRTL.m in Sources */ = {isa = PBXBuildFile; fileRef = ED1B3C7ADAE173034CA2EE97DE34963C /* NSLocale+MaterialRTL.m */; };
+		8CA2E76282FE28B1047022F2FE3978CD /* MaterialAvailability.h in Headers */ = {isa = PBXBuildFile; fileRef = 157F9AB1EF293037F645B0F11C16BD19 /* MaterialAvailability.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8CD3D3EAB724226CC6A40BC86482EBC1 /* MaterialShadowLayer.h in Headers */ = {isa = PBXBuildFile; fileRef = CEF0CA7E11B26041A93F1B55AE009BE5 /* MaterialShadowLayer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8E2652154F875FE7F20E935DAF309B3A /* MDCSnackbarMessageInternal.h in Headers */ = {isa = PBXBuildFile; fileRef = 435A703EBECDA3C20A9F6508BD16D4C4 /* MDCSnackbarMessageInternal.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8E6989CEABB681B5385FD6974415B84C /* MDCSnackbarMessage.h in Headers */ = {isa = PBXBuildFile; fileRef = 4CC1DE90C242796396AF5083E7F2D877 /* MDCSnackbarMessage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8EFABEE2E3BAE5BD9B93C1B58A69A178 /* UIView+MaterialRTL.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = 94D57E8FBAAB26085643B774531B1135 /* UIView+MaterialRTL.h */; };
+		8F85D11F1B44BFE2E40CF816781F6B0E /* MDCInkView.m in Sources */ = {isa = PBXBuildFile; fileRef = F817E5608BE029FADAA99FEBFEF6E91F /* MDCInkView.m */; };
+		902F0EE6422C914349DD21523D6262C4 /* MDCCornerTreatment.m in Sources */ = {isa = PBXBuildFile; fileRef = DB4FBC5419D8EC64156FF8FBED42BA38 /* MDCCornerTreatment.m */; };
+		92C34BDA8E3843C93CA66E2852281934 /* MDCRippleView.m in Sources */ = {isa = PBXBuildFile; fileRef = 31898D42F7596DA05269B909996D9C61 /* MDCRippleView.m */; };
+		92DA5E1124FFD63F1FD2CB5B3A106B3F /* MDFTextAccessibility-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 2A969052B18E1780693907CE8FBD5095 /* MDFTextAccessibility-dummy.m */; };
+		970135F3E82D3E9F89759096BC8BAEAF /* UIView+MaterialElevationResponding.h in Headers */ = {isa = PBXBuildFile; fileRef = 6466C7F2A2F09A2952AFEA016C0734CB /* UIView+MaterialElevationResponding.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		974C0F97E02E6546F29218C434A87255 /* MDCOverlayObserver.m in Sources */ = {isa = PBXBuildFile; fileRef = C991343A6F098B555BF24F29A2E83239 /* MDCOverlayObserver.m */; };
+		982F7FDEA9CDEDBD77C8570825B1F858 /* MDCRippleViewDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 0DE95DFF3E9A946C8F2E6A14FB4A23D2 /* MDCRippleViewDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		984167BC563C943B94B43A01DECBEAB0 /* UIView+MaterialRTL.m in Sources */ = {isa = PBXBuildFile; fileRef = C73DF7A7DED6B1F6CE0B1C99A283AE1D /* UIView+MaterialRTL.m */; };
+		999CC8B2B92747568FDF9B1BD675441C /* MDCInkTouchControllerDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 5F6E6FEAE930067AAFC3D5525A7EF505 /* MDCInkTouchControllerDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9DDDA380D8DB4B1FD22DD5395DBBB4EE /* MDCCornerTreatment+CornerTypeInitalizer.h in Headers */ = {isa = PBXBuildFile; fileRef = 958D4649240A8DB64841C58EB9E4BCD5 /* MDCCornerTreatment+CornerTypeInitalizer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9E12E4A9C76F0B343DF4CC5C60B9D75B /* MaterialColor.h in Headers */ = {isa = PBXBuildFile; fileRef = 2EE13EAE870BD75A1FF68886D656790B /* MaterialColor.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9ED27FC5F5FA4AA99EABA65DF780FEB5 /* MDCLegacyInkLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = CF7A8AFEA724D0BBE8ADA9B077EADFF1 /* MDCLegacyInkLayer.m */; };
+		9F64E84B54A721D525FB5FEB6B04AD92 /* NSString+MaterialBidi.h in Headers */ = {isa = PBXBuildFile; fileRef = 1E1F71CEEF15F3EE8E5B4DB867DAD4BA /* NSString+MaterialBidi.h */; };
+		A22EBF55EFC6BDEF3E12B295A31CCC37 /* MDCFloatingButtonModeAnimatorDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = E8E544084344DB3A3D5581F8FE832CDE /* MDCFloatingButtonModeAnimatorDelegate.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A33F1A62762265FF8E074DC267ABFF34 /* MDCOverlayWindow.m in Sources */ = {isa = PBXBuildFile; fileRef = 174693CD5E0C1B13EEEB41A0AC337F0D /* MDCOverlayWindow.m */; };
+		A5072DCFBC0E740FD97A096417E8B263 /* MDCShadowLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = CB3D3F4E0DCB63F9DA54095ED23A4C6C /* MDCShadowLayer.m */; };
+		A5639AC296F48DB792EEDA335EE527DF /* MaterialSnackbar.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 30C2DF9BE321FF5C4E7B52733CE545ED /* MaterialSnackbar.bundle */; };
+		A9A10C976A3EF21FE60B70AA3A93430F /* MDCInkGestureRecognizer.m in Sources */ = {isa = PBXBuildFile; fileRef = 22D546ACCEF5DF44A520B1708F84B6DF /* MDCInkGestureRecognizer.m */; };
+		AB691AF38D1AD858D1876633892834B5 /* MDCOverlayWindow.h in Headers */ = {isa = PBXBuildFile; fileRef = 43CBC12CA76C0810B34CF4F9D1948920 /* MDCOverlayWindow.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		ABF8CB5D3824CC6BDCF4AB2FD70C62AF /* UIFont+MaterialTypography.m in Sources */ = {isa = PBXBuildFile; fileRef = C98A4A664083821E14BD262DBD6CB049 /* UIFont+MaterialTypography.m */; };
+		AC697E8C99A2ABC8FC51AE2D884D6922 /* MaterialSnackbarStrings.h in Headers */ = {isa = PBXBuildFile; fileRef = 5E7687E1847C704D5FFDE1939536AEFC /* MaterialSnackbarStrings.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		AE0B9A04A06FA3D0A781578A71FB9EC4 /* UIFont+MaterialTypography.h in Headers */ = {isa = PBXBuildFile; fileRef = CF372408426F99AC64FC050DE917A905 /* UIFont+MaterialTypography.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AF3CA3CD2D0DA8EEADFBE6DA5F43B9CF /* MDCTriangleEdgeTreatment.m in Sources */ = {isa = PBXBuildFile; fileRef = B39B04E2331D88E10BDF51C29FC907CB /* MDCTriangleEdgeTreatment.m */; };
+		AF3D84F492306ADB1F3074348B6D1BF9 /* MDCStatefulRippleView.m in Sources */ = {isa = PBXBuildFile; fileRef = 9E23EBFE30AA8102BCCF7C398F54AE46 /* MDCStatefulRippleView.m */; };
+		AF4B114627F95B8CF20454573A3C8B07 /* MDCInkGestureRecognizer.h in Headers */ = {isa = PBXBuildFile; fileRef = 4189C6D897D15E9EC9B781282A489F5C /* MDCInkGestureRecognizer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AFA3606BEBAB9BCB01F25CABB84BA95A /* MDCOverlayImplementor.h in Headers */ = {isa = PBXBuildFile; fileRef = 92E17464FAF7E6B8A5C7CD6AF48654CF /* MDCOverlayImplementor.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B02C5BB6DFBD867EC56514062A6D5E1B /* MDCFloatingButton+Animation.h in Headers */ = {isa = PBXBuildFile; fileRef = 550E6315F02C1F6736608D67F969160F /* MDCFloatingButton+Animation.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B0405E7E29548C3C991275FF25A88417 /* MDCRippleLayerDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B2914ADEA43BCB8395F78D890FAB959 /* MDCRippleLayerDelegate.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B115C56C10CD5C8827236B60C8A6C7D8 /* UIView+MDCTimingFunction.h in Headers */ = {isa = PBXBuildFile; fileRef = 23DDBEC84E8FD8690CBC2C1F62A41AB9 /* UIView+MDCTimingFunction.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B29C38B2767622D5B3791332E7EAEC71 /* UIColor+MaterialDynamic.m in Sources */ = {isa = PBXBuildFile; fileRef = 964345FA5051A8BC1E9E24650C826057 /* UIColor+MaterialDynamic.m */; };
+		B39BF720A3E471DC10CDC6CC3986D2A9 /* KeychainSwift-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3CD1DCD1DA2B687F8E000D053C2C051B /* KeychainSwift-dummy.m */; };
+		B54E2749772BEB2F94EA5A8F7E6A3C98 /* MDCFloatingButton.h in Headers */ = {isa = PBXBuildFile; fileRef = 5260AFC07A2467223F0B0F81EEE2B265 /* MDCFloatingButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B71AA9CA2F3FFE945F4990F1E297D154 /* MaterialKeyboardWatcher.h in Headers */ = {isa = PBXBuildFile; fileRef = 6C16E764719E8D7D64141A9450A1E94D /* MaterialKeyboardWatcher.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B81F81FC5F91F74DB8013083BBB1040B /* MaterialOverlay.h in Headers */ = {isa = PBXBuildFile; fileRef = 5BDB7C726C083E70C9178D59230B654F /* MaterialOverlay.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BB05F864A44DB3305EE55FA8B4F9BDBA /* UIFont+MaterialTypographyPrivate.m in Sources */ = {isa = PBXBuildFile; fileRef = 703F4A46D4DB079DE624740A8D75E9EF /* UIFont+MaterialTypographyPrivate.m */; };
+		BBC5855565D834753ED2B350157A875E /* MDCShapedShadowLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 08E9786836487754331FD80A0E9F8693 /* MDCShapedShadowLayer.m */; };
+		BF7F9976FA80C821BC13E58E30E94B5B /* MDFRTL.m in Sources */ = {isa = PBXBuildFile; fileRef = 6733D4CDBAF34D3C6ECE814FE2EDB299 /* MDFRTL.m */; };
+		C033F3E94355E90147C197D165E7DEE0 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		C3219EF4A0DCB99BE11C787F8A4789FF /* MDCOverlayAnimationObserver.m in Sources */ = {isa = PBXBuildFile; fileRef = DB5B67A7F6DD35D0D4833EE8CA064288 /* MDCOverlayAnimationObserver.m */; };
+		C46BF45B20E7B57B08F9EDF786B1602F /* MDCFloatingButtonModeAnimator.h in Headers */ = {isa = PBXBuildFile; fileRef = DB02A56BF494B26546071888B28D6793 /* MDCFloatingButtonModeAnimator.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C543B2A5CF83423F50EF2DFA3A7F1141 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		C68DF78D9F99814D105A90D31F656009 /* MDCOverlayUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = D535C1DCC4E9A3769FA5045A625DEAFA /* MDCOverlayUtilities.m */; };
+		C773FEA42578AC06A0E5019843926596 /* MDCRippleLayer.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C2ED342CF72CB18AFC74B3E64D9AFC0 /* MDCRippleLayer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C831A705F6C60056ECE1E4B2C68F9078 /* MDCInkLayerDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = F8AF408336D8F95663BCB3625FF3A27C /* MDCInkLayerDelegate.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C872E018E08E0FD0B30B386614AB0E43 /* UIImage+MaterialRTL.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = 1D2B991230A3DD49AD44A2A72A470EDA /* UIImage+MaterialRTL.h */; };
+		C90F05E135A25FA69588F00526F3850B /* UIFont+MaterialTypographyPrivate.h in Headers */ = {isa = PBXBuildFile; fileRef = 592EA1DBAB15DE530D87C2A302B1B4C1 /* UIFont+MaterialTypographyPrivate.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C9181E7754BCE1ED6FEB76B2C65AFD47 /* MDCFontScaler.m in Sources */ = {isa = PBXBuildFile; fileRef = 20D49299745E01DF562625E10FE8AF13 /* MDCFontScaler.m */; };
+		C95F0128ACF162F87E2E96B90F188B78 /* MDCInkLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 43937C68E9F5480E53074C576947CB62 /* MDCInkLayer.m */; };
+		D24A2B1CA17FEA31B9FA9F1D843287C2 /* MDCSlantedRectShapeGenerator.m in Sources */ = {isa = PBXBuildFile; fileRef = 65A389B9F76C28FE5DA6F82604FC8426 /* MDCSlantedRectShapeGenerator.m */; };
+		D323E03646FFB2D4FA1C0633BE363EC0 /* MDFTextAccessibility.m in Sources */ = {isa = PBXBuildFile; fileRef = 791C7A73A4BAF6E1AB56545CD9D260BB /* MDFTextAccessibility.m */; };
+		D3810333C8D14CD9DE17AE166F80C91A /* MDCOverlayObserverOverlay.m in Sources */ = {isa = PBXBuildFile; fileRef = C581FFD0555500410FFB3D5659AEC578 /* MDCOverlayObserverOverlay.m */; };
+		D4A1C73428775E0B71F04A6C46F08E53 /* MaterialComponents-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 702BC76EF9383000D9883C67BD7D0A95 /* MaterialComponents-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D5DB77FAB590D748981F9B4DCC5671C9 /* MDCAvailability.h in Headers */ = {isa = PBXBuildFile; fileRef = DE6AB5FFE49E1F8E21ABAE1C8C0B2401 /* MDCAvailability.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D6648A53A11D845D3F0480848B3763D6 /* MDCRectangleShapeGenerator.m in Sources */ = {isa = PBXBuildFile; fileRef = 6D96F8F4CC17AE634E3F16B899953250 /* MDCRectangleShapeGenerator.m */; };
+		D66E773484BD5842BA0012D1F8B7B9F4 /* MDCShapedView.h in Headers */ = {isa = PBXBuildFile; fileRef = 6F43345604C4F16581327B6D15D5B5D4 /* MDCShapedView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D673BD0B7EE7936A1C6A5243EF0C57AC /* MDCCutCornerTreatment.m in Sources */ = {isa = PBXBuildFile; fileRef = F9E8061CB19AF85834E60FE6B0B79A5B /* MDCCutCornerTreatment.m */; };
+		D9AE8DDB1F52E4F5D093E868C162C439 /* MDCSnackbarMessageViewInternal.h in Headers */ = {isa = PBXBuildFile; fileRef = 1C5FF4B9E265F9231FAC07C9BCB49347 /* MDCSnackbarMessageViewInternal.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		DB2723115144699D24E6E0E0C1719F3A /* MaterialMathDummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 92ACB6F9E49EBD0BCC7EF59560D8F93E /* MaterialMathDummy.m */; };
+		DC0B83C4CE8A21C0F3172A0E94388158 /* MDCTypography.h in Headers */ = {isa = PBXBuildFile; fileRef = 1050A505A29CD018BEDC03DFE199339F /* MDCTypography.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DCE46DEFDF875B261A64E9BF59ACDD3A /* MDCCurvedRectShapeGenerator.h in Headers */ = {isa = PBXBuildFile; fileRef = A1D77F73D48F12C969DC6257CEC9ADE5 /* MDCCurvedRectShapeGenerator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DF761DA092519A119583F7DF2E094CBB /* UIColor+MaterialElevation.m in Sources */ = {isa = PBXBuildFile; fileRef = 6E1900B4C9195FF5487153065FBBF6CA /* UIColor+MaterialElevation.m */; };
+		E0BB857E771840ACDB4BBC6F01251431 /* MDCRippleTouchControllerDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = D986E45BD3AC2EB022EEB72F8C923799 /* MDCRippleTouchControllerDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E1692E8ED04007E2DA6ECAAA572685F9 /* MDCOverlayObserverOverlay.h in Headers */ = {isa = PBXBuildFile; fileRef = 7221EE61072EB55EA5A0EA9E925EB58A /* MDCOverlayObserverOverlay.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E2FEB1CCA4CC83AC607E75CEF423DAD8 /* MDCButton+Subclassing.h in Headers */ = {isa = PBXBuildFile; fileRef = 19623DB53EE2DBAAF0EF86905B991C23 /* MDCButton+Subclassing.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E31ACC22AAFA64C6FE9DFD1AB08B9178 /* MaterialSnackbar.h in Headers */ = {isa = PBXBuildFile; fileRef = 1063F79BCAD7F66B519EF6CE53BABC2B /* MaterialSnackbar.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E46C272C4B95CBC92CDA9A2519D37833 /* MDFTextAccessibility.h in Headers */ = {isa = PBXBuildFile; fileRef = 01ADE1FC2009D8739F2A7B510CD50C1E /* MDFTextAccessibility.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E50418230646DCF65BB2C179F16A948A /* MDCPathGenerator.h in Headers */ = {isa = PBXBuildFile; fileRef = B0480E6173DD64ABAB7D66317331A0E0 /* MDCPathGenerator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E56C430EEEEAF6E39FF0942CCD78A061 /* UIView+MaterialRTL.h in Headers */ = {isa = PBXBuildFile; fileRef = 94D57E8FBAAB26085643B774531B1135 /* UIView+MaterialRTL.h */; };
+		E6A61701A5C07FE8A27C364E62195B1F /* CAMediaTimingFunction+MDCAnimationTiming.h in Headers */ = {isa = PBXBuildFile; fileRef = 4BC01DFF82CA616BBAE8AF44D953F7CE /* CAMediaTimingFunction+MDCAnimationTiming.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E745DB3B536EDBA323FB1E6171B478D4 /* UIFont+MaterialSimpleEquality.m in Sources */ = {isa = PBXBuildFile; fileRef = 295012A780F514EAF3A72FA2884B3D79 /* UIFont+MaterialSimpleEquality.m */; };
+		E79EF7CC234EFE56A6C90BEFDA7BFC4D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		EAAFAB74BE099CA0217F13D56892CC50 /* MDFTextAccessibility-Bridging-Header.h in Headers */ = {isa = PBXBuildFile; fileRef = 115233F0281BAE30BBB70C8483FCA50F /* MDFTextAccessibility-Bridging-Header.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		ED673F8E01ED2B787AEC2E7D4DF979AC /* MDCShapedShadowLayer.h in Headers */ = {isa = PBXBuildFile; fileRef = C65F428CF15585E747852E7E0C29B1DD /* MDCShapedShadowLayer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EDC93D1AB958A711E89329502A768E71 /* UIView+MaterialElevationResponding.m in Sources */ = {isa = PBXBuildFile; fileRef = 1BC55C0110C8C8C4325663A8BADD6045 /* UIView+MaterialElevationResponding.m */; };
+		EE44724FC7484D7C844FB17787B7CD2F /* MDCCurvedCornerTreatment.h in Headers */ = {isa = PBXBuildFile; fileRef = 7C8B65C8521182391E2B122C034F8856 /* MDCCurvedCornerTreatment.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EE884457CDB09010514A70525D79D6E0 /* MDCFloatingButtonModeAnimator.m in Sources */ = {isa = PBXBuildFile; fileRef = 470AEC838252D6B1D702DA080813CBAF /* MDCFloatingButtonModeAnimator.m */; };
+		EF7C1C20EA07D5F3D12E5D47CABC67A0 /* MDCSnackbarMessage.m in Sources */ = {isa = PBXBuildFile; fileRef = 52293BFFB08EB456D2D039E80D8F23A3 /* MDCSnackbarMessage.m */; };
+		F0357FC7DD16A69FCCC2F84B534A43AB /* MDCTriangleEdgeTreatment.h in Headers */ = {isa = PBXBuildFile; fileRef = 67057F8CB42F36BA37C15CD68A10FB2C /* MDCTriangleEdgeTreatment.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F40568041BE9C1A9F0325AAD033527B7 /* MDCFlatButton.m in Sources */ = {isa = PBXBuildFile; fileRef = AF6441715CD3830D47B098212D68C86D /* MDCFlatButton.m */; };
+		F62792706CC1A9A9EA62A9981355B9E7 /* MDCOverlayObserverTransition.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A3FDE53AD7FB6096B0C3BBCC0E5CD6B /* MDCOverlayObserverTransition.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		F6E8E45D8792BB05B531F8EA4C9667FC /* MDCInkViewDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = E7E3EEE06D5F3CCB05A23E5CF624787C /* MDCInkViewDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F8686B3320F0B9AA83A32EE8BCE93258 /* MDCSnackbarManager.m in Sources */ = {isa = PBXBuildFile; fileRef = DFF20CE89AAF69C89444CAC50AC1207F /* MDCSnackbarManager.m */; };
+		F95134B340BDE8537CEDC91162AE776B /* UIImage+MaterialRTL.h in Headers */ = {isa = PBXBuildFile; fileRef = 1D2B991230A3DD49AD44A2A72A470EDA /* UIImage+MaterialRTL.h */; };
+		F9E29FC9C1BDEDBA4515480130FDA410 /* MDCSnackbarOverlayView.m in Sources */ = {isa = PBXBuildFile; fileRef = 79AD55E8359CE8F79C3ECEC8CC755176 /* MDCSnackbarOverlayView.m */; };
+		FAA9422DBF165F89AA81D94DB2DBF457 /* KeychainSwiftAccessOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 884A21C7BC60E5EB0D46D3A3EF08E9D9 /* KeychainSwiftAccessOptions.swift */; };
+		FB3C10B8D47BCD5A831D9307EF2FF50B /* UIColor+MaterialDynamic.h in Headers */ = {isa = PBXBuildFile; fileRef = 7E3D7F5AB29203B28EAADD9FE57F28CC /* UIColor+MaterialDynamic.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FCC9715929337A563655B049529286CC /* MDCSnackbarError.m in Sources */ = {isa = PBXBuildFile; fileRef = E8D519C0C94B69D5A3E7E605C1390F4E /* MDCSnackbarError.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		15645B22CE8D7B066EBB167DCDCF162F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 55A01F8E987A6E2F7F0ED141A1ECA406;
+			remoteInfo = MDFInternationalization;
+		};
+		44AD4D8CF4E608609077F9F3E2F64502 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 55A01F8E987A6E2F7F0ED141A1ECA406;
+			remoteInfo = MDFInternationalization;
+		};
+		78CA1F5151CDBF1C21C58BC04925E7C1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1CB35B409B95E585BFA946F3A465F9A1;
+			remoteInfo = TTGSnackbar;
+		};
+		8BA3D52F64F826445EBA9C8939CD2976 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A8E4C927B2E899954BC2FD3314BCA9DA;
+			remoteInfo = MDFTextAccessibility;
+		};
+		8F7DA46D6046A2F71215279F8B454A41 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 07E54A78BCF82272E99319D7F7F5E8C1;
+			remoteInfo = KeychainSwift;
+		};
+		94EC02B976FD47D88165D059BFAC0D14 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A8E4C927B2E899954BC2FD3314BCA9DA;
+			remoteInfo = MDFTextAccessibility;
+		};
+		CF8E658482FA935C0D22F0BAAA1C852A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B4723B5744013DF08BE3A5FEAA286944;
+			remoteInfo = MaterialComponents;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		85B3B64C90CFC972449F93DC4A812BBD /* Copy . Public Headers */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(PUBLIC_HEADERS_FOLDER_PATH)/.";
+			dstSubfolderSpec = 16;
+			files = (
+				64317603918517CB58BC50355BBD14F8 /* MDFInternationalization.h in Copy . Public Headers */,
+				7DB6497C9CC06CA922AC1152CE38CDAC /* MDFRTL.h in Copy . Public Headers */,
+				3DCCF761B72AB77C921C6347AD39D34E /* NSLocale+MaterialRTL.h in Copy . Public Headers */,
+				546594038A39C1C5480919C5C51FFF46 /* NSString+MaterialBidi.h in Copy . Public Headers */,
+				C872E018E08E0FD0B30B386614AB0E43 /* UIImage+MaterialRTL.h in Copy . Public Headers */,
+				8EFABEE2E3BAE5BD9B93C1B58A69A178 /* UIView+MaterialRTL.h in Copy . Public Headers */,
+			);
+			name = "Copy . Public Headers";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01ADE1FC2009D8739F2A7B510CD50C1E /* MDFTextAccessibility.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDFTextAccessibility.h; path = src/MDFTextAccessibility.h; sourceTree = "<group>"; };
+		02051C9DBF11D0622A09D5918F2DF2E6 /* MaterialComponents-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MaterialComponents-prefix.pch"; sourceTree = "<group>"; };
+		0219D1EB3FDECEE70F2AB53D60EC771C /* MDCFloatingButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCFloatingButton.m; path = components/Buttons/src/MDCFloatingButton.m; sourceTree = "<group>"; };
+		053257914EB458DB6BF2E073A6605D6B /* MDCRoundedCornerTreatment.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCRoundedCornerTreatment.m; path = components/ShapeLibrary/src/MDCRoundedCornerTreatment.m; sourceTree = "<group>"; };
+		07670E9E6AC5E6F49CF723591F979124 /* TTGSnackbar-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "TTGSnackbar-umbrella.h"; sourceTree = "<group>"; };
+		08E9786836487754331FD80A0E9F8693 /* MDCShapedShadowLayer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCShapedShadowLayer.m; path = components/Shapes/src/MDCShapedShadowLayer.m; sourceTree = "<group>"; };
+		098B6A0D6934E210671341CDF0D81DC4 /* MaterialSnackbarStrings_table.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialSnackbarStrings_table.h; path = components/Snackbar/src/private/MaterialSnackbarStrings_table.h; sourceTree = "<group>"; };
+		0CB3C4EEBC7B5978204A9D8255A0B248 /* MDFImageCalculations.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDFImageCalculations.m; path = src/private/MDFImageCalculations.m; sourceTree = "<group>"; };
+		0DE95DFF3E9A946C8F2E6A14FB4A23D2 /* MDCRippleViewDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCRippleViewDelegate.h; path = components/Ripple/src/MDCRippleViewDelegate.h; sourceTree = "<group>"; };
+		0E3617C5B8E7391EF664C9820B587DF2 /* UIImage+MaterialRTL.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+MaterialRTL.m"; path = "Sources/UIImage+MaterialRTL.m"; sourceTree = "<group>"; };
+		0E5439B3EF344321E366797917E01029 /* MDCEdgeTreatment.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCEdgeTreatment.m; path = components/Shapes/src/MDCEdgeTreatment.m; sourceTree = "<group>"; };
+		0F27B577A99DE11B8C948FE6859854D9 /* MDCOverlayTransitioning.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCOverlayTransitioning.h; path = components/private/Overlay/src/MDCOverlayTransitioning.h; sourceTree = "<group>"; };
+		1012563EA77A8F506683F94FE7638DFD /* MDFTextAccessibility.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MDFTextAccessibility.release.xcconfig; sourceTree = "<group>"; };
+		1038C90D31751490A8CA0639CEC03C6D /* MDFInternationalization-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MDFInternationalization-Info.plist"; sourceTree = "<group>"; };
+		1050A505A29CD018BEDC03DFE199339F /* MDCTypography.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTypography.h; path = components/Typography/src/MDCTypography.h; sourceTree = "<group>"; };
+		1063F79BCAD7F66B519EF6CE53BABC2B /* MaterialSnackbar.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialSnackbar.h; path = components/Snackbar/src/MaterialSnackbar.h; sourceTree = "<group>"; };
+		10CDC1F2AC4E4B23E7EEB7D81E616E40 /* MDCRectangleShapeGenerator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCRectangleShapeGenerator.h; path = components/Shapes/src/MDCRectangleShapeGenerator.h; sourceTree = "<group>"; };
+		10E4CAFA9FF072C3CCDFFB95C4DB1E8F /* NSArray+MDFUtils.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSArray+MDFUtils.h"; path = "src/private/NSArray+MDFUtils.h"; sourceTree = "<group>"; };
+		11018058DA2FFBEDDC01C10AFE5C1FD4 /* TTGSnackbar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TTGSnackbar.swift; path = TTGSnackbar/TTGSnackbar.swift; sourceTree = "<group>"; };
+		115233F0281BAE30BBB70C8483FCA50F /* MDFTextAccessibility-Bridging-Header.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MDFTextAccessibility-Bridging-Header.h"; path = "src/MDFTextAccessibility-Bridging-Header.h"; sourceTree = "<group>"; };
+		11B7197F9592A487B83A821BC59B6842 /* MDCSlantedRectShapeGenerator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCSlantedRectShapeGenerator.h; path = components/ShapeLibrary/src/MDCSlantedRectShapeGenerator.h; sourceTree = "<group>"; };
+		11DE755EFAB99235B082D1A321485CB5 /* UIColor+MaterialBlending.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIColor+MaterialBlending.h"; path = "components/private/Color/src/UIColor+MaterialBlending.h"; sourceTree = "<group>"; };
+		1401DCF3AB186353221ED4B8D7180F40 /* MDFColorCalculations.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDFColorCalculations.h; path = src/private/MDFColorCalculations.h; sourceTree = "<group>"; };
+		14F5E0F8E6916643C1800470F2BDF4DB /* UIColor+MaterialElevation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIColor+MaterialElevation.h"; path = "components/Elevation/src/UIColor+MaterialElevation.h"; sourceTree = "<group>"; };
+		157F9AB1EF293037F645B0F11C16BD19 /* MaterialAvailability.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialAvailability.h; path = components/Availability/src/MaterialAvailability.h; sourceTree = "<group>"; };
+		167347B7DC2F8BFD10E87A837A0E6072 /* MaterialComponents-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MaterialComponents-dummy.m"; sourceTree = "<group>"; };
+		174693CD5E0C1B13EEEB41A0AC337F0D /* MDCOverlayWindow.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCOverlayWindow.m; path = components/OverlayWindow/src/MDCOverlayWindow.m; sourceTree = "<group>"; };
+		187926822E33822F0DD874FA68672913 /* MaterialOverlayWindow.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialOverlayWindow.h; path = components/OverlayWindow/src/MaterialOverlayWindow.h; sourceTree = "<group>"; };
+		19623DB53EE2DBAAF0EF86905B991C23 /* MDCButton+Subclassing.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MDCButton+Subclassing.h"; path = "components/Buttons/src/private/MDCButton+Subclassing.h"; sourceTree = "<group>"; };
+		1B2914ADEA43BCB8395F78D890FAB959 /* MDCRippleLayerDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCRippleLayerDelegate.h; path = components/Ripple/src/private/MDCRippleLayerDelegate.h; sourceTree = "<group>"; };
+		1B80EBC7C934FAB96E0A3781EAD8A11A /* MaterialComponents-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MaterialComponents-Info.plist"; sourceTree = "<group>"; };
+		1BC55C0110C8C8C4325663A8BADD6045 /* UIView+MaterialElevationResponding.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+MaterialElevationResponding.m"; path = "components/Elevation/src/UIView+MaterialElevationResponding.m"; sourceTree = "<group>"; };
+		1C5FF4B9E265F9231FAC07C9BCB49347 /* MDCSnackbarMessageViewInternal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCSnackbarMessageViewInternal.h; path = components/Snackbar/src/private/MDCSnackbarMessageViewInternal.h; sourceTree = "<group>"; };
+		1D2B991230A3DD49AD44A2A72A470EDA /* UIImage+MaterialRTL.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+MaterialRTL.h"; path = "Sources/UIImage+MaterialRTL.h"; sourceTree = "<group>"; };
+		1D772D12149D65F6392E99A29965572D /* MDCTypographyUtilities.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTypographyUtilities.h; path = components/Typography/src/private/MDCTypographyUtilities.h; sourceTree = "<group>"; };
+		1E1F71CEEF15F3EE8E5B4DB867DAD4BA /* NSString+MaterialBidi.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSString+MaterialBidi.h"; path = "Sources/NSString+MaterialBidi.h"; sourceTree = "<group>"; };
+		20D49299745E01DF562625E10FE8AF13 /* MDCFontScaler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCFontScaler.m; path = components/Typography/src/MDCFontScaler.m; sourceTree = "<group>"; };
+		22D546ACCEF5DF44A520B1708F84B6DF /* MDCInkGestureRecognizer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCInkGestureRecognizer.m; path = components/Ink/src/MDCInkGestureRecognizer.m; sourceTree = "<group>"; };
+		23DDBEC84E8FD8690CBC2C1F62A41AB9 /* UIView+MDCTimingFunction.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+MDCTimingFunction.h"; path = "components/AnimationTiming/src/UIView+MDCTimingFunction.h"; sourceTree = "<group>"; };
+		23F08656E9CE8F14EA3CD53ECC1F8166 /* MDFRTL.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDFRTL.h; path = Sources/MDFRTL.h; sourceTree = "<group>"; };
+		2493F0A92A8A16405CD2984933C772A2 /* MaterialShapes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialShapes.h; path = components/Shapes/src/MaterialShapes.h; sourceTree = "<group>"; };
+		266D8408942A71A449169757938CD2E5 /* MDCLegacyInkLayerRippleDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCLegacyInkLayerRippleDelegate.h; path = components/Ink/src/private/MDCLegacyInkLayerRippleDelegate.h; sourceTree = "<group>"; };
+		291048E145B4ACB05444E0D009C89D09 /* MDCCurvedRectShapeGenerator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCCurvedRectShapeGenerator.m; path = components/ShapeLibrary/src/MDCCurvedRectShapeGenerator.m; sourceTree = "<group>"; };
+		295012A780F514EAF3A72FA2884B3D79 /* UIFont+MaterialSimpleEquality.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIFont+MaterialSimpleEquality.m"; path = "components/Typography/src/UIFont+MaterialSimpleEquality.m"; sourceTree = "<group>"; };
+		2A2A785814A0372EF7F97080E3EE9CAA /* MDCFontTraits.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCFontTraits.m; path = components/Typography/src/private/MDCFontTraits.m; sourceTree = "<group>"; };
+		2A969052B18E1780693907CE8FBD5095 /* MDFTextAccessibility-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MDFTextAccessibility-dummy.m"; sourceTree = "<group>"; };
+		2C2ED342CF72CB18AFC74B3E64D9AFC0 /* MDCRippleLayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCRippleLayer.h; path = components/Ripple/src/private/MDCRippleLayer.h; sourceTree = "<group>"; };
+		2DE3C1EEA4857A28F92F3545BFFAF097 /* MDFInternationalization.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MDFInternationalization.modulemap; sourceTree = "<group>"; };
+		2EE13EAE870BD75A1FF68886D656790B /* MaterialColor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialColor.h; path = components/private/Color/src/MaterialColor.h; sourceTree = "<group>"; };
+		2F22A4E93058993C2E83D46F34B4EC0B /* MaterialShadowElevations.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialShadowElevations.h; path = components/ShadowElevations/src/MaterialShadowElevations.h; sourceTree = "<group>"; };
+		2F492AD78D103F0125168AA842EADD93 /* MaterialComponents.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MaterialComponents.release.xcconfig; sourceTree = "<group>"; };
+		30C2DF9BE321FF5C4E7B52733CE545ED /* MaterialSnackbar.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = MaterialSnackbar.bundle; path = components/Snackbar/src/MaterialSnackbar.bundle; sourceTree = "<group>"; };
+		31898D42F7596DA05269B909996D9C61 /* MDCRippleView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCRippleView.m; path = components/Ripple/src/MDCRippleView.m; sourceTree = "<group>"; };
+		31DA1A46920F421C111ED8D4436ACE05 /* MDCSnackbarManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCSnackbarManager.h; path = components/Snackbar/src/MDCSnackbarManager.h; sourceTree = "<group>"; };
+		32AC5B3B81B553E3EF434C810D5F0A3B /* MaterialMath.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialMath.h; path = components/private/Math/src/MaterialMath.h; sourceTree = "<group>"; };
+		33DC8B0E24AF83B26C7CF420FC4675BF /* MDFInternationalization.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MDFInternationalization.debug.xcconfig; sourceTree = "<group>"; };
+		34A9655BD97CCCAE80B4E12C87F55ADC /* UIFont+MaterialScalable.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIFont+MaterialScalable.m"; path = "components/Typography/src/UIFont+MaterialScalable.m"; sourceTree = "<group>"; };
+		34D50B0057372B73C75387E6B7B5F82D /* MDFTextAccessibility-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MDFTextAccessibility-prefix.pch"; sourceTree = "<group>"; };
+		35EABB96D490983A264D17282DFF5331 /* TTGSnackbar.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = TTGSnackbar.release.xcconfig; sourceTree = "<group>"; };
+		361849AB7F572D7D23CC7B7E5FB94C0C /* UIFont+MaterialScalable.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIFont+MaterialScalable.h"; path = "components/Typography/src/UIFont+MaterialScalable.h"; sourceTree = "<group>"; };
+		3654B01E04F4588E9FE3BB1C06F7FE34 /* MaterialShapeLibrary.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialShapeLibrary.h; path = components/ShapeLibrary/src/MaterialShapeLibrary.h; sourceTree = "<group>"; };
+		37394CE21AECC01C5156394B395A3EE8 /* Pods-LoginText-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-LoginText-acknowledgements.markdown"; sourceTree = "<group>"; };
+		381C356FC4B33AA5482EC9BE0A54FFDC /* MDCRoundedCornerTreatment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCRoundedCornerTreatment.h; path = components/ShapeLibrary/src/MDCRoundedCornerTreatment.h; sourceTree = "<group>"; };
+		3856DA127669A7B6874CF8850E4AF7E3 /* MDFTextAccessibility-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MDFTextAccessibility-umbrella.h"; sourceTree = "<group>"; };
+		3A8C3BB4529064C40C84D5319DF9489A /* MDFInternationalization-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MDFInternationalization-prefix.pch"; sourceTree = "<group>"; };
+		3CD1DCD1DA2B687F8E000D053C2C051B /* KeychainSwift-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "KeychainSwift-dummy.m"; sourceTree = "<group>"; };
+		4189C6D897D15E9EC9B781282A489F5C /* MDCInkGestureRecognizer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCInkGestureRecognizer.h; path = components/Ink/src/MDCInkGestureRecognizer.h; sourceTree = "<group>"; };
+		435A703EBECDA3C20A9F6508BD16D4C4 /* MDCSnackbarMessageInternal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCSnackbarMessageInternal.h; path = components/Snackbar/src/private/MDCSnackbarMessageInternal.h; sourceTree = "<group>"; };
+		43937C68E9F5480E53074C576947CB62 /* MDCInkLayer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCInkLayer.m; path = components/Ink/src/private/MDCInkLayer.m; sourceTree = "<group>"; };
+		43A91C382A01D7E8AF5CF7A1AA0144D2 /* MDCSnackbarManagerDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCSnackbarManagerDelegate.h; path = components/Snackbar/src/MDCSnackbarManagerDelegate.h; sourceTree = "<group>"; };
+		43AE513D2F421D457258DD2D88EA303C /* NSString+MaterialBidi.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSString+MaterialBidi.m"; path = "Sources/NSString+MaterialBidi.m"; sourceTree = "<group>"; };
+		43CBC12CA76C0810B34CF4F9D1948920 /* MDCOverlayWindow.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCOverlayWindow.h; path = components/OverlayWindow/src/MDCOverlayWindow.h; sourceTree = "<group>"; };
+		46919CF9DCBCAD122CFB4E416952DAB7 /* MDCOverlayObserverTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCOverlayObserverTransition.m; path = components/private/Overlay/src/private/MDCOverlayObserverTransition.m; sourceTree = "<group>"; };
+		470AEC838252D6B1D702DA080813CBAF /* MDCFloatingButtonModeAnimator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCFloatingButtonModeAnimator.m; path = components/Buttons/src/private/MDCFloatingButtonModeAnimator.m; sourceTree = "<group>"; };
+		47D3AC0BFF0485017CFF6E2196A3489E /* MDCRippleTouchController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCRippleTouchController.m; path = components/Ripple/src/MDCRippleTouchController.m; sourceTree = "<group>"; };
+		47D5B86534496ED9698C1FA2E88673C9 /* KeychainSwift-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "KeychainSwift-prefix.pch"; sourceTree = "<group>"; };
+		4BC01DFF82CA616BBAE8AF44D953F7CE /* CAMediaTimingFunction+MDCAnimationTiming.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "CAMediaTimingFunction+MDCAnimationTiming.h"; path = "components/AnimationTiming/src/CAMediaTimingFunction+MDCAnimationTiming.h"; sourceTree = "<group>"; };
+		4CC1DE90C242796396AF5083E7F2D877 /* MDCSnackbarMessage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCSnackbarMessage.h; path = components/Snackbar/src/MDCSnackbarMessage.h; sourceTree = "<group>"; };
+		4F0B6A190E7B377AB11BF789977379F9 /* KeychainSwift.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KeychainSwift.swift; path = Sources/KeychainSwift.swift; sourceTree = "<group>"; };
+		4F728A1048E4C9171DA046A71A96CDC7 /* MaterialTypography.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialTypography.h; path = components/Typography/src/MaterialTypography.h; sourceTree = "<group>"; };
+		4FAEFBBBD086BAB4C2E19BCF30D31054 /* MDCShadowElevations.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCShadowElevations.h; path = components/ShadowElevations/src/MDCShadowElevations.h; sourceTree = "<group>"; };
+		50FD1BBCCEF87647B2957E69137FB7DB /* MDCRaisedButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCRaisedButton.h; path = components/Buttons/src/MDCRaisedButton.h; sourceTree = "<group>"; };
+		52293BFFB08EB456D2D039E80D8F23A3 /* MDCSnackbarMessage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCSnackbarMessage.m; path = components/Snackbar/src/MDCSnackbarMessage.m; sourceTree = "<group>"; };
+		5260AFC07A2467223F0B0F81EEE2B265 /* MDCFloatingButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCFloatingButton.h; path = components/Buttons/src/MDCFloatingButton.h; sourceTree = "<group>"; };
+		548448FFC6812517B02B0950FDF396BA /* NSArray+MDFUtils.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSArray+MDFUtils.m"; path = "src/private/NSArray+MDFUtils.m"; sourceTree = "<group>"; };
+		550E6315F02C1F6736608D67F969160F /* MDCFloatingButton+Animation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MDCFloatingButton+Animation.h"; path = "components/Buttons/src/MDCFloatingButton+Animation.h"; sourceTree = "<group>"; };
+		551A013F637E80A46EE26B99A4A3FBA5 /* MDCCornerTreatment+CornerTypeInitalizer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "MDCCornerTreatment+CornerTypeInitalizer.m"; path = "components/ShapeLibrary/src/MDCCornerTreatment+CornerTypeInitalizer.m"; sourceTree = "<group>"; };
+		556A873D78494BA75C525FF5747BE60A /* MDCFlatButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCFlatButton.h; path = components/Buttons/src/MDCFlatButton.h; sourceTree = "<group>"; };
+		55D37A4B0127758F9325F500142D52B0 /* Pods-LoginText-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-LoginText-frameworks.sh"; sourceTree = "<group>"; };
+		55E0EB20EEBA780A6D7A843ACA869B0C /* TTGSnackbar-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "TTGSnackbar-Info.plist"; sourceTree = "<group>"; };
+		592EA1DBAB15DE530D87C2A302B1B4C1 /* UIFont+MaterialTypographyPrivate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIFont+MaterialTypographyPrivate.h"; path = "components/Typography/src/private/UIFont+MaterialTypographyPrivate.h"; sourceTree = "<group>"; };
+		594B147A52A292D207FFD2EDB8906D80 /* MaterialRipple.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialRipple.h; path = components/Ripple/src/MaterialRipple.h; sourceTree = "<group>"; };
+		5BD4B9A9D5692060A208ADB06F2AEE77 /* MDFInternationalization-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MDFInternationalization-dummy.m"; sourceTree = "<group>"; };
+		5BDB7C726C083E70C9178D59230B654F /* MaterialOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialOverlay.h; path = components/private/Overlay/src/MaterialOverlay.h; sourceTree = "<group>"; };
+		5C7B7B75D6D1058C787E8E1CB06CB7F7 /* MaterialInk.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialInk.h; path = components/Ink/src/MaterialInk.h; sourceTree = "<group>"; };
+		5DFFA3B03C47551184FCAA782406B5BC /* MDCStatefulRippleView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCStatefulRippleView.h; path = components/Ripple/src/MDCStatefulRippleView.h; sourceTree = "<group>"; };
+		5E7687E1847C704D5FFDE1939536AEFC /* MaterialSnackbarStrings.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialSnackbarStrings.h; path = components/Snackbar/src/private/MaterialSnackbarStrings.h; sourceTree = "<group>"; };
+		5F0CBCDDDB92249279CF29E66FB5B2C0 /* UIColor+MaterialBlending.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIColor+MaterialBlending.m"; path = "components/private/Color/src/UIColor+MaterialBlending.m"; sourceTree = "<group>"; };
+		5F6E6FEAE930067AAFC3D5525A7EF505 /* MDCInkTouchControllerDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCInkTouchControllerDelegate.h; path = components/Ink/src/MDCInkTouchControllerDelegate.h; sourceTree = "<group>"; };
+		5FC9A77FB68A3FCC0D1D4EC8ECA93ECD /* MDFInternationalization.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MDFInternationalization.release.xcconfig; sourceTree = "<group>"; };
+		61A410C8BD4010EE57621EB90670072E /* MDCSnackbarMessageView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCSnackbarMessageView.h; path = components/Snackbar/src/MDCSnackbarMessageView.h; sourceTree = "<group>"; };
+		6331971D86152B319F300EFBBD4EC78F /* MDCSnackbarOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCSnackbarOverlayView.h; path = components/Snackbar/src/private/MDCSnackbarOverlayView.h; sourceTree = "<group>"; };
+		63DB06409ED1E5DDFF5444DC11DD450F /* MDCButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCButton.h; path = components/Buttons/src/MDCButton.h; sourceTree = "<group>"; };
+		6466C7F2A2F09A2952AFEA016C0734CB /* UIView+MaterialElevationResponding.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+MaterialElevationResponding.h"; path = "components/Elevation/src/UIView+MaterialElevationResponding.h"; sourceTree = "<group>"; };
+		6481AC06D14D446E668DEBCE9F873CC2 /* Pods-LoginText.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-LoginText.modulemap"; sourceTree = "<group>"; };
+		65A389B9F76C28FE5DA6F82604FC8426 /* MDCSlantedRectShapeGenerator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCSlantedRectShapeGenerator.m; path = components/ShapeLibrary/src/MDCSlantedRectShapeGenerator.m; sourceTree = "<group>"; };
+		67057F8CB42F36BA37C15CD68A10FB2C /* MDCTriangleEdgeTreatment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTriangleEdgeTreatment.h; path = components/ShapeLibrary/src/MDCTriangleEdgeTreatment.h; sourceTree = "<group>"; };
+		6733D4CDBAF34D3C6ECE814FE2EDB299 /* MDFRTL.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDFRTL.m; path = Sources/MDFRTL.m; sourceTree = "<group>"; };
+		674937EA56989D828F87AB581DD4C4A6 /* MaterialElevation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialElevation.h; path = components/Elevation/src/MaterialElevation.h; sourceTree = "<group>"; };
+		686FBB715AA8D2906AFCE41C145AD942 /* MDCLegacyInkLayerDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCLegacyInkLayerDelegate.h; path = components/Ink/src/private/MDCLegacyInkLayerDelegate.h; sourceTree = "<group>"; };
+		6880B9547B9238AABF5EE61B98898CBA /* UIApplication+MDCAppExtensions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIApplication+MDCAppExtensions.m"; path = "components/private/Application/src/UIApplication+MDCAppExtensions.m"; sourceTree = "<group>"; };
+		69E13BF27E71B367FFD0D6D062F11473 /* MDCInkView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCInkView.h; path = components/Ink/src/MDCInkView.h; sourceTree = "<group>"; };
+		6C16E764719E8D7D64141A9450A1E94D /* MaterialKeyboardWatcher.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialKeyboardWatcher.h; path = components/private/KeyboardWatcher/src/MaterialKeyboardWatcher.h; sourceTree = "<group>"; };
+		6CA5DF0424908FDAE04EAF77543ED93C /* MDCOverlayUtilities.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCOverlayUtilities.h; path = components/private/Overlay/src/private/MDCOverlayUtilities.h; sourceTree = "<group>"; };
+		6D96F8F4CC17AE634E3F16B899953250 /* MDCRectangleShapeGenerator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCRectangleShapeGenerator.m; path = components/Shapes/src/MDCRectangleShapeGenerator.m; sourceTree = "<group>"; };
+		6E1900B4C9195FF5487153065FBBF6CA /* UIColor+MaterialElevation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIColor+MaterialElevation.m"; path = "components/Elevation/src/UIColor+MaterialElevation.m"; sourceTree = "<group>"; };
+		6E1AAEA23C4364FBA475365D1733FC95 /* TTGSnackbar.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = TTGSnackbar.modulemap; sourceTree = "<group>"; };
+		6F43345604C4F16581327B6D15D5B5D4 /* MDCShapedView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCShapedView.h; path = components/Shapes/src/MDCShapedView.h; sourceTree = "<group>"; };
+		70112A749575F3909DD114F681FE5C97 /* MDCSnackbarError.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCSnackbarError.h; path = components/Snackbar/src/MDCSnackbarError.h; sourceTree = "<group>"; };
+		702BC76EF9383000D9883C67BD7D0A95 /* MaterialComponents-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MaterialComponents-umbrella.h"; sourceTree = "<group>"; };
+		703F4A46D4DB079DE624740A8D75E9EF /* UIFont+MaterialTypographyPrivate.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIFont+MaterialTypographyPrivate.m"; path = "components/Typography/src/private/UIFont+MaterialTypographyPrivate.m"; sourceTree = "<group>"; };
+		71FA63D5F471829111B417995E2BD25E /* MDCInkLayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCInkLayer.h; path = components/Ink/src/private/MDCInkLayer.h; sourceTree = "<group>"; };
+		72015A889F8D0B3BF8D452C804477D73 /* MDCPillShapeGenerator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCPillShapeGenerator.h; path = components/ShapeLibrary/src/MDCPillShapeGenerator.h; sourceTree = "<group>"; };
+		7212A23404A5140621315472DED96C48 /* MaterialComponents.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MaterialComponents.modulemap; sourceTree = "<group>"; };
+		72191F814699558B64E29A24B5631719 /* UIFontDescriptor+MaterialTypography.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIFontDescriptor+MaterialTypography.h"; path = "components/Typography/src/UIFontDescriptor+MaterialTypography.h"; sourceTree = "<group>"; };
+		7221EE61072EB55EA5A0EA9E925EB58A /* MDCOverlayObserverOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCOverlayObserverOverlay.h; path = components/private/Overlay/src/private/MDCOverlayObserverOverlay.h; sourceTree = "<group>"; };
+		72253FED4D2D7F34A4BFD0FA4DF82962 /* MDCFontScaler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCFontScaler.h; path = components/Typography/src/MDCFontScaler.h; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		73414C09E272DE2941207B83031F20B1 /* MDCSnackbarMessageView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCSnackbarMessageView.m; path = components/Snackbar/src/MDCSnackbarMessageView.m; sourceTree = "<group>"; };
+		7532EF5DB7AF368C23A9B1E558A7D46D /* MDCCutCornerTreatment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCCutCornerTreatment.h; path = components/ShapeLibrary/src/MDCCutCornerTreatment.h; sourceTree = "<group>"; };
+		7697648CCBDDC9D564D46CAF8E0C1A7B /* MDCRaisedButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCRaisedButton.m; path = components/Buttons/src/MDCRaisedButton.m; sourceTree = "<group>"; };
+		791C7A73A4BAF6E1AB56545CD9D260BB /* MDFTextAccessibility.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDFTextAccessibility.m; path = src/MDFTextAccessibility.m; sourceTree = "<group>"; };
+		79A057B4A64008911DEFCB41D8CFEB17 /* MDCKeyboardWatcher.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCKeyboardWatcher.h; path = components/private/KeyboardWatcher/src/MDCKeyboardWatcher.h; sourceTree = "<group>"; };
+		79AD55E8359CE8F79C3ECEC8CC755176 /* MDCSnackbarOverlayView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCSnackbarOverlayView.m; path = components/Snackbar/src/private/MDCSnackbarOverlayView.m; sourceTree = "<group>"; };
+		7C6CAECB36C47AD9641AB4D2BF920933 /* MDCButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCButton.m; path = components/Buttons/src/MDCButton.m; sourceTree = "<group>"; };
+		7C8B65C8521182391E2B122C034F8856 /* MDCCurvedCornerTreatment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCCurvedCornerTreatment.h; path = components/ShapeLibrary/src/MDCCurvedCornerTreatment.h; sourceTree = "<group>"; };
+		7CB35CA5F1ECDF371A154A13E494B738 /* MDFTextAccessibility.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MDFTextAccessibility.debug.xcconfig; sourceTree = "<group>"; };
+		7D5735447E61EF09D41D693D93E4CD90 /* TTGSnackbar */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = TTGSnackbar; path = TTGSnackbar.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E3D7F5AB29203B28EAADD9FE57F28CC /* UIColor+MaterialDynamic.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIColor+MaterialDynamic.h"; path = "components/private/Color/src/UIColor+MaterialDynamic.h"; sourceTree = "<group>"; };
+		7F2658F2CAC8891E9C785D80772FD70B /* MDCElevationOverriding.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCElevationOverriding.h; path = components/Elevation/src/MDCElevationOverriding.h; sourceTree = "<group>"; };
+		7F3853636312E46ACD151A4601DBEE7C /* MDCFloatingButton+Animation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "MDCFloatingButton+Animation.m"; path = "components/Buttons/src/MDCFloatingButton+Animation.m"; sourceTree = "<group>"; };
+		823DAD308FCCF2F009BEEFF7D7DF4350 /* MDCOverlayAnimationObserver.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCOverlayAnimationObserver.h; path = components/private/Overlay/src/private/MDCOverlayAnimationObserver.h; sourceTree = "<group>"; };
+		84A3519F3CC83BB2C722E935A2B41DE3 /* KeychainSwift-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "KeychainSwift-umbrella.h"; sourceTree = "<group>"; };
+		879DB6844C46D523C74A3B17E7904674 /* MDCPillShapeGenerator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCPillShapeGenerator.m; path = components/ShapeLibrary/src/MDCPillShapeGenerator.m; sourceTree = "<group>"; };
+		884A21C7BC60E5EB0D46D3A3EF08E9D9 /* KeychainSwiftAccessOptions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KeychainSwiftAccessOptions.swift; path = Sources/KeychainSwiftAccessOptions.swift; sourceTree = "<group>"; };
+		8C1A929E7DE213A4F3B2C8A21B6BDD13 /* TTGSnackbar-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "TTGSnackbar-dummy.m"; sourceTree = "<group>"; };
+		91225D848F5C83E6E38889B3622DBC6F /* MaterialShadowElevationsDummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MaterialShadowElevationsDummy.m; path = components/ShadowElevations/src/MaterialShadowElevationsDummy.m; sourceTree = "<group>"; };
+		91BAA322B4E2CD9C27562F27BAD3F813 /* TTGSnackbar.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = TTGSnackbar.debug.xcconfig; sourceTree = "<group>"; };
+		920FAAFDBB72073127301AA7BACDE143 /* TTGSnackbar-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "TTGSnackbar-prefix.pch"; sourceTree = "<group>"; };
+		92ACB6F9E49EBD0BCC7EF59560D8F93E /* MaterialMathDummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MaterialMathDummy.m; path = components/private/Math/src/MaterialMathDummy.m; sourceTree = "<group>"; };
+		92E17464FAF7E6B8A5C7CD6AF48654CF /* MDCOverlayImplementor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCOverlayImplementor.h; path = components/private/Overlay/src/MDCOverlayImplementor.h; sourceTree = "<group>"; };
+		9369A0649291122B6967C1280E682EAF /* MaterialApplication.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialApplication.h; path = components/private/Application/src/MaterialApplication.h; sourceTree = "<group>"; };
+		9373EA66456A6E10F6573CA1CD08B533 /* MDCMath.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCMath.h; path = components/private/Math/src/MDCMath.h; sourceTree = "<group>"; };
+		94D57E8FBAAB26085643B774531B1135 /* UIView+MaterialRTL.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+MaterialRTL.h"; path = "Sources/UIView+MaterialRTL.h"; sourceTree = "<group>"; };
+		958D4649240A8DB64841C58EB9E4BCD5 /* MDCCornerTreatment+CornerTypeInitalizer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MDCCornerTreatment+CornerTypeInitalizer.h"; path = "components/ShapeLibrary/src/MDCCornerTreatment+CornerTypeInitalizer.h"; sourceTree = "<group>"; };
+		964345FA5051A8BC1E9E24650C826057 /* UIColor+MaterialDynamic.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIColor+MaterialDynamic.m"; path = "components/private/Color/src/UIColor+MaterialDynamic.m"; sourceTree = "<group>"; };
+		989B0C0E8C319602C301B3F6F8785C03 /* MDCSnackbarManagerInternal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCSnackbarManagerInternal.h; path = components/Snackbar/src/private/MDCSnackbarManagerInternal.h; sourceTree = "<group>"; };
+		98DA878E09B10A9BD6FE8E5A74B96AE4 /* UIApplication+MDCAppExtensions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIApplication+MDCAppExtensions.h"; path = "components/private/Application/src/UIApplication+MDCAppExtensions.h"; sourceTree = "<group>"; };
+		9A2AC0B8BAC6EF061EBC28825653DF99 /* MDFInternationalization */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MDFInternationalization; path = MDFInternationalization.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9A3FDE53AD7FB6096B0C3BBCC0E5CD6B /* MDCOverlayObserverTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCOverlayObserverTransition.h; path = components/private/Overlay/src/private/MDCOverlayObserverTransition.h; sourceTree = "<group>"; };
+		9B7C860F86203C10C590AC9AECD3BE88 /* UIFontDescriptor+MaterialTypography.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIFontDescriptor+MaterialTypography.m"; path = "components/Typography/src/UIFontDescriptor+MaterialTypography.m"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9E0FD012ADC3C7179C684035672383E5 /* KeychainSwift */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = KeychainSwift; path = KeychainSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9E23EBFE30AA8102BCCF7C398F54AE46 /* MDCStatefulRippleView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCStatefulRippleView.m; path = components/Ripple/src/MDCStatefulRippleView.m; sourceTree = "<group>"; };
+		9EE0BC99772538A3F3333CA2F4AD1703 /* MDCShadowLayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCShadowLayer.h; path = components/ShadowLayer/src/MDCShadowLayer.h; sourceTree = "<group>"; };
+		A1D77F73D48F12C969DC6257CEC9ADE5 /* MDCCurvedRectShapeGenerator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCCurvedRectShapeGenerator.h; path = components/ShapeLibrary/src/MDCCurvedRectShapeGenerator.h; sourceTree = "<group>"; };
+		A34157B3708EDB7D17422B3D92F591D2 /* MaterialComponents */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MaterialComponents; path = MaterialComponents.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5D3842B99665637659C74E6B974B609 /* KeychainSwift.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = KeychainSwift.debug.xcconfig; sourceTree = "<group>"; };
+		A81BABFA743D0D32AC9BCAB94485F947 /* Pods-LoginText.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-LoginText.release.xcconfig"; sourceTree = "<group>"; };
+		A908543DEDFC2203B6A8D6C83401ABB8 /* Pods-LoginText-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-LoginText-umbrella.h"; sourceTree = "<group>"; };
+		AC29732B9A89A120DA6DDA5ADD49039C /* MDCKeyboardWatcher.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCKeyboardWatcher.m; path = components/private/KeyboardWatcher/src/MDCKeyboardWatcher.m; sourceTree = "<group>"; };
+		AE679DF744E63024B7B0585B92F1E543 /* MDCTypographyUtilities.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTypographyUtilities.m; path = components/Typography/src/private/MDCTypographyUtilities.m; sourceTree = "<group>"; };
+		AF6441715CD3830D47B098212D68C86D /* MDCFlatButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCFlatButton.m; path = components/Buttons/src/MDCFlatButton.m; sourceTree = "<group>"; };
+		B0480E6173DD64ABAB7D66317331A0E0 /* MDCPathGenerator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCPathGenerator.h; path = components/Shapes/src/MDCPathGenerator.h; sourceTree = "<group>"; };
+		B1379FAC3411200A622E33BCA6117756 /* MDFTextAccessibility-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MDFTextAccessibility-Info.plist"; sourceTree = "<group>"; };
+		B3197B36DF1420255B89D86697FEAF13 /* MDCCornerTreatment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCCornerTreatment.h; path = components/Shapes/src/MDCCornerTreatment.h; sourceTree = "<group>"; };
+		B39B04E2331D88E10BDF51C29FC907CB /* MDCTriangleEdgeTreatment.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTriangleEdgeTreatment.m; path = components/ShapeLibrary/src/MDCTriangleEdgeTreatment.m; sourceTree = "<group>"; };
+		B5C571FC2B32E3D415C2B4B9FC989ED7 /* MDCCurvedCornerTreatment.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCCurvedCornerTreatment.m; path = components/ShapeLibrary/src/MDCCurvedCornerTreatment.m; sourceTree = "<group>"; };
+		B5E59F3D701990012D3149B0CFB1BB9B /* MDCTypography.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTypography.m; path = components/Typography/src/MDCTypography.m; sourceTree = "<group>"; };
+		B607DDAAFB7205FF1E8EA97D9CEC5CED /* UIFont+MaterialSimpleEquality.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIFont+MaterialSimpleEquality.h"; path = "components/Typography/src/UIFont+MaterialSimpleEquality.h"; sourceTree = "<group>"; };
+		B6B3AB291660911F2964CF4EE08D34D7 /* Pods-LoginText-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-LoginText-dummy.m"; sourceTree = "<group>"; };
+		B77045DD4D9E84E21B26C8102BA459C2 /* MDFInternationalization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDFInternationalization.h; path = Sources/MDFInternationalization.h; sourceTree = "<group>"; };
+		B919EB1C8A8C9E267B209A87EECE9D8F /* TegKeychainConstants.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TegKeychainConstants.swift; path = Sources/TegKeychainConstants.swift; sourceTree = "<group>"; };
+		B9FFD53524A7A91D97FBC5D9F4D78D99 /* Pods-LoginText-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-LoginText-acknowledgements.plist"; sourceTree = "<group>"; };
+		BCC8C8298AF3C40AB017E363F787D044 /* MDCRippleTouchController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCRippleTouchController.h; path = components/Ripple/src/MDCRippleTouchController.h; sourceTree = "<group>"; };
+		BE0F2A113349D99278A5435E701C1481 /* MDCRippleView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCRippleView.h; path = components/Ripple/src/MDCRippleView.h; sourceTree = "<group>"; };
+		BE15ACF3FDE2E47E1A251024F00B559C /* MDCElevatable.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCElevatable.h; path = components/Elevation/src/MDCElevatable.h; sourceTree = "<group>"; };
+		BE52056F3992A4C43984802A00C33EB0 /* MDFImageCalculations.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDFImageCalculations.h; path = src/private/MDFImageCalculations.h; sourceTree = "<group>"; };
+		BEA6E3F97D894D17658385C4EFAF014B /* Pods-LoginText-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-LoginText-Info.plist"; sourceTree = "<group>"; };
+		BEC564D45E37647B53F949F93407E12D /* KeychainSwift.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = KeychainSwift.release.xcconfig; sourceTree = "<group>"; };
+		BEEF3BB949A8D9D9FC0F57A8E14F92E9 /* NSLocale+MaterialRTL.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSLocale+MaterialRTL.h"; path = "Sources/NSLocale+MaterialRTL.h"; sourceTree = "<group>"; };
+		BF9E2A9F93CBE20F9F23EFA066FFFA6A /* KeychainSwift-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "KeychainSwift-Info.plist"; sourceTree = "<group>"; };
+		C2305562C8AD8256B4A70D17DAD5041A /* MDCInkTouchController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCInkTouchController.h; path = components/Ink/src/MDCInkTouchController.h; sourceTree = "<group>"; };
+		C3939262FAAD591CC4D8C5DBB4B7981E /* MDCSnackbarAlignment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCSnackbarAlignment.h; path = components/Snackbar/src/MDCSnackbarAlignment.h; sourceTree = "<group>"; };
+		C581FFD0555500410FFB3D5659AEC578 /* MDCOverlayObserverOverlay.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCOverlayObserverOverlay.m; path = components/private/Overlay/src/private/MDCOverlayObserverOverlay.m; sourceTree = "<group>"; };
+		C59C5400FB6ED2566C892E259F8D67F3 /* MaterialComponents.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MaterialComponents.debug.xcconfig; sourceTree = "<group>"; };
+		C65F428CF15585E747852E7E0C29B1DD /* MDCShapedShadowLayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCShapedShadowLayer.h; path = components/Shapes/src/MDCShapedShadowLayer.h; sourceTree = "<group>"; };
+		C73DF7A7DED6B1F6CE0B1C99A283AE1D /* UIView+MaterialRTL.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+MaterialRTL.m"; path = "Sources/UIView+MaterialRTL.m"; sourceTree = "<group>"; };
+		C77FF15AC620C83BED473A5036E514D1 /* MDCFontTraits.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCFontTraits.h; path = components/Typography/src/private/MDCFontTraits.h; sourceTree = "<group>"; };
+		C98A4A664083821E14BD262DBD6CB049 /* UIFont+MaterialTypography.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIFont+MaterialTypography.m"; path = "components/Typography/src/UIFont+MaterialTypography.m"; sourceTree = "<group>"; };
+		C991343A6F098B555BF24F29A2E83239 /* MDCOverlayObserver.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCOverlayObserver.m; path = components/private/Overlay/src/MDCOverlayObserver.m; sourceTree = "<group>"; };
+		CA8C304131B32EBB131499C796E3DE27 /* MDCShapedView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCShapedView.m; path = components/Shapes/src/MDCShapedView.m; sourceTree = "<group>"; };
+		CB3D3F4E0DCB63F9DA54095ED23A4C6C /* MDCShadowLayer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCShadowLayer.m; path = components/ShadowLayer/src/MDCShadowLayer.m; sourceTree = "<group>"; };
+		CBE641C5F311065299A21F2FF6E3727C /* MaterialAnimationTiming.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialAnimationTiming.h; path = components/AnimationTiming/src/MaterialAnimationTiming.h; sourceTree = "<group>"; };
+		CC2E8D4B0381AB6658532F90415C1F6D /* MDCRippleLayer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCRippleLayer.m; path = components/Ripple/src/private/MDCRippleLayer.m; sourceTree = "<group>"; };
+		CEF0CA7E11B26041A93F1B55AE009BE5 /* MaterialShadowLayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialShadowLayer.h; path = components/ShadowLayer/src/MaterialShadowLayer.h; sourceTree = "<group>"; };
+		CF372408426F99AC64FC050DE917A905 /* UIFont+MaterialTypography.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIFont+MaterialTypography.h"; path = "components/Typography/src/UIFont+MaterialTypography.h"; sourceTree = "<group>"; };
+		CF3F49D965A57E2B5981D3A4D5F3D9B2 /* UIView+MDCTimingFunction.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+MDCTimingFunction.m"; path = "components/AnimationTiming/src/UIView+MDCTimingFunction.m"; sourceTree = "<group>"; };
+		CF7A8AFEA724D0BBE8ADA9B077EADFF1 /* MDCLegacyInkLayer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCLegacyInkLayer.m; path = components/Ink/src/private/MDCLegacyInkLayer.m; sourceTree = "<group>"; };
+		D1847EA0317BA01EF2A16A4F4F989979 /* CAMediaTimingFunction+MDCAnimationTiming.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "CAMediaTimingFunction+MDCAnimationTiming.m"; path = "components/AnimationTiming/src/CAMediaTimingFunction+MDCAnimationTiming.m"; sourceTree = "<group>"; };
+		D51A5D8D4BD46C44B0C33E71B3447533 /* MDCInkTouchController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCInkTouchController.m; path = components/Ink/src/MDCInkTouchController.m; sourceTree = "<group>"; };
+		D535C1DCC4E9A3769FA5045A625DEAFA /* MDCOverlayUtilities.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCOverlayUtilities.m; path = components/private/Overlay/src/private/MDCOverlayUtilities.m; sourceTree = "<group>"; };
+		D5B8D80CB272C5CAE551C5D4516233F1 /* MDCLegacyInkLayer+Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MDCLegacyInkLayer+Private.h"; path = "components/Ink/src/private/MDCLegacyInkLayer+Private.h"; sourceTree = "<group>"; };
+		D711C9443A22BE700F096D1A23EBFC8D /* MDCLegacyInkLayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCLegacyInkLayer.h; path = components/Ink/src/private/MDCLegacyInkLayer.h; sourceTree = "<group>"; };
+		D7D87E3ED642A6EB6B6171B8A875DCCC /* MDCShapeGenerating.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCShapeGenerating.h; path = components/Shapes/src/MDCShapeGenerating.h; sourceTree = "<group>"; };
+		D986E45BD3AC2EB022EEB72F8C923799 /* MDCRippleTouchControllerDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCRippleTouchControllerDelegate.h; path = components/Ripple/src/MDCRippleTouchControllerDelegate.h; sourceTree = "<group>"; };
+		D9F3329BA8F7AAA3EF9FFF149CD5A45D /* KeychainSwift.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = KeychainSwift.modulemap; sourceTree = "<group>"; };
+		DB02A56BF494B26546071888B28D6793 /* MDCFloatingButtonModeAnimator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCFloatingButtonModeAnimator.h; path = components/Buttons/src/private/MDCFloatingButtonModeAnimator.h; sourceTree = "<group>"; };
+		DB4FBC5419D8EC64156FF8FBED42BA38 /* MDCCornerTreatment.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCCornerTreatment.m; path = components/Shapes/src/MDCCornerTreatment.m; sourceTree = "<group>"; };
+		DB5B67A7F6DD35D0D4833EE8CA064288 /* MDCOverlayAnimationObserver.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCOverlayAnimationObserver.m; path = components/private/Overlay/src/private/MDCOverlayAnimationObserver.m; sourceTree = "<group>"; };
+		DE6AB5FFE49E1F8E21ABAE1C8C0B2401 /* MDCAvailability.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCAvailability.h; path = components/Availability/src/MDCAvailability.h; sourceTree = "<group>"; };
+		DFF20CE89AAF69C89444CAC50AC1207F /* MDCSnackbarManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCSnackbarManager.m; path = components/Snackbar/src/MDCSnackbarManager.m; sourceTree = "<group>"; };
+		E131AD08DEEA89390E6EE93F24A8283F /* Pods-LoginText.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-LoginText.debug.xcconfig"; sourceTree = "<group>"; };
+		E25E7EF4C2645406E2A8141890983042 /* MDFTextAccessibility.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MDFTextAccessibility.modulemap; sourceTree = "<group>"; };
+		E479B1EA6D1C4DEBDA1A2BA8D67931A5 /* MDCFontTextStyle.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCFontTextStyle.h; path = components/Typography/src/MDCFontTextStyle.h; sourceTree = "<group>"; };
+		E5FC14D1C29A726CEF2E821C2840AC85 /* MaterialButtons.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialButtons.h; path = components/Buttons/src/MaterialButtons.h; sourceTree = "<group>"; };
+		E7E3EEE06D5F3CCB05A23E5CF624787C /* MDCInkViewDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCInkViewDelegate.h; path = components/Ink/src/MDCInkViewDelegate.h; sourceTree = "<group>"; };
+		E8D519C0C94B69D5A3E7E605C1390F4E /* MDCSnackbarError.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCSnackbarError.m; path = components/Snackbar/src/MDCSnackbarError.m; sourceTree = "<group>"; };
+		E8E544084344DB3A3D5581F8FE832CDE /* MDCFloatingButtonModeAnimatorDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCFloatingButtonModeAnimatorDelegate.h; path = components/Buttons/src/private/MDCFloatingButtonModeAnimatorDelegate.h; sourceTree = "<group>"; };
+		EC4C657905C8FA370D027238B845DCA5 /* MDCEdgeTreatment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCEdgeTreatment.h; path = components/Shapes/src/MDCEdgeTreatment.h; sourceTree = "<group>"; };
+		ED1B3C7ADAE173034CA2EE97DE34963C /* NSLocale+MaterialRTL.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSLocale+MaterialRTL.m"; path = "Sources/NSLocale+MaterialRTL.m"; sourceTree = "<group>"; };
+		F363AD2812BCEBADB6A05F4C378D77AE /* MDFInternationalization-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MDFInternationalization-umbrella.h"; sourceTree = "<group>"; };
+		F48D4293FECCDEDF7EB250F695AFCF0F /* MDFColorCalculations.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDFColorCalculations.m; path = src/private/MDFColorCalculations.m; sourceTree = "<group>"; };
+		F62B836500D21D8595355FE239C51762 /* TTGSnackbar.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TTGSnackbar.h; path = TTGSnackbar/TTGSnackbar.h; sourceTree = "<group>"; };
+		F65AB435CAF85E21230EA5421D444BA1 /* MDCPathGenerator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCPathGenerator.m; path = components/Shapes/src/MDCPathGenerator.m; sourceTree = "<group>"; };
+		F7D3B6969AC562C350507092119C1BED /* MDCOverlayObserver.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCOverlayObserver.h; path = components/private/Overlay/src/MDCOverlayObserver.h; sourceTree = "<group>"; };
+		F817E5608BE029FADAA99FEBFEF6E91F /* MDCInkView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCInkView.m; path = components/Ink/src/MDCInkView.m; sourceTree = "<group>"; };
+		F8AF408336D8F95663BCB3625FF3A27C /* MDCInkLayerDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCInkLayerDelegate.h; path = components/Ink/src/private/MDCInkLayerDelegate.h; sourceTree = "<group>"; };
+		F9BB79A85BE5A8D1B327502988DDA0D0 /* Pods-LoginText */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-LoginText"; path = Pods_LoginText.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9E8061CB19AF85834E60FE6B0B79A5B /* MDCCutCornerTreatment.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCCutCornerTreatment.m; path = components/ShapeLibrary/src/MDCCutCornerTreatment.m; sourceTree = "<group>"; };
+		FB8220FA4D9117310AEFC629A6EE4A08 /* MDFTextAccessibility */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MDFTextAccessibility; path = MDFTextAccessibility.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		052B815FEFBCEB5CBBA08741F810D971 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				192B25A167B62AA5C7B878CE91F3582E /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8F5E1096151C1DC75B67489352719863 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C543B2A5CF83423F50EF2DFA3A7F1141 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97020DDB03195D2D192FCC5E2FE4CE70 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4267C371F30FC338808092AA73781FE4 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A563BE445A159E73000F25A2BC3B940E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C033F3E94355E90147C197D165E7DEE0 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBE437B4BFC0DFF9ECF7485BBC1F3F82 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E79EF7CC234EFE56A6C90BEFDA7BFC4D /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6A181E6E3A7AB714E74A853B440FD5D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15593B31339878F555A2FA3DA2773576 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		014C2B7168AAC7605758BB85837FCFA5 /* ShadowLayer */ = {
+			isa = PBXGroup;
+			children = (
+				CEF0CA7E11B26041A93F1B55AE009BE5 /* MaterialShadowLayer.h */,
+				9EE0BC99772538A3F3333CA2F4AD1703 /* MDCShadowLayer.h */,
+				CB3D3F4E0DCB63F9DA54095ED23A4C6C /* MDCShadowLayer.m */,
+			);
+			name = ShadowLayer;
+			sourceTree = "<group>";
+		};
+		088F9845BB2C1CB6D28E0C8466872030 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				30C2DF9BE321FF5C4E7B52733CE545ED /* MaterialSnackbar.bundle */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		0C17C522647DD638A1738511BFF42BC7 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				6E1AAEA23C4364FBA475365D1733FC95 /* TTGSnackbar.modulemap */,
+				8C1A929E7DE213A4F3B2C8A21B6BDD13 /* TTGSnackbar-dummy.m */,
+				55E0EB20EEBA780A6D7A843ACA869B0C /* TTGSnackbar-Info.plist */,
+				920FAAFDBB72073127301AA7BACDE143 /* TTGSnackbar-prefix.pch */,
+				07670E9E6AC5E6F49CF723591F979124 /* TTGSnackbar-umbrella.h */,
+				91BAA322B4E2CD9C27562F27BAD3F813 /* TTGSnackbar.debug.xcconfig */,
+				35EABB96D490983A264D17282DFF5331 /* TTGSnackbar.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/TTGSnackbar";
+			sourceTree = "<group>";
+		};
+		1318E7D955A777574618AD5E5461B75C /* AnimationTiming */ = {
+			isa = PBXGroup;
+			children = (
+				4BC01DFF82CA616BBAE8AF44D953F7CE /* CAMediaTimingFunction+MDCAnimationTiming.h */,
+				D1847EA0317BA01EF2A16A4F4F989979 /* CAMediaTimingFunction+MDCAnimationTiming.m */,
+				CBE641C5F311065299A21F2FF6E3727C /* MaterialAnimationTiming.h */,
+				23DDBEC84E8FD8690CBC2C1F62A41AB9 /* UIView+MDCTimingFunction.h */,
+				CF3F49D965A57E2B5981D3A4D5F3D9B2 /* UIView+MDCTimingFunction.m */,
+			);
+			name = AnimationTiming;
+			sourceTree = "<group>";
+		};
+		1BF89B26A0FA232AE27D4200475E5DB9 /* Ripple */ = {
+			isa = PBXGroup;
+			children = (
+				594B147A52A292D207FFD2EDB8906D80 /* MaterialRipple.h */,
+				2C2ED342CF72CB18AFC74B3E64D9AFC0 /* MDCRippleLayer.h */,
+				CC2E8D4B0381AB6658532F90415C1F6D /* MDCRippleLayer.m */,
+				1B2914ADEA43BCB8395F78D890FAB959 /* MDCRippleLayerDelegate.h */,
+				BCC8C8298AF3C40AB017E363F787D044 /* MDCRippleTouchController.h */,
+				47D3AC0BFF0485017CFF6E2196A3489E /* MDCRippleTouchController.m */,
+				D986E45BD3AC2EB022EEB72F8C923799 /* MDCRippleTouchControllerDelegate.h */,
+				BE0F2A113349D99278A5435E701C1481 /* MDCRippleView.h */,
+				31898D42F7596DA05269B909996D9C61 /* MDCRippleView.m */,
+				0DE95DFF3E9A946C8F2E6A14FB4A23D2 /* MDCRippleViewDelegate.h */,
+				5DFFA3B03C47551184FCAA782406B5BC /* MDCStatefulRippleView.h */,
+				9E23EBFE30AA8102BCCF7C398F54AE46 /* MDCStatefulRippleView.m */,
+			);
+			name = Ripple;
+			sourceTree = "<group>";
+		};
+		30EE1A8F7B277E469018A0C18490A69B /* MDFTextAccessibility */ = {
+			isa = PBXGroup;
+			children = (
+				1401DCF3AB186353221ED4B8D7180F40 /* MDFColorCalculations.h */,
+				F48D4293FECCDEDF7EB250F695AFCF0F /* MDFColorCalculations.m */,
+				BE52056F3992A4C43984802A00C33EB0 /* MDFImageCalculations.h */,
+				0CB3C4EEBC7B5978204A9D8255A0B248 /* MDFImageCalculations.m */,
+				01ADE1FC2009D8739F2A7B510CD50C1E /* MDFTextAccessibility.h */,
+				791C7A73A4BAF6E1AB56545CD9D260BB /* MDFTextAccessibility.m */,
+				115233F0281BAE30BBB70C8483FCA50F /* MDFTextAccessibility-Bridging-Header.h */,
+				10E4CAFA9FF072C3CCDFFB95C4DB1E8F /* NSArray+MDFUtils.h */,
+				548448FFC6812517B02B0950FDF396BA /* NSArray+MDFUtils.m */,
+				9D39D8AB28585AC2D1711E7582F2A900 /* Support Files */,
+			);
+			name = MDFTextAccessibility;
+			path = MDFTextAccessibility;
+			sourceTree = "<group>";
+		};
+		36FCAF9FAC43813C0F3CBBCE420F5699 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9E0FD012ADC3C7179C684035672383E5 /* KeychainSwift */,
+				A34157B3708EDB7D17422B3D92F591D2 /* MaterialComponents */,
+				9A2AC0B8BAC6EF061EBC28825653DF99 /* MDFInternationalization */,
+				FB8220FA4D9117310AEFC629A6EE4A08 /* MDFTextAccessibility */,
+				F9BB79A85BE5A8D1B327502988DDA0D0 /* Pods-LoginText */,
+				7D5735447E61EF09D41D693D93E4CD90 /* TTGSnackbar */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		38DB0D498D139F0ACB7BE744A268F008 /* TTGSnackbar */ = {
+			isa = PBXGroup;
+			children = (
+				F62B836500D21D8595355FE239C51762 /* TTGSnackbar.h */,
+				11018058DA2FFBEDDC01C10AFE5C1FD4 /* TTGSnackbar.swift */,
+				0C17C522647DD638A1738511BFF42BC7 /* Support Files */,
+			);
+			name = TTGSnackbar;
+			path = TTGSnackbar;
+			sourceTree = "<group>";
+		};
+		3A7563C6B606C1F0A724E90AE79E982A /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				D9F3329BA8F7AAA3EF9FFF149CD5A45D /* KeychainSwift.modulemap */,
+				3CD1DCD1DA2B687F8E000D053C2C051B /* KeychainSwift-dummy.m */,
+				BF9E2A9F93CBE20F9F23EFA066FFFA6A /* KeychainSwift-Info.plist */,
+				47D5B86534496ED9698C1FA2E88673C9 /* KeychainSwift-prefix.pch */,
+				84A3519F3CC83BB2C722E935A2B41DE3 /* KeychainSwift-umbrella.h */,
+				A5D3842B99665637659C74E6B974B609 /* KeychainSwift.debug.xcconfig */,
+				BEC564D45E37647B53F949F93407E12D /* KeychainSwift.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/KeychainSwift";
+			sourceTree = "<group>";
+		};
+		44C93B33B5D26C367CA3773197DA278E /* Buttons */ = {
+			isa = PBXGroup;
+			children = (
+				E5FC14D1C29A726CEF2E821C2840AC85 /* MaterialButtons.h */,
+				63DB06409ED1E5DDFF5444DC11DD450F /* MDCButton.h */,
+				7C6CAECB36C47AD9641AB4D2BF920933 /* MDCButton.m */,
+				19623DB53EE2DBAAF0EF86905B991C23 /* MDCButton+Subclassing.h */,
+				556A873D78494BA75C525FF5747BE60A /* MDCFlatButton.h */,
+				AF6441715CD3830D47B098212D68C86D /* MDCFlatButton.m */,
+				5260AFC07A2467223F0B0F81EEE2B265 /* MDCFloatingButton.h */,
+				0219D1EB3FDECEE70F2AB53D60EC771C /* MDCFloatingButton.m */,
+				550E6315F02C1F6736608D67F969160F /* MDCFloatingButton+Animation.h */,
+				7F3853636312E46ACD151A4601DBEE7C /* MDCFloatingButton+Animation.m */,
+				DB02A56BF494B26546071888B28D6793 /* MDCFloatingButtonModeAnimator.h */,
+				470AEC838252D6B1D702DA080813CBAF /* MDCFloatingButtonModeAnimator.m */,
+				E8E544084344DB3A3D5581F8FE832CDE /* MDCFloatingButtonModeAnimatorDelegate.h */,
+				50FD1BBCCEF87647B2957E69137FB7DB /* MDCRaisedButton.h */,
+				7697648CCBDDC9D564D46CAF8E0C1A7B /* MDCRaisedButton.m */,
+			);
+			name = Buttons;
+			sourceTree = "<group>";
+		};
+		466B4C5EA97CF8F40AFBF3FA4EF0A8FE /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				2DE3C1EEA4857A28F92F3545BFFAF097 /* MDFInternationalization.modulemap */,
+				5BD4B9A9D5692060A208ADB06F2AEE77 /* MDFInternationalization-dummy.m */,
+				1038C90D31751490A8CA0639CEC03C6D /* MDFInternationalization-Info.plist */,
+				3A8C3BB4529064C40C84D5319DF9489A /* MDFInternationalization-prefix.pch */,
+				F363AD2812BCEBADB6A05F4C378D77AE /* MDFInternationalization-umbrella.h */,
+				33DC8B0E24AF83B26C7CF420FC4675BF /* MDFInternationalization.debug.xcconfig */,
+				5FC9A77FB68A3FCC0D1D4EC8ECA93ECD /* MDFInternationalization.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/MDFInternationalization";
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		66C37CD9B047F7B4D9C7A120418AD01C /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				EF139E03FB78379F112FF7A9425BB906 /* Pods-LoginText */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		698E25725D3720E025530D064F633BFA /* private */ = {
+			isa = PBXGroup;
+			children = (
+				8C2A3D1934C9989957C81DD5F882780A /* Application */,
+				95126F5E660D25F9E978D7AC14BF959C /* Color */,
+				7C3E4C54D1A4A60185A9648D8890FA50 /* KeyboardWatcher */,
+				FDACD67C75DA7B10B2D89B3F43829E9D /* Math */,
+				B196297EBE506EC9C009A8CA47F067D0 /* Overlay */,
+			);
+			name = private;
+			sourceTree = "<group>";
+		};
+		7C3E4C54D1A4A60185A9648D8890FA50 /* KeyboardWatcher */ = {
+			isa = PBXGroup;
+			children = (
+				6C16E764719E8D7D64141A9450A1E94D /* MaterialKeyboardWatcher.h */,
+				79A057B4A64008911DEFCB41D8CFEB17 /* MDCKeyboardWatcher.h */,
+				AC29732B9A89A120DA6DDA5ADD49039C /* MDCKeyboardWatcher.m */,
+			);
+			name = KeyboardWatcher;
+			sourceTree = "<group>";
+		};
+		7C420F514E3E1C05E827D04D778F1C9E /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				E9AA75BC226F60AFF7A9B3E260A374A8 /* KeychainSwift */,
+				AD4956D059C5B0025C5C4B52FEBD51A0 /* MaterialComponents */,
+				CBAAAB9ABF271E275F189C7C8E803DEE /* MDFInternationalization */,
+				30EE1A8F7B277E469018A0C18490A69B /* MDFTextAccessibility */,
+				38DB0D498D139F0ACB7BE744A268F008 /* TTGSnackbar */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		7C9D5FE7547830BAB0AE17B35A4EB734 /* Shapes */ = {
+			isa = PBXGroup;
+			children = (
+				2493F0A92A8A16405CD2984933C772A2 /* MaterialShapes.h */,
+				B3197B36DF1420255B89D86697FEAF13 /* MDCCornerTreatment.h */,
+				DB4FBC5419D8EC64156FF8FBED42BA38 /* MDCCornerTreatment.m */,
+				EC4C657905C8FA370D027238B845DCA5 /* MDCEdgeTreatment.h */,
+				0E5439B3EF344321E366797917E01029 /* MDCEdgeTreatment.m */,
+				B0480E6173DD64ABAB7D66317331A0E0 /* MDCPathGenerator.h */,
+				F65AB435CAF85E21230EA5421D444BA1 /* MDCPathGenerator.m */,
+				10CDC1F2AC4E4B23E7EEB7D81E616E40 /* MDCRectangleShapeGenerator.h */,
+				6D96F8F4CC17AE634E3F16B899953250 /* MDCRectangleShapeGenerator.m */,
+				C65F428CF15585E747852E7E0C29B1DD /* MDCShapedShadowLayer.h */,
+				08E9786836487754331FD80A0E9F8693 /* MDCShapedShadowLayer.m */,
+				6F43345604C4F16581327B6D15D5B5D4 /* MDCShapedView.h */,
+				CA8C304131B32EBB131499C796E3DE27 /* MDCShapedView.m */,
+				D7D87E3ED642A6EB6B6171B8A875DCCC /* MDCShapeGenerating.h */,
+			);
+			name = Shapes;
+			sourceTree = "<group>";
+		};
+		8653090D8CD4D789774F1C0C07C06051 /* Availability */ = {
+			isa = PBXGroup;
+			children = (
+				157F9AB1EF293037F645B0F11C16BD19 /* MaterialAvailability.h */,
+				DE6AB5FFE49E1F8E21ABAE1C8C0B2401 /* MDCAvailability.h */,
+			);
+			name = Availability;
+			sourceTree = "<group>";
+		};
+		8C2A3D1934C9989957C81DD5F882780A /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				9369A0649291122B6967C1280E682EAF /* MaterialApplication.h */,
+				98DA878E09B10A9BD6FE8E5A74B96AE4 /* UIApplication+MDCAppExtensions.h */,
+				6880B9547B9238AABF5EE61B98898CBA /* UIApplication+MDCAppExtensions.m */,
+			);
+			name = Application;
+			sourceTree = "<group>";
+		};
+		95126F5E660D25F9E978D7AC14BF959C /* Color */ = {
+			isa = PBXGroup;
+			children = (
+				2EE13EAE870BD75A1FF68886D656790B /* MaterialColor.h */,
+				11DE755EFAB99235B082D1A321485CB5 /* UIColor+MaterialBlending.h */,
+				5F0CBCDDDB92249279CF29E66FB5B2C0 /* UIColor+MaterialBlending.m */,
+				7E3D7F5AB29203B28EAADD9FE57F28CC /* UIColor+MaterialDynamic.h */,
+				964345FA5051A8BC1E9E24650C826057 /* UIColor+MaterialDynamic.m */,
+			);
+			name = Color;
+			sourceTree = "<group>";
+		};
+		98DCE1F4B84AAEBF3F3B807BC80E53BD /* OverlayWindow */ = {
+			isa = PBXGroup;
+			children = (
+				187926822E33822F0DD874FA68672913 /* MaterialOverlayWindow.h */,
+				43CBC12CA76C0810B34CF4F9D1948920 /* MDCOverlayWindow.h */,
+				174693CD5E0C1B13EEEB41A0AC337F0D /* MDCOverlayWindow.m */,
+			);
+			name = OverlayWindow;
+			sourceTree = "<group>";
+		};
+		9D39D8AB28585AC2D1711E7582F2A900 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				E25E7EF4C2645406E2A8141890983042 /* MDFTextAccessibility.modulemap */,
+				2A969052B18E1780693907CE8FBD5095 /* MDFTextAccessibility-dummy.m */,
+				B1379FAC3411200A622E33BCA6117756 /* MDFTextAccessibility-Info.plist */,
+				34D50B0057372B73C75387E6B7B5F82D /* MDFTextAccessibility-prefix.pch */,
+				3856DA127669A7B6874CF8850E4AF7E3 /* MDFTextAccessibility-umbrella.h */,
+				7CB35CA5F1ECDF371A154A13E494B738 /* MDFTextAccessibility.debug.xcconfig */,
+				1012563EA77A8F506683F94FE7638DFD /* MDFTextAccessibility.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/MDFTextAccessibility";
+			sourceTree = "<group>";
+		};
+		A47265FDF85EA62D630EB8FDB2C3A70E /* Ink */ = {
+			isa = PBXGroup;
+			children = (
+				5C7B7B75D6D1058C787E8E1CB06CB7F7 /* MaterialInk.h */,
+				4189C6D897D15E9EC9B781282A489F5C /* MDCInkGestureRecognizer.h */,
+				22D546ACCEF5DF44A520B1708F84B6DF /* MDCInkGestureRecognizer.m */,
+				71FA63D5F471829111B417995E2BD25E /* MDCInkLayer.h */,
+				43937C68E9F5480E53074C576947CB62 /* MDCInkLayer.m */,
+				F8AF408336D8F95663BCB3625FF3A27C /* MDCInkLayerDelegate.h */,
+				C2305562C8AD8256B4A70D17DAD5041A /* MDCInkTouchController.h */,
+				D51A5D8D4BD46C44B0C33E71B3447533 /* MDCInkTouchController.m */,
+				5F6E6FEAE930067AAFC3D5525A7EF505 /* MDCInkTouchControllerDelegate.h */,
+				69E13BF27E71B367FFD0D6D062F11473 /* MDCInkView.h */,
+				F817E5608BE029FADAA99FEBFEF6E91F /* MDCInkView.m */,
+				E7E3EEE06D5F3CCB05A23E5CF624787C /* MDCInkViewDelegate.h */,
+				D711C9443A22BE700F096D1A23EBFC8D /* MDCLegacyInkLayer.h */,
+				CF7A8AFEA724D0BBE8ADA9B077EADFF1 /* MDCLegacyInkLayer.m */,
+				D5B8D80CB272C5CAE551C5D4516233F1 /* MDCLegacyInkLayer+Private.h */,
+				686FBB715AA8D2906AFCE41C145AD942 /* MDCLegacyInkLayerDelegate.h */,
+				266D8408942A71A449169757938CD2E5 /* MDCLegacyInkLayerRippleDelegate.h */,
+			);
+			name = Ink;
+			sourceTree = "<group>";
+		};
+		AD4956D059C5B0025C5C4B52FEBD51A0 /* MaterialComponents */ = {
+			isa = PBXGroup;
+			children = (
+				1318E7D955A777574618AD5E5461B75C /* AnimationTiming */,
+				8653090D8CD4D789774F1C0C07C06051 /* Availability */,
+				44C93B33B5D26C367CA3773197DA278E /* Buttons */,
+				B4FB7DDFAF92C8DC096A10FAD2EF382C /* Elevation */,
+				A47265FDF85EA62D630EB8FDB2C3A70E /* Ink */,
+				98DCE1F4B84AAEBF3F3B807BC80E53BD /* OverlayWindow */,
+				698E25725D3720E025530D064F633BFA /* private */,
+				1BF89B26A0FA232AE27D4200475E5DB9 /* Ripple */,
+				B5802D12418A7251F9ABF1470BD7E797 /* ShadowElevations */,
+				014C2B7168AAC7605758BB85837FCFA5 /* ShadowLayer */,
+				E0BE284A8220333D5D8970EB95A61C51 /* ShapeLibrary */,
+				7C9D5FE7547830BAB0AE17B35A4EB734 /* Shapes */,
+				C2A52C925CDD889E129D8BABC14CABFD /* Snackbar */,
+				F12FC5F0C483A291E99FC388F4CFFC68 /* Support Files */,
+				C509BE4B3BE908E54AA5DFA5666A6FFB /* Typography */,
+			);
+			name = MaterialComponents;
+			path = MaterialComponents;
+			sourceTree = "<group>";
+		};
+		B196297EBE506EC9C009A8CA47F067D0 /* Overlay */ = {
+			isa = PBXGroup;
+			children = (
+				5BDB7C726C083E70C9178D59230B654F /* MaterialOverlay.h */,
+				823DAD308FCCF2F009BEEFF7D7DF4350 /* MDCOverlayAnimationObserver.h */,
+				DB5B67A7F6DD35D0D4833EE8CA064288 /* MDCOverlayAnimationObserver.m */,
+				92E17464FAF7E6B8A5C7CD6AF48654CF /* MDCOverlayImplementor.h */,
+				F7D3B6969AC562C350507092119C1BED /* MDCOverlayObserver.h */,
+				C991343A6F098B555BF24F29A2E83239 /* MDCOverlayObserver.m */,
+				7221EE61072EB55EA5A0EA9E925EB58A /* MDCOverlayObserverOverlay.h */,
+				C581FFD0555500410FFB3D5659AEC578 /* MDCOverlayObserverOverlay.m */,
+				9A3FDE53AD7FB6096B0C3BBCC0E5CD6B /* MDCOverlayObserverTransition.h */,
+				46919CF9DCBCAD122CFB4E416952DAB7 /* MDCOverlayObserverTransition.m */,
+				0F27B577A99DE11B8C948FE6859854D9 /* MDCOverlayTransitioning.h */,
+				6CA5DF0424908FDAE04EAF77543ED93C /* MDCOverlayUtilities.h */,
+				D535C1DCC4E9A3769FA5045A625DEAFA /* MDCOverlayUtilities.m */,
+			);
+			name = Overlay;
+			sourceTree = "<group>";
+		};
+		B4FB7DDFAF92C8DC096A10FAD2EF382C /* Elevation */ = {
+			isa = PBXGroup;
+			children = (
+				674937EA56989D828F87AB581DD4C4A6 /* MaterialElevation.h */,
+				BE15ACF3FDE2E47E1A251024F00B559C /* MDCElevatable.h */,
+				7F2658F2CAC8891E9C785D80772FD70B /* MDCElevationOverriding.h */,
+				14F5E0F8E6916643C1800470F2BDF4DB /* UIColor+MaterialElevation.h */,
+				6E1900B4C9195FF5487153065FBBF6CA /* UIColor+MaterialElevation.m */,
+				6466C7F2A2F09A2952AFEA016C0734CB /* UIView+MaterialElevationResponding.h */,
+				1BC55C0110C8C8C4325663A8BADD6045 /* UIView+MaterialElevationResponding.m */,
+			);
+			name = Elevation;
+			sourceTree = "<group>";
+		};
+		B5802D12418A7251F9ABF1470BD7E797 /* ShadowElevations */ = {
+			isa = PBXGroup;
+			children = (
+				2F22A4E93058993C2E83D46F34B4EC0B /* MaterialShadowElevations.h */,
+				91225D848F5C83E6E38889B3622DBC6F /* MaterialShadowElevationsDummy.m */,
+				4FAEFBBBD086BAB4C2E19BCF30D31054 /* MDCShadowElevations.h */,
+			);
+			name = ShadowElevations;
+			sourceTree = "<group>";
+		};
+		C2A52C925CDD889E129D8BABC14CABFD /* Snackbar */ = {
+			isa = PBXGroup;
+			children = (
+				1063F79BCAD7F66B519EF6CE53BABC2B /* MaterialSnackbar.h */,
+				5E7687E1847C704D5FFDE1939536AEFC /* MaterialSnackbarStrings.h */,
+				098B6A0D6934E210671341CDF0D81DC4 /* MaterialSnackbarStrings_table.h */,
+				C3939262FAAD591CC4D8C5DBB4B7981E /* MDCSnackbarAlignment.h */,
+				70112A749575F3909DD114F681FE5C97 /* MDCSnackbarError.h */,
+				E8D519C0C94B69D5A3E7E605C1390F4E /* MDCSnackbarError.m */,
+				31DA1A46920F421C111ED8D4436ACE05 /* MDCSnackbarManager.h */,
+				DFF20CE89AAF69C89444CAC50AC1207F /* MDCSnackbarManager.m */,
+				43A91C382A01D7E8AF5CF7A1AA0144D2 /* MDCSnackbarManagerDelegate.h */,
+				989B0C0E8C319602C301B3F6F8785C03 /* MDCSnackbarManagerInternal.h */,
+				4CC1DE90C242796396AF5083E7F2D877 /* MDCSnackbarMessage.h */,
+				52293BFFB08EB456D2D039E80D8F23A3 /* MDCSnackbarMessage.m */,
+				435A703EBECDA3C20A9F6508BD16D4C4 /* MDCSnackbarMessageInternal.h */,
+				61A410C8BD4010EE57621EB90670072E /* MDCSnackbarMessageView.h */,
+				73414C09E272DE2941207B83031F20B1 /* MDCSnackbarMessageView.m */,
+				1C5FF4B9E265F9231FAC07C9BCB49347 /* MDCSnackbarMessageViewInternal.h */,
+				6331971D86152B319F300EFBBD4EC78F /* MDCSnackbarOverlayView.h */,
+				79AD55E8359CE8F79C3ECEC8CC755176 /* MDCSnackbarOverlayView.m */,
+				088F9845BB2C1CB6D28E0C8466872030 /* Resources */,
+			);
+			name = Snackbar;
+			sourceTree = "<group>";
+		};
+		C509BE4B3BE908E54AA5DFA5666A6FFB /* Typography */ = {
+			isa = PBXGroup;
+			children = (
+				4F728A1048E4C9171DA046A71A96CDC7 /* MaterialTypography.h */,
+				72253FED4D2D7F34A4BFD0FA4DF82962 /* MDCFontScaler.h */,
+				20D49299745E01DF562625E10FE8AF13 /* MDCFontScaler.m */,
+				E479B1EA6D1C4DEBDA1A2BA8D67931A5 /* MDCFontTextStyle.h */,
+				C77FF15AC620C83BED473A5036E514D1 /* MDCFontTraits.h */,
+				2A2A785814A0372EF7F97080E3EE9CAA /* MDCFontTraits.m */,
+				1050A505A29CD018BEDC03DFE199339F /* MDCTypography.h */,
+				B5E59F3D701990012D3149B0CFB1BB9B /* MDCTypography.m */,
+				1D772D12149D65F6392E99A29965572D /* MDCTypographyUtilities.h */,
+				AE679DF744E63024B7B0585B92F1E543 /* MDCTypographyUtilities.m */,
+				361849AB7F572D7D23CC7B7E5FB94C0C /* UIFont+MaterialScalable.h */,
+				34A9655BD97CCCAE80B4E12C87F55ADC /* UIFont+MaterialScalable.m */,
+				B607DDAAFB7205FF1E8EA97D9CEC5CED /* UIFont+MaterialSimpleEquality.h */,
+				295012A780F514EAF3A72FA2884B3D79 /* UIFont+MaterialSimpleEquality.m */,
+				CF372408426F99AC64FC050DE917A905 /* UIFont+MaterialTypography.h */,
+				C98A4A664083821E14BD262DBD6CB049 /* UIFont+MaterialTypography.m */,
+				592EA1DBAB15DE530D87C2A302B1B4C1 /* UIFont+MaterialTypographyPrivate.h */,
+				703F4A46D4DB079DE624740A8D75E9EF /* UIFont+MaterialTypographyPrivate.m */,
+				72191F814699558B64E29A24B5631719 /* UIFontDescriptor+MaterialTypography.h */,
+				9B7C860F86203C10C590AC9AECD3BE88 /* UIFontDescriptor+MaterialTypography.m */,
+			);
+			name = Typography;
+			sourceTree = "<group>";
+		};
+		CBAAAB9ABF271E275F189C7C8E803DEE /* MDFInternationalization */ = {
+			isa = PBXGroup;
+			children = (
+				B77045DD4D9E84E21B26C8102BA459C2 /* MDFInternationalization.h */,
+				23F08656E9CE8F14EA3CD53ECC1F8166 /* MDFRTL.h */,
+				6733D4CDBAF34D3C6ECE814FE2EDB299 /* MDFRTL.m */,
+				BEEF3BB949A8D9D9FC0F57A8E14F92E9 /* NSLocale+MaterialRTL.h */,
+				ED1B3C7ADAE173034CA2EE97DE34963C /* NSLocale+MaterialRTL.m */,
+				1E1F71CEEF15F3EE8E5B4DB867DAD4BA /* NSString+MaterialBidi.h */,
+				43AE513D2F421D457258DD2D88EA303C /* NSString+MaterialBidi.m */,
+				1D2B991230A3DD49AD44A2A72A470EDA /* UIImage+MaterialRTL.h */,
+				0E3617C5B8E7391EF664C9820B587DF2 /* UIImage+MaterialRTL.m */,
+				94D57E8FBAAB26085643B774531B1135 /* UIView+MaterialRTL.h */,
+				C73DF7A7DED6B1F6CE0B1C99A283AE1D /* UIView+MaterialRTL.m */,
+				466B4C5EA97CF8F40AFBF3FA4EF0A8FE /* Support Files */,
+			);
+			name = MDFInternationalization;
+			path = MDFInternationalization;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				7C420F514E3E1C05E827D04D778F1C9E /* Pods */,
+				36FCAF9FAC43813C0F3CBBCE420F5699 /* Products */,
+				66C37CD9B047F7B4D9C7A120418AD01C /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E0BE284A8220333D5D8970EB95A61C51 /* ShapeLibrary */ = {
+			isa = PBXGroup;
+			children = (
+				3654B01E04F4588E9FE3BB1C06F7FE34 /* MaterialShapeLibrary.h */,
+				958D4649240A8DB64841C58EB9E4BCD5 /* MDCCornerTreatment+CornerTypeInitalizer.h */,
+				551A013F637E80A46EE26B99A4A3FBA5 /* MDCCornerTreatment+CornerTypeInitalizer.m */,
+				7C8B65C8521182391E2B122C034F8856 /* MDCCurvedCornerTreatment.h */,
+				B5C571FC2B32E3D415C2B4B9FC989ED7 /* MDCCurvedCornerTreatment.m */,
+				A1D77F73D48F12C969DC6257CEC9ADE5 /* MDCCurvedRectShapeGenerator.h */,
+				291048E145B4ACB05444E0D009C89D09 /* MDCCurvedRectShapeGenerator.m */,
+				7532EF5DB7AF368C23A9B1E558A7D46D /* MDCCutCornerTreatment.h */,
+				F9E8061CB19AF85834E60FE6B0B79A5B /* MDCCutCornerTreatment.m */,
+				72015A889F8D0B3BF8D452C804477D73 /* MDCPillShapeGenerator.h */,
+				879DB6844C46D523C74A3B17E7904674 /* MDCPillShapeGenerator.m */,
+				381C356FC4B33AA5482EC9BE0A54FFDC /* MDCRoundedCornerTreatment.h */,
+				053257914EB458DB6BF2E073A6605D6B /* MDCRoundedCornerTreatment.m */,
+				11B7197F9592A487B83A821BC59B6842 /* MDCSlantedRectShapeGenerator.h */,
+				65A389B9F76C28FE5DA6F82604FC8426 /* MDCSlantedRectShapeGenerator.m */,
+				67057F8CB42F36BA37C15CD68A10FB2C /* MDCTriangleEdgeTreatment.h */,
+				B39B04E2331D88E10BDF51C29FC907CB /* MDCTriangleEdgeTreatment.m */,
+			);
+			name = ShapeLibrary;
+			sourceTree = "<group>";
+		};
+		E9AA75BC226F60AFF7A9B3E260A374A8 /* KeychainSwift */ = {
+			isa = PBXGroup;
+			children = (
+				4F0B6A190E7B377AB11BF789977379F9 /* KeychainSwift.swift */,
+				884A21C7BC60E5EB0D46D3A3EF08E9D9 /* KeychainSwiftAccessOptions.swift */,
+				B919EB1C8A8C9E267B209A87EECE9D8F /* TegKeychainConstants.swift */,
+				3A7563C6B606C1F0A724E90AE79E982A /* Support Files */,
+			);
+			name = KeychainSwift;
+			path = KeychainSwift;
+			sourceTree = "<group>";
+		};
+		EF139E03FB78379F112FF7A9425BB906 /* Pods-LoginText */ = {
+			isa = PBXGroup;
+			children = (
+				6481AC06D14D446E668DEBCE9F873CC2 /* Pods-LoginText.modulemap */,
+				37394CE21AECC01C5156394B395A3EE8 /* Pods-LoginText-acknowledgements.markdown */,
+				B9FFD53524A7A91D97FBC5D9F4D78D99 /* Pods-LoginText-acknowledgements.plist */,
+				B6B3AB291660911F2964CF4EE08D34D7 /* Pods-LoginText-dummy.m */,
+				55D37A4B0127758F9325F500142D52B0 /* Pods-LoginText-frameworks.sh */,
+				BEA6E3F97D894D17658385C4EFAF014B /* Pods-LoginText-Info.plist */,
+				A908543DEDFC2203B6A8D6C83401ABB8 /* Pods-LoginText-umbrella.h */,
+				E131AD08DEEA89390E6EE93F24A8283F /* Pods-LoginText.debug.xcconfig */,
+				A81BABFA743D0D32AC9BCAB94485F947 /* Pods-LoginText.release.xcconfig */,
+			);
+			name = "Pods-LoginText";
+			path = "Target Support Files/Pods-LoginText";
+			sourceTree = "<group>";
+		};
+		F12FC5F0C483A291E99FC388F4CFFC68 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				7212A23404A5140621315472DED96C48 /* MaterialComponents.modulemap */,
+				167347B7DC2F8BFD10E87A837A0E6072 /* MaterialComponents-dummy.m */,
+				1B80EBC7C934FAB96E0A3781EAD8A11A /* MaterialComponents-Info.plist */,
+				02051C9DBF11D0622A09D5918F2DF2E6 /* MaterialComponents-prefix.pch */,
+				702BC76EF9383000D9883C67BD7D0A95 /* MaterialComponents-umbrella.h */,
+				C59C5400FB6ED2566C892E259F8D67F3 /* MaterialComponents.debug.xcconfig */,
+				2F492AD78D103F0125168AA842EADD93 /* MaterialComponents.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/MaterialComponents";
+			sourceTree = "<group>";
+		};
+		FDACD67C75DA7B10B2D89B3F43829E9D /* Math */ = {
+			isa = PBXGroup;
+			children = (
+				32AC5B3B81B553E3EF434C810D5F0A3B /* MaterialMath.h */,
+				92ACB6F9E49EBD0BCC7EF59560D8F93E /* MaterialMathDummy.m */,
+				9373EA66456A6E10F6573CA1CD08B533 /* MDCMath.h */,
+			);
+			name = Math;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		1380B9994192F420D8BC0308CC7B1B0D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37EC024F54023B0D698A37C47122C953 /* KeychainSwift-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		283F66161952BCC65E708C095C437A15 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				023569941EF2F377A6F87A87062B479A /* MDFColorCalculations.h in Headers */,
+				59DB1972DC0FB82B837041D7ADA10E9B /* MDFImageCalculations.h in Headers */,
+				E46C272C4B95CBC92CDA9A2519D37833 /* MDFTextAccessibility.h in Headers */,
+				EAAFAB74BE099CA0217F13D56892CC50 /* MDFTextAccessibility-Bridging-Header.h in Headers */,
+				84F43C1B8B0B179BBFF86DE99BBF4422 /* MDFTextAccessibility-umbrella.h in Headers */,
+				32E691399B269968E2DD2CAD9F66C4F9 /* NSArray+MDFUtils.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51F0B992E0086F6D1B9F90A01C02022A /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6A61701A5C07FE8A27C364E62195B1F /* CAMediaTimingFunction+MDCAnimationTiming.h in Headers */,
+				0241A23F3056ED2BB0E7A90A5812E254 /* MaterialAnimationTiming.h in Headers */,
+				657C7C0C6A847F9B4891B3867E012096 /* MaterialApplication.h in Headers */,
+				8CA2E76282FE28B1047022F2FE3978CD /* MaterialAvailability.h in Headers */,
+				225EC78A5F73CA395F601C43F7D2E9C7 /* MaterialButtons.h in Headers */,
+				9E12E4A9C76F0B343DF4CC5C60B9D75B /* MaterialColor.h in Headers */,
+				D4A1C73428775E0B71F04A6C46F08E53 /* MaterialComponents-umbrella.h in Headers */,
+				3E23AC30FB7B71139684AE0007857387 /* MaterialElevation.h in Headers */,
+				6CFAAB392FAC27A799BD55BCA95B84F6 /* MaterialInk.h in Headers */,
+				B71AA9CA2F3FFE945F4990F1E297D154 /* MaterialKeyboardWatcher.h in Headers */,
+				76F715B9BF9DA1A242E525A68CF94AC9 /* MaterialMath.h in Headers */,
+				B81F81FC5F91F74DB8013083BBB1040B /* MaterialOverlay.h in Headers */,
+				83C0415E5FF9FB997876CDBBEBC40FF2 /* MaterialOverlayWindow.h in Headers */,
+				55ED39CCDD44515A6FF3D936B460290C /* MaterialRipple.h in Headers */,
+				61C41EFF4A9A5046F6FEBC04F00F0AF6 /* MaterialShadowElevations.h in Headers */,
+				8CD3D3EAB724226CC6A40BC86482EBC1 /* MaterialShadowLayer.h in Headers */,
+				5E7488476419E6919CE3F2DD474C352B /* MaterialShapeLibrary.h in Headers */,
+				846D4BA8B7090CAB514EC4AD242B53D3 /* MaterialShapes.h in Headers */,
+				E31ACC22AAFA64C6FE9DFD1AB08B9178 /* MaterialSnackbar.h in Headers */,
+				AC697E8C99A2ABC8FC51AE2D884D6922 /* MaterialSnackbarStrings.h in Headers */,
+				7B379A35B949EDB1C3FB094D0C8CE4C9 /* MaterialSnackbarStrings_table.h in Headers */,
+				35FC57FA725303C7C7E4A4ED9877F613 /* MaterialTypography.h in Headers */,
+				D5DB77FAB590D748981F9B4DCC5671C9 /* MDCAvailability.h in Headers */,
+				416C575F6C7E5FED3B45A1901E35BEA0 /* MDCButton.h in Headers */,
+				E2FEB1CCA4CC83AC607E75CEF423DAD8 /* MDCButton+Subclassing.h in Headers */,
+				3BD0EDBEA4E8B22348E5D930361989C2 /* MDCCornerTreatment.h in Headers */,
+				9DDDA380D8DB4B1FD22DD5395DBBB4EE /* MDCCornerTreatment+CornerTypeInitalizer.h in Headers */,
+				EE44724FC7484D7C844FB17787B7CD2F /* MDCCurvedCornerTreatment.h in Headers */,
+				DCE46DEFDF875B261A64E9BF59ACDD3A /* MDCCurvedRectShapeGenerator.h in Headers */,
+				285A18AE21757FF88ADBCF317FDC747F /* MDCCutCornerTreatment.h in Headers */,
+				2D1CA4D52A66F5407FBB27F6DE4C65AE /* MDCEdgeTreatment.h in Headers */,
+				29ECE11887C454EFE2D849D3CEA08983 /* MDCElevatable.h in Headers */,
+				621824C0A0A136A956540EACE3BC1C90 /* MDCElevationOverriding.h in Headers */,
+				6EF6E91827A99FA65C8C8F9C8F9C7A93 /* MDCFlatButton.h in Headers */,
+				B54E2749772BEB2F94EA5A8F7E6A3C98 /* MDCFloatingButton.h in Headers */,
+				B02C5BB6DFBD867EC56514062A6D5E1B /* MDCFloatingButton+Animation.h in Headers */,
+				C46BF45B20E7B57B08F9EDF786B1602F /* MDCFloatingButtonModeAnimator.h in Headers */,
+				A22EBF55EFC6BDEF3E12B295A31CCC37 /* MDCFloatingButtonModeAnimatorDelegate.h in Headers */,
+				28305695FDDAF719BBCD68282D73C448 /* MDCFontScaler.h in Headers */,
+				403405811218AA48ADBEE4FB4340978C /* MDCFontTextStyle.h in Headers */,
+				6E1DBB64725BFDED2C22F18DF07E6C5D /* MDCFontTraits.h in Headers */,
+				AF4B114627F95B8CF20454573A3C8B07 /* MDCInkGestureRecognizer.h in Headers */,
+				009DF3CB238409DC4734E5CEA3F53403 /* MDCInkLayer.h in Headers */,
+				C831A705F6C60056ECE1E4B2C68F9078 /* MDCInkLayerDelegate.h in Headers */,
+				555ADCBCC594937919D79A42CCE662F0 /* MDCInkTouchController.h in Headers */,
+				999CC8B2B92747568FDF9B1BD675441C /* MDCInkTouchControllerDelegate.h in Headers */,
+				3BC019EDF46103CBAD40969F15E901A4 /* MDCInkView.h in Headers */,
+				F6E8E45D8792BB05B531F8EA4C9667FC /* MDCInkViewDelegate.h in Headers */,
+				21CCFDC53978ABC48EA662B68B5B3A1B /* MDCKeyboardWatcher.h in Headers */,
+				4A5A833BFBFA1A288F0754E3B54B4DB1 /* MDCLegacyInkLayer.h in Headers */,
+				708F58EB6ED73D3B9D3043EC5B69F6D6 /* MDCLegacyInkLayer+Private.h in Headers */,
+				8967C1549176133C097BBF84B1EB55AA /* MDCLegacyInkLayerDelegate.h in Headers */,
+				53F91CAB215933623358EF6F2527D8A1 /* MDCLegacyInkLayerRippleDelegate.h in Headers */,
+				0A2E2959BE8CB4255BD5007D9C8AC9E8 /* MDCMath.h in Headers */,
+				09077909A19A4CDF0CF4506BC87CE85D /* MDCOverlayAnimationObserver.h in Headers */,
+				AFA3606BEBAB9BCB01F25CABB84BA95A /* MDCOverlayImplementor.h in Headers */,
+				6015712CC400D4B1D43512CCBD4311C5 /* MDCOverlayObserver.h in Headers */,
+				E1692E8ED04007E2DA6ECAAA572685F9 /* MDCOverlayObserverOverlay.h in Headers */,
+				F62792706CC1A9A9EA62A9981355B9E7 /* MDCOverlayObserverTransition.h in Headers */,
+				3DCD19AD5E201803AA89CBE8E586FEB1 /* MDCOverlayTransitioning.h in Headers */,
+				5D6FA4827E25EE705837D8C8A3124480 /* MDCOverlayUtilities.h in Headers */,
+				AB691AF38D1AD858D1876633892834B5 /* MDCOverlayWindow.h in Headers */,
+				E50418230646DCF65BB2C179F16A948A /* MDCPathGenerator.h in Headers */,
+				7D34468715840FF154A2666DF17DA9AA /* MDCPillShapeGenerator.h in Headers */,
+				60D9FFF01520FE2250B1E641D2F7D272 /* MDCRaisedButton.h in Headers */,
+				848F7596D13048ACA06A1C88AAD8A5C4 /* MDCRectangleShapeGenerator.h in Headers */,
+				C773FEA42578AC06A0E5019843926596 /* MDCRippleLayer.h in Headers */,
+				B0405E7E29548C3C991275FF25A88417 /* MDCRippleLayerDelegate.h in Headers */,
+				79CAA7C59F2452B72CC73F91CD5D46E2 /* MDCRippleTouchController.h in Headers */,
+				E0BB857E771840ACDB4BBC6F01251431 /* MDCRippleTouchControllerDelegate.h in Headers */,
+				153078B67F54C005487114D2D7A206B3 /* MDCRippleView.h in Headers */,
+				982F7FDEA9CDEDBD77C8570825B1F858 /* MDCRippleViewDelegate.h in Headers */,
+				3502FFBC318F6CDF51A78D3EE380FDF5 /* MDCRoundedCornerTreatment.h in Headers */,
+				7432D0D5C72A6A016953DECAC61D7131 /* MDCShadowElevations.h in Headers */,
+				51B027935F180F1CDBFE5F1866603207 /* MDCShadowLayer.h in Headers */,
+				ED673F8E01ED2B787AEC2E7D4DF979AC /* MDCShapedShadowLayer.h in Headers */,
+				D66E773484BD5842BA0012D1F8B7B9F4 /* MDCShapedView.h in Headers */,
+				8C0415B3593F85FEA35BE36B716E628B /* MDCShapeGenerating.h in Headers */,
+				70A80C39FA1D803A2E350A07862B0B06 /* MDCSlantedRectShapeGenerator.h in Headers */,
+				31C82146189F5927B8D96C39ADFAD467 /* MDCSnackbarAlignment.h in Headers */,
+				04C5C793924C46D97E7DB8E77ABBBD8B /* MDCSnackbarError.h in Headers */,
+				8027C6872672F395F358083A95C7C698 /* MDCSnackbarManager.h in Headers */,
+				8207B1C624E40D7CEF2DB39145365343 /* MDCSnackbarManagerDelegate.h in Headers */,
+				526BDAB9522C84C941B319B2A593778E /* MDCSnackbarManagerInternal.h in Headers */,
+				8E6989CEABB681B5385FD6974415B84C /* MDCSnackbarMessage.h in Headers */,
+				8E2652154F875FE7F20E935DAF309B3A /* MDCSnackbarMessageInternal.h in Headers */,
+				56B94AD8C4B868B14324B83EDC75EB52 /* MDCSnackbarMessageView.h in Headers */,
+				D9AE8DDB1F52E4F5D093E868C162C439 /* MDCSnackbarMessageViewInternal.h in Headers */,
+				1DB1B78BAA975B4DC48C83EDD99B49B7 /* MDCSnackbarOverlayView.h in Headers */,
+				3CE72185A2D4F3762DA8293B06DFC7A9 /* MDCStatefulRippleView.h in Headers */,
+				F0357FC7DD16A69FCCC2F84B534A43AB /* MDCTriangleEdgeTreatment.h in Headers */,
+				DC0B83C4CE8A21C0F3172A0E94388158 /* MDCTypography.h in Headers */,
+				229B57D818F8C80BD7B3AF2A7E57A582 /* MDCTypographyUtilities.h in Headers */,
+				649D746A894E86FCAAF329D3AA1442ED /* UIApplication+MDCAppExtensions.h in Headers */,
+				48F7045AC6D26D21B3D72CD9AC79DDBA /* UIColor+MaterialBlending.h in Headers */,
+				FB3C10B8D47BCD5A831D9307EF2FF50B /* UIColor+MaterialDynamic.h in Headers */,
+				454A98322AC5AC0DF8FB37F5BEA8F001 /* UIColor+MaterialElevation.h in Headers */,
+				57FA14FE4426403A3EC4E9A971789604 /* UIFont+MaterialScalable.h in Headers */,
+				4793981F32884EE49F9A96BB6A68E697 /* UIFont+MaterialSimpleEquality.h in Headers */,
+				AE0B9A04A06FA3D0A781578A71FB9EC4 /* UIFont+MaterialTypography.h in Headers */,
+				C90F05E135A25FA69588F00526F3850B /* UIFont+MaterialTypographyPrivate.h in Headers */,
+				50B338B42E99F3C8CAF5E39427904A7C /* UIFontDescriptor+MaterialTypography.h in Headers */,
+				970135F3E82D3E9F89759096BC8BAEAF /* UIView+MaterialElevationResponding.h in Headers */,
+				B115C56C10CD5C8827236B60C8A6C7D8 /* UIView+MDCTimingFunction.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		82946A5BB19511200C787055222CC155 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1062EDD2C5C3B8D7A91592F639600D74 /* MDFInternationalization.h in Headers */,
+				1DCF9A800AE274F89C29078A6E212B7D /* MDFInternationalization-umbrella.h in Headers */,
+				68C81A493C4CD3F1D8425C3C12B6F1E3 /* MDFRTL.h in Headers */,
+				3CE30BDD410305F4D3C8C13D12507A4A /* NSLocale+MaterialRTL.h in Headers */,
+				9F64E84B54A721D525FB5FEB6B04AD92 /* NSString+MaterialBidi.h in Headers */,
+				F95134B340BDE8537CEDC91162AE776B /* UIImage+MaterialRTL.h in Headers */,
+				E56C430EEEEAF6E39FF0942CCD78A061 /* UIView+MaterialRTL.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89CBCD60410D7B352532346B9CA88957 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5DBBEA5393F6868B5FB523F3C222B84B /* Pods-LoginText-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB17FFC5DC53F11C2011CD884B6BB285 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				785AF24DC81D8A57122AE528E9138361 /* TTGSnackbar.h in Headers */,
+				79B269BD9700A5DCC350FDF78772FC54 /* TTGSnackbar-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		07E54A78BCF82272E99319D7F7F5E8C1 /* KeychainSwift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 997BF8AEF73E04BE3F0E828FF63C51E6 /* Build configuration list for PBXNativeTarget "KeychainSwift" */;
+			buildPhases = (
+				1380B9994192F420D8BC0308CC7B1B0D /* Headers */,
+				27429ECFAA0B46393CF2868590187F44 /* Sources */,
+				8F5E1096151C1DC75B67489352719863 /* Frameworks */,
+				417F0B4D46DB5C4EC5381D3770D462EC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KeychainSwift;
+			productName = KeychainSwift;
+			productReference = 9E0FD012ADC3C7179C684035672383E5 /* KeychainSwift */;
+			productType = "com.apple.product-type.framework";
+		};
+		1CB35B409B95E585BFA946F3A465F9A1 /* TTGSnackbar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1BA03648FAA191A333935DA58C61D1FC /* Build configuration list for PBXNativeTarget "TTGSnackbar" */;
+			buildPhases = (
+				FB17FFC5DC53F11C2011CD884B6BB285 /* Headers */,
+				5012ABD3EA686FB4460A79BE3DDE7A75 /* Sources */,
+				DBE437B4BFC0DFF9ECF7485BBC1F3F82 /* Frameworks */,
+				8740E2C84C80AD283BF0E899A7969083 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TTGSnackbar;
+			productName = TTGSnackbar;
+			productReference = 7D5735447E61EF09D41D693D93E4CD90 /* TTGSnackbar */;
+			productType = "com.apple.product-type.framework";
+		};
+		55A01F8E987A6E2F7F0ED141A1ECA406 /* MDFInternationalization */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 29235CC975477CF0AE111D8533A857C9 /* Build configuration list for PBXNativeTarget "MDFInternationalization" */;
+			buildPhases = (
+				82946A5BB19511200C787055222CC155 /* Headers */,
+				85B3B64C90CFC972449F93DC4A812BBD /* Copy . Public Headers */,
+				75C42EE808FFAC35041568CFE92847AD /* Sources */,
+				A563BE445A159E73000F25A2BC3B940E /* Frameworks */,
+				AED6EDF087DBE63D55C51AEE20F3373F /* Resources */,
+				498506168756522E454E1B48EC2886A7 /* Create Symlinks to Header Folders */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MDFInternationalization;
+			productName = MDFInternationalization;
+			productReference = 9A2AC0B8BAC6EF061EBC28825653DF99 /* MDFInternationalization */;
+			productType = "com.apple.product-type.framework";
+		};
+		6113D9D225D0CDA94FAE3266E383EF2D /* Pods-LoginText */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E39EB48EBEDA3614FB981087F64E967C /* Build configuration list for PBXNativeTarget "Pods-LoginText" */;
+			buildPhases = (
+				89CBCD60410D7B352532346B9CA88957 /* Headers */,
+				6E59B09CB86500B5BFCF0B19E5B8399E /* Sources */,
+				97020DDB03195D2D192FCC5E2FE4CE70 /* Frameworks */,
+				552BD183B02BA0C6364B59D9497E65FE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8F0229ED4E79E7FA090881243B1D7649 /* PBXTargetDependency */,
+				E2A71395739DB453BA139CB1668E7B1A /* PBXTargetDependency */,
+				CDA888D178DEEF068DCDEE006B94E113 /* PBXTargetDependency */,
+				7C3F7D24D2C06B2377F10B1EAB95DEB7 /* PBXTargetDependency */,
+				99E1359A037A1BEDD35670F05B6C1393 /* PBXTargetDependency */,
+			);
+			name = "Pods-LoginText";
+			productName = Pods_LoginText;
+			productReference = F9BB79A85BE5A8D1B327502988DDA0D0 /* Pods-LoginText */;
+			productType = "com.apple.product-type.framework";
+		};
+		A8E4C927B2E899954BC2FD3314BCA9DA /* MDFTextAccessibility */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9D2A6F4024608ED9B15BD3B46315019 /* Build configuration list for PBXNativeTarget "MDFTextAccessibility" */;
+			buildPhases = (
+				283F66161952BCC65E708C095C437A15 /* Headers */,
+				2A5DC5F3AAB66AD530D07A5A2ED44DBF /* Sources */,
+				052B815FEFBCEB5CBBA08741F810D971 /* Frameworks */,
+				3EED30752BC2816FBBD27B8B9CBF4E0C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MDFTextAccessibility;
+			productName = MDFTextAccessibility;
+			productReference = FB8220FA4D9117310AEFC629A6EE4A08 /* MDFTextAccessibility */;
+			productType = "com.apple.product-type.framework";
+		};
+		B4723B5744013DF08BE3A5FEAA286944 /* MaterialComponents */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03834E17D61C56491B9E91AE19CE2F91 /* Build configuration list for PBXNativeTarget "MaterialComponents" */;
+			buildPhases = (
+				51F0B992E0086F6D1B9F90A01C02022A /* Headers */,
+				4BB547CD5D79FE247EDF012A3BA1AD78 /* Sources */,
+				F6A181E6E3A7AB714E74A853B440FD5D /* Frameworks */,
+				2FED900B87836EAD2FA6584B6C743941 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E5C0D1292FD975B9FA01C4335FC6F126 /* PBXTargetDependency */,
+				8AC15D2DB5CA98A462F349B0E2EA4A21 /* PBXTargetDependency */,
+			);
+			name = MaterialComponents;
+			productName = MaterialComponents;
+			productReference = A34157B3708EDB7D17422B3D92F591D2 /* MaterialComponents */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 36FCAF9FAC43813C0F3CBBCE420F5699 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				07E54A78BCF82272E99319D7F7F5E8C1 /* KeychainSwift */,
+				B4723B5744013DF08BE3A5FEAA286944 /* MaterialComponents */,
+				55A01F8E987A6E2F7F0ED141A1ECA406 /* MDFInternationalization */,
+				A8E4C927B2E899954BC2FD3314BCA9DA /* MDFTextAccessibility */,
+				6113D9D225D0CDA94FAE3266E383EF2D /* Pods-LoginText */,
+				1CB35B409B95E585BFA946F3A465F9A1 /* TTGSnackbar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2FED900B87836EAD2FA6584B6C743941 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A5639AC296F48DB792EEDA335EE527DF /* MaterialSnackbar.bundle in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3EED30752BC2816FBBD27B8B9CBF4E0C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		417F0B4D46DB5C4EC5381D3770D462EC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		552BD183B02BA0C6364B59D9497E65FE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8740E2C84C80AD283BF0E899A7969083 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AED6EDF087DBE63D55C51AEE20F3373F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		498506168756522E454E1B48EC2886A7 /* Create Symlinks to Header Folders */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Create Symlinks to Header Folders";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "cd \"$CONFIGURATION_BUILD_DIR/$WRAPPER_NAME\" || exit 1\nif [ ! -d Versions ]; then\n  # Not a versioned framework, so no need to do anything\n  exit 0\nfi\n\npublic_path=\"${PUBLIC_HEADERS_FOLDER_PATH#$CONTENTS_FOLDER_PATH/}\"\nif [ ! -f \"$public_path\" ]; then\n  ln -fs \"${PUBLIC_HEADERS_FOLDER_PATH#$WRAPPER_NAME/}\" \"$public_path\"\nfi\n\nprivate_path=\"${PRIVATE_HEADERS_FOLDER_PATH#$CONTENTS_FOLDER_PATH/}\"\nif [ ! -f \"$private_path\" ]; then\n  ln -fs \"${PRIVATE_HEADERS_FOLDER_PATH#$WRAPPER_NAME/}\" \"$private_path\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		27429ECFAA0B46393CF2868590187F44 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0CBFBBC52B77AEDD220B219AFA55B4F6 /* KeychainSwift.swift in Sources */,
+				B39BF720A3E471DC10CDC6CC3986D2A9 /* KeychainSwift-dummy.m in Sources */,
+				FAA9422DBF165F89AA81D94DB2DBF457 /* KeychainSwiftAccessOptions.swift in Sources */,
+				6C133193471A0A93B4CE45491148072A /* TegKeychainConstants.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2A5DC5F3AAB66AD530D07A5A2ED44DBF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3C51EC6664C4867B564D0B6604C7738E /* MDFColorCalculations.m in Sources */,
+				0C7FEE5AB0CD94782BD549DCF9974205 /* MDFImageCalculations.m in Sources */,
+				D323E03646FFB2D4FA1C0633BE363EC0 /* MDFTextAccessibility.m in Sources */,
+				92DA5E1124FFD63F1FD2CB5B3A106B3F /* MDFTextAccessibility-dummy.m in Sources */,
+				47A9B68E4429C21FB25951BF68989FA8 /* NSArray+MDFUtils.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BB547CD5D79FE247EDF012A3BA1AD78 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				72F09DBDC168224D8ACC8F71FFD27294 /* CAMediaTimingFunction+MDCAnimationTiming.m in Sources */,
+				25DD82113A4514BDF3B1A79A9304A19A /* MaterialComponents-dummy.m in Sources */,
+				DB2723115144699D24E6E0E0C1719F3A /* MaterialMathDummy.m in Sources */,
+				2D502B673D56F1D8666292F11239AC71 /* MaterialShadowElevationsDummy.m in Sources */,
+				144FC57035631FA7B3AA115662FE3DC0 /* MDCButton.m in Sources */,
+				902F0EE6422C914349DD21523D6262C4 /* MDCCornerTreatment.m in Sources */,
+				35F0DC3E1C9E9F30677ADF2532568EF7 /* MDCCornerTreatment+CornerTypeInitalizer.m in Sources */,
+				50F066D8B63089FA16B71043732C1D39 /* MDCCurvedCornerTreatment.m in Sources */,
+				680BAC79DFFDA1D4787189CB1BA28CD5 /* MDCCurvedRectShapeGenerator.m in Sources */,
+				D673BD0B7EE7936A1C6A5243EF0C57AC /* MDCCutCornerTreatment.m in Sources */,
+				7EE73EE6D33AD9B8AED3F2374393A2DE /* MDCEdgeTreatment.m in Sources */,
+				F40568041BE9C1A9F0325AAD033527B7 /* MDCFlatButton.m in Sources */,
+				1322DA11B67505FF02F2F30224D8D727 /* MDCFloatingButton.m in Sources */,
+				4D211E7264A2BCD956A5935BB0E83B65 /* MDCFloatingButton+Animation.m in Sources */,
+				EE884457CDB09010514A70525D79D6E0 /* MDCFloatingButtonModeAnimator.m in Sources */,
+				C9181E7754BCE1ED6FEB76B2C65AFD47 /* MDCFontScaler.m in Sources */,
+				7C31793B664A12FC95A1D60902872FC8 /* MDCFontTraits.m in Sources */,
+				A9A10C976A3EF21FE60B70AA3A93430F /* MDCInkGestureRecognizer.m in Sources */,
+				C95F0128ACF162F87E2E96B90F188B78 /* MDCInkLayer.m in Sources */,
+				3E39580CDA070336FC6E5213F59C03EB /* MDCInkTouchController.m in Sources */,
+				8F85D11F1B44BFE2E40CF816781F6B0E /* MDCInkView.m in Sources */,
+				3729792E72D12960A972747A275CBA49 /* MDCKeyboardWatcher.m in Sources */,
+				9ED27FC5F5FA4AA99EABA65DF780FEB5 /* MDCLegacyInkLayer.m in Sources */,
+				C3219EF4A0DCB99BE11C787F8A4789FF /* MDCOverlayAnimationObserver.m in Sources */,
+				974C0F97E02E6546F29218C434A87255 /* MDCOverlayObserver.m in Sources */,
+				D3810333C8D14CD9DE17AE166F80C91A /* MDCOverlayObserverOverlay.m in Sources */,
+				475C1EE75E7BC6E72A5826E1FA9FB931 /* MDCOverlayObserverTransition.m in Sources */,
+				C68DF78D9F99814D105A90D31F656009 /* MDCOverlayUtilities.m in Sources */,
+				A33F1A62762265FF8E074DC267ABFF34 /* MDCOverlayWindow.m in Sources */,
+				6A336CB05D2E4147DF74C89D8C6B0375 /* MDCPathGenerator.m in Sources */,
+				6128F9EA9F43873033B1E5D7D7B40093 /* MDCPillShapeGenerator.m in Sources */,
+				1800BBC884C844641FAA7E0C7C1A5609 /* MDCRaisedButton.m in Sources */,
+				D6648A53A11D845D3F0480848B3763D6 /* MDCRectangleShapeGenerator.m in Sources */,
+				3FECA07162676E4D86B0ABCEBD728B7F /* MDCRippleLayer.m in Sources */,
+				09BD4299D752C52EC9DA5934265B22B6 /* MDCRippleTouchController.m in Sources */,
+				92C34BDA8E3843C93CA66E2852281934 /* MDCRippleView.m in Sources */,
+				8B3CE612E42D7B4C8003305A94635A2D /* MDCRoundedCornerTreatment.m in Sources */,
+				A5072DCFBC0E740FD97A096417E8B263 /* MDCShadowLayer.m in Sources */,
+				BBC5855565D834753ED2B350157A875E /* MDCShapedShadowLayer.m in Sources */,
+				3A9DBDA19B5B77830BE25DD18AED623D /* MDCShapedView.m in Sources */,
+				D24A2B1CA17FEA31B9FA9F1D843287C2 /* MDCSlantedRectShapeGenerator.m in Sources */,
+				FCC9715929337A563655B049529286CC /* MDCSnackbarError.m in Sources */,
+				F8686B3320F0B9AA83A32EE8BCE93258 /* MDCSnackbarManager.m in Sources */,
+				EF7C1C20EA07D5F3D12E5D47CABC67A0 /* MDCSnackbarMessage.m in Sources */,
+				10309F3152052FDA27A869F9E7FA545E /* MDCSnackbarMessageView.m in Sources */,
+				F9E29FC9C1BDEDBA4515480130FDA410 /* MDCSnackbarOverlayView.m in Sources */,
+				AF3D84F492306ADB1F3074348B6D1BF9 /* MDCStatefulRippleView.m in Sources */,
+				AF3CA3CD2D0DA8EEADFBE6DA5F43B9CF /* MDCTriangleEdgeTreatment.m in Sources */,
+				58ABC681C9979B5ECDF526B6AB25C3DA /* MDCTypography.m in Sources */,
+				6F026B5A10CD6A7B7B7276BF992FB1E1 /* MDCTypographyUtilities.m in Sources */,
+				25EF9D1C395429FA5C95D62558673588 /* UIApplication+MDCAppExtensions.m in Sources */,
+				19F671CB42CF1DB88AA64D682CB835F6 /* UIColor+MaterialBlending.m in Sources */,
+				B29C38B2767622D5B3791332E7EAEC71 /* UIColor+MaterialDynamic.m in Sources */,
+				DF761DA092519A119583F7DF2E094CBB /* UIColor+MaterialElevation.m in Sources */,
+				5440D5A35A5E22687EBBA943E89FEF92 /* UIFont+MaterialScalable.m in Sources */,
+				E745DB3B536EDBA323FB1E6171B478D4 /* UIFont+MaterialSimpleEquality.m in Sources */,
+				ABF8CB5D3824CC6BDCF4AB2FD70C62AF /* UIFont+MaterialTypography.m in Sources */,
+				BB05F864A44DB3305EE55FA8B4F9BDBA /* UIFont+MaterialTypographyPrivate.m in Sources */,
+				4B0D6682BCFCC9D0C57B952C5587ADA3 /* UIFontDescriptor+MaterialTypography.m in Sources */,
+				EDC93D1AB958A711E89329502A768E71 /* UIView+MaterialElevationResponding.m in Sources */,
+				25BE5803A36B9096E0EA808CE91C1802 /* UIView+MDCTimingFunction.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5012ABD3EA686FB4460A79BE3DDE7A75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				625F14471FA257BD7FA2E73C6B4CA4DA /* TTGSnackbar.swift in Sources */,
+				7FB7E0EC3AC5E64177C87106C64D6845 /* TTGSnackbar-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E59B09CB86500B5BFCF0B19E5B8399E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				630A8C4FBA5D259F0118C8FCD52BEE89 /* Pods-LoginText-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		75C42EE808FFAC35041568CFE92847AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25ABCCB506CD51393434BE44F446AD5F /* MDFInternationalization-dummy.m in Sources */,
+				BF7F9976FA80C821BC13E58E30E94B5B /* MDFRTL.m in Sources */,
+				8C050C985EF60CCC3B9E25050BE20F3E /* NSLocale+MaterialRTL.m in Sources */,
+				124EEAE22B8077371D55FDB1AC4F4D30 /* NSString+MaterialBidi.m in Sources */,
+				03219B99BEEC9AB447188784DFDF4E19 /* UIImage+MaterialRTL.m in Sources */,
+				984167BC563C943B94B43A01DECBEAB0 /* UIView+MaterialRTL.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7C3F7D24D2C06B2377F10B1EAB95DEB7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MaterialComponents;
+			target = B4723B5744013DF08BE3A5FEAA286944 /* MaterialComponents */;
+			targetProxy = CF8E658482FA935C0D22F0BAAA1C852A /* PBXContainerItemProxy */;
+		};
+		8AC15D2DB5CA98A462F349B0E2EA4A21 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MDFTextAccessibility;
+			target = A8E4C927B2E899954BC2FD3314BCA9DA /* MDFTextAccessibility */;
+			targetProxy = 8BA3D52F64F826445EBA9C8939CD2976 /* PBXContainerItemProxy */;
+		};
+		8F0229ED4E79E7FA090881243B1D7649 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = KeychainSwift;
+			target = 07E54A78BCF82272E99319D7F7F5E8C1 /* KeychainSwift */;
+			targetProxy = 8F7DA46D6046A2F71215279F8B454A41 /* PBXContainerItemProxy */;
+		};
+		99E1359A037A1BEDD35670F05B6C1393 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = TTGSnackbar;
+			target = 1CB35B409B95E585BFA946F3A465F9A1 /* TTGSnackbar */;
+			targetProxy = 78CA1F5151CDBF1C21C58BC04925E7C1 /* PBXContainerItemProxy */;
+		};
+		CDA888D178DEEF068DCDEE006B94E113 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MDFTextAccessibility;
+			target = A8E4C927B2E899954BC2FD3314BCA9DA /* MDFTextAccessibility */;
+			targetProxy = 94EC02B976FD47D88165D059BFAC0D14 /* PBXContainerItemProxy */;
+		};
+		E2A71395739DB453BA139CB1668E7B1A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MDFInternationalization;
+			target = 55A01F8E987A6E2F7F0ED141A1ECA406 /* MDFInternationalization */;
+			targetProxy = 44AD4D8CF4E608609077F9F3E2F64502 /* PBXContainerItemProxy */;
+		};
+		E5C0D1292FD975B9FA01C4335FC6F126 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MDFInternationalization;
+			target = 55A01F8E987A6E2F7F0ED141A1ECA406 /* MDFInternationalization */;
+			targetProxy = 15645B22CE8D7B066EBB167DCDCF162F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F72678295611DDB88D9B60606C6D948 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BEC564D45E37647B53F949F93407E12D /* KeychainSwift.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/KeychainSwift/KeychainSwift-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/KeychainSwift/KeychainSwift-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/KeychainSwift/KeychainSwift.modulemap";
+				PRODUCT_MODULE_NAME = KeychainSwift;
+				PRODUCT_NAME = KeychainSwift;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		1F6653D3365C09FDF960F1A214A2A4A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 91BAA322B4E2CD9C27562F27BAD3F813 /* TTGSnackbar.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/TTGSnackbar/TTGSnackbar-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/TTGSnackbar/TTGSnackbar-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/TTGSnackbar/TTGSnackbar.modulemap";
+				PRODUCT_MODULE_NAME = TTGSnackbar;
+				PRODUCT_NAME = TTGSnackbar;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		2791101ABA12B62BB9B5CD3FFB3F6774 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A81BABFA743D0D32AC9BCAB94485F947 /* Pods-LoginText.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-LoginText/Pods-LoginText-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-LoginText/Pods-LoginText.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		3A6CADBE04D0E37E8F9EDFDE81EA1094 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E131AD08DEEA89390E6EE93F24A8283F /* Pods-LoginText.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-LoginText/Pods-LoginText-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-LoginText/Pods-LoginText.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		458DCFF76CD09F6BAD7CF5E50AACA7CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 35EABB96D490983A264D17282DFF5331 /* TTGSnackbar.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/TTGSnackbar/TTGSnackbar-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/TTGSnackbar/TTGSnackbar-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/TTGSnackbar/TTGSnackbar.modulemap";
+				PRODUCT_MODULE_NAME = TTGSnackbar;
+				PRODUCT_NAME = TTGSnackbar;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		5C3A0C580A262BAC8D54988F456F060B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C59C5400FB6ED2566C892E259F8D67F3 /* MaterialComponents.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MaterialComponents/MaterialComponents-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MaterialComponents/MaterialComponents-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MaterialComponents/MaterialComponents.modulemap";
+				PRODUCT_MODULE_NAME = MaterialComponents;
+				PRODUCT_NAME = MaterialComponents;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		5CA0DF9E981B8FEA7F0E9A5D37503B13 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7CB35CA5F1ECDF371A154A13E494B738 /* MDFTextAccessibility.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MDFTextAccessibility/MDFTextAccessibility-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MDFTextAccessibility/MDFTextAccessibility-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MDFTextAccessibility/MDFTextAccessibility.modulemap";
+				PRODUCT_MODULE_NAME = MDFTextAccessibility;
+				PRODUCT_NAME = MDFTextAccessibility;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		815CD1D682A329D464BF95CEA7D651B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5FC9A77FB68A3FCC0D1D4EC8ECA93ECD /* MDFInternationalization.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MDFInternationalization/MDFInternationalization-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MDFInternationalization/MDFInternationalization-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MDFInternationalization/MDFInternationalization.modulemap";
+				PRODUCT_MODULE_NAME = MDFInternationalization;
+				PRODUCT_NAME = MDFInternationalization;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		A2E59AE2DABA2794E4EC62B9981FF842 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1012563EA77A8F506683F94FE7638DFD /* MDFTextAccessibility.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MDFTextAccessibility/MDFTextAccessibility-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MDFTextAccessibility/MDFTextAccessibility-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MDFTextAccessibility/MDFTextAccessibility.modulemap";
+				PRODUCT_MODULE_NAME = MDFTextAccessibility;
+				PRODUCT_NAME = MDFTextAccessibility;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		C3EFE3434AB0E1F1DAAE13DF6B572568 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A5D3842B99665637659C74E6B974B609 /* KeychainSwift.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/KeychainSwift/KeychainSwift-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/KeychainSwift/KeychainSwift-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/KeychainSwift/KeychainSwift.modulemap";
+				PRODUCT_MODULE_NAME = KeychainSwift;
+				PRODUCT_NAME = KeychainSwift;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		C5183C55EC3A28C6A7CF1ADBE204AAC5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2F492AD78D103F0125168AA842EADD93 /* MaterialComponents.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MaterialComponents/MaterialComponents-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MaterialComponents/MaterialComponents-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MaterialComponents/MaterialComponents.modulemap";
+				PRODUCT_MODULE_NAME = MaterialComponents;
+				PRODUCT_NAME = MaterialComponents;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		C6B926CA138B738C10B7F17545D8DA0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 33DC8B0E24AF83B26C7CF420FC4675BF /* MDFInternationalization.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MDFInternationalization/MDFInternationalization-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MDFInternationalization/MDFInternationalization-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MDFInternationalization/MDFInternationalization.modulemap";
+				PRODUCT_MODULE_NAME = MDFInternationalization;
+				PRODUCT_NAME = MDFInternationalization;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		03834E17D61C56491B9E91AE19CE2F91 /* Build configuration list for PBXNativeTarget "MaterialComponents" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5C3A0C580A262BAC8D54988F456F060B /* Debug */,
+				C5183C55EC3A28C6A7CF1ADBE204AAC5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1BA03648FAA191A333935DA58C61D1FC /* Build configuration list for PBXNativeTarget "TTGSnackbar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F6653D3365C09FDF960F1A214A2A4A9 /* Debug */,
+				458DCFF76CD09F6BAD7CF5E50AACA7CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		29235CC975477CF0AE111D8533A857C9 /* Build configuration list for PBXNativeTarget "MDFInternationalization" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C6B926CA138B738C10B7F17545D8DA0E /* Debug */,
+				815CD1D682A329D464BF95CEA7D651B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		997BF8AEF73E04BE3F0E828FF63C51E6 /* Build configuration list for PBXNativeTarget "KeychainSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3EFE3434AB0E1F1DAAE13DF6B572568 /* Debug */,
+				0F72678295611DDB88D9B60606C6D948 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E39EB48EBEDA3614FB981087F64E967C /* Build configuration list for PBXNativeTarget "Pods-LoginText" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A6CADBE04D0E37E8F9EDFDE81EA1094 /* Debug */,
+				2791101ABA12B62BB9B5CD3FFB3F6774 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E9D2A6F4024608ED9B15BD3B46315019 /* Build configuration list for PBXNativeTarget "MDFTextAccessibility" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5CA0DF9E981B8FEA7F0E9A5D37503B13 /* Debug */,
+				A2E59AE2DABA2794E4EC62B9981FF842 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
